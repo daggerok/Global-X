@@ -2,7 +2,7 @@
   "ticker": "EFAS",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2501,
+  "totalRows": 2502,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-02",
+      "Close": "13.70",
+      "Adj Close": "10.76",
+      "Volume": "6500"
+    },
     {
       "Date": "2022-12-01",
       "Close": "13.56",
@@ -6003,12 +6009,6 @@
       "Close": "15.43",
       "Adj Close": "9.66",
       "Volume": "3300"
-    },
-    {
-      "Date": "2018-12-13",
-      "Close": "15.55",
-      "Adj Close": "9.73",
-      "Volume": "600"
     }
   ]
 }

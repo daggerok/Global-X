@@ -2,7 +2,7 @@
   "ticker": "MILN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2656,
+  "totalRows": 2657,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-11-30",
+      "Close": "44.45",
+      "Adj Close": "44.45",
+      "Volume": "4100"
+    },
     {
       "Date": "2026-11-27",
       "Close": "44.57",
@@ -6003,12 +6009,6 @@
       "Close": "27.74",
       "Adj Close": "27.43",
       "Volume": "11800"
-    },
-    {
-      "Date": "2022-12-02",
-      "Close": "28.48",
-      "Adj Close": "28.16",
-      "Volume": "19900"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SNSR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2564,
+  "totalRows": 2565,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-02",
+      "Close": "30.82",
+      "Adj Close": "29.97",
+      "Volume": "35100"
+    },
     {
       "Date": "2022-12-01",
       "Close": "30.91",
@@ -6003,12 +6009,6 @@
       "Close": "16.75",
       "Adj Close": "15.75",
       "Volume": "22000"
-    },
-    {
-      "Date": "2018-12-13",
-      "Close": "17.09",
-      "Adj Close": "16.07",
-      "Volume": "12500"
     }
   ]
 }

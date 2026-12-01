@@ -2,7 +2,7 @@
   "ticker": "SPFF",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3611,
+  "totalRows": 3612,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-02",
+      "Close": "10.09",
+      "Adj Close": "7.77",
+      "Volume": "72800"
+    },
     {
       "Date": "2022-12-01",
       "Close": "10.05",
@@ -6003,12 +6009,6 @@
       "Close": "11.12",
       "Adj Close": "6.72",
       "Volume": "103400"
-    },
-    {
-      "Date": "2018-12-13",
-      "Close": "11.13",
-      "Adj Close": "6.73",
-      "Volume": "79500"
     }
   ]
 }

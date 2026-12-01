@@ -2,7 +2,7 @@
   "ticker": "XTR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1313,
+  "totalRows": 1314,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-11-30",
+      "Close": "27.64",
+      "Adj Close": "27.64",
+      "Volume": "400"
+    },
     {
       "Date": "2026-11-27",
       "Close": "27.45",
@@ -6003,12 +6009,6 @@
       "Close": "23.86",
       "Adj Close": "16.46",
       "Volume": "4300"
-    },
-    {
-      "Date": "2022-12-02",
-      "Close": "24.28",
-      "Adj Close": "16.75",
-      "Volume": "100"
     }
   ]
 }

@@ -11,51 +11,51 @@
   "terGross": "0.75%",
   "terGrossValue": 0.75,
   "nav": {
-    "display": "$19.44",
-    "value": 19.44,
-    "asOfDate": "Nov 27 2026",
-    "dailyChangeText": "$1.20 (6.58%)",
+    "display": "$20.07",
+    "value": 20.07,
+    "asOfDate": "Nov 30 2026",
+    "dailyChangeText": "$0.63 (3.24%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 19.44,
+  "navValue": 20.07,
   "aum": {
-    "display": "$2.14M",
-    "value": 2138108.83,
-    "asOfDate": "Nov 27 2026",
+    "display": "$2.21M",
+    "value": 2207533.4,
+    "asOfDate": "Nov 30 2026",
     "source": "Global X ETF lineup \"Net Assets\""
   },
-  "aumValue": 2138108.83,
-  "asOfDate": "Nov 27 2026",
+  "aumValue": 2207533.4,
+  "asOfDate": "Nov 30 2026",
   "inceptionDate": "Sep 30 2026",
   "inceptionDateFundPage": "Sep 30 2026",
   "exchange": "Cboe BZX",
-  "closePrice": "$19.43",
-  "closePriceValue": 19.43,
+  "closePrice": "$19.98",
+  "closePriceValue": 19.98,
   "premiumDiscount": {
-    "display": "-0.04%",
-    "value": -0.0378,
-    "derivedValue": -0.05,
+    "display": "-0.43%",
+    "value": -0.428,
+    "derivedValue": -0.45,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
-  "premiumDiscountValue": -0.0378,
-  "premiumDiscountDerivedValue": -0.05,
+  "premiumDiscountValue": -0.428,
+  "premiumDiscountDerivedValue": -0.45,
   "premiumDiscountKind": "official (fund page Daily Premium / Discount, latest day)",
   "bidAskSpread": {
     "display": "0.41%",
     "value": 0.41,
-    "asOfDate": "Nov 27 2026",
+    "asOfDate": "Nov 30 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread\")"
   },
   "bidAskSpreadValue": 0.41,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 2138108.83,
+  "totalNetAssets": 2207533.4,
   "sharesOutstanding": {
     "display": "110,000",
     "value": 110000,
-    "asOfDate": "Nov 27 2026"
+    "asOfDate": "Nov 30 2026"
   },
-  "netAssetsAsOf": "Nov 27 2026",
-  "secYieldAsOf": "Nov 27 2026",
+  "netAssetsAsOf": "Nov 30 2026",
+  "secYieldAsOf": "Nov 30 2026",
   "distributions": {
     "frequency": "Semi-Annually",
     "paymentsPerYear": 2,
@@ -73,9 +73,9 @@
   "returns": {
     "derivedFrom": "official Global X fund page performance tables (NAV Performance series)",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "raw": "2026-10-31",
-      "mo1": -16.13,
+      "asOfDate": "Nov 30 2026",
+      "raw": "2026-11-30",
+      "mo1": -5.42,
       "mo3": null,
       "mo6": null,
       "ytd": null,
@@ -84,7 +84,7 @@
       "yr5": null,
       "yr10": null,
       "sinceInception": null,
-      "sinceInceptionCumulative": -16.13,
+      "sinceInceptionCumulative": -20.67,
       "market": {},
       "benchmarkName": null,
       "benchmark": {}
@@ -121,11 +121,11 @@
     "distributionYieldText": "—",
     "yield12M": null,
     "yield12MText": "—",
-    "secYield": -0.8,
-    "secYieldText": "-0.80%",
+    "secYield": -0.56,
+    "secYieldText": "-0.56%",
     "dividendYieldBasis": null,
     "returnsBasis": "official Global X fund page NAV Performance (monthly series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "distributionFrequency": "06 - Semi-annually",
   "providerCategory": "Equity / Thematic",
@@ -134,10 +134,10 @@
       "./holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 21,
-    "asOfDate": "Nov 27 2026",
-    "asOf": "2026-11-27",
-    "source": "https://assets.globalxetfs.com/funds/holdings/llma_full-holdings_20261127.csv",
+    "totalRows": 22,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "2026-11-30",
+    "source": "https://assets.globalxetfs.com/funds/holdings/llma_full-holdings_20261130.csv",
     "sourceKind": "official Global X daily full-holdings CSV (assets.globalxetfs.com)"
   },
   "history": {
@@ -145,9 +145,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 41,
-    "asOfDate": "Nov 27 2026",
-    "asOf": "2026-11-27",
+    "totalRows": 42,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "2026-11-30",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/LLMA",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -157,7 +157,7 @@
     "site": "https://www.globalxetfs.com",
     "lineup": "https://www.globalxetfs.com/explore",
     "fundPage": "https://www.globalxetfs.com/funds/llma/",
-    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/llma_full-holdings_20261127.csv",
+    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/llma_full-holdings_20261130.csv",
     "holdingsSource": "official Global X daily full-holdings CSV (assets.globalxetfs.com)",
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/LLMA",
@@ -186,10 +186,10 @@
     "managementFeeValue": 0.75
   },
   "marketPrice": {
-    "display": "$19.43",
-    "value": 19.43,
-    "asOfDate": "Nov 27 2026",
-    "dailyChangeText": "$0.99 (5.37%)",
+    "display": "$19.98",
+    "value": 19.98,
+    "asOfDate": "Nov 30 2026",
+    "dailyChangeText": "$0.55 (2.83%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },
   "yields": {
@@ -200,12 +200,12 @@
     "distributionRateText": "—",
     "yield12M": null,
     "yield12MText": "—",
-    "secYield": -0.8,
-    "secYieldText": "-0.80%",
+    "secYield": -0.56,
+    "secYieldText": "-0.56%",
     "secYieldKind": "official Global X 30-Day SEC Yield",
     "distributionAmountText": null,
     "distributionAmountPercentText": null,
-    "distributionInfoAsOfDate": "Nov 27 2026"
+    "distributionInfoAsOfDate": "Nov 30 2026"
   },
   "navIndex": null,
   "documents": {
