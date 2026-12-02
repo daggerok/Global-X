@@ -41,12 +41,12 @@
   "premiumDiscountDerivedValue": 0,
   "premiumDiscountKind": "official (fund page Daily Premium / Discount, latest day)",
   "bidAskSpread": {
-    "display": "1.05%",
-    "value": 1.05,
+    "display": "1.06%",
+    "value": 1.06,
     "asOfDate": "Nov 30 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread\")"
   },
-  "bidAskSpreadValue": 1.05,
+  "bidAskSpreadValue": 1.06,
   "acquiredFundFeesText": null,
   "totalNetAssets": 25896038.97,
   "sharesOutstanding": {
@@ -314,8 +314,11 @@
         "ONE_YEAR": 12.7,
         "SINCE_INCEPTION": 12.73
       },
-      "benchmarkName": null,
-      "benchmark": {}
+      "benchmarkName": "Index",
+      "benchmark": {
+        "ONE_YEAR": -4.08,
+        "SINCE_INCEPTION": 1.97
+      }
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -407,7 +410,7 @@
     "isin": "US37960A4792",
     "underlyingExposure": null,
     "indexName": null,
-    "benchmarkIndexName": null
+    "benchmarkIndexName": "Index"
   },
   "expenseRatio": {
     "display": "0.60%",

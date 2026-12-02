@@ -371,8 +371,12 @@
         "THREE_YEAR": 20.53,
         "SINCE_INCEPTION": 20.17
       },
-      "benchmarkName": null,
-      "benchmark": {}
+      "benchmarkName": "Index",
+      "benchmark": {
+        "ONE_YEAR": 29.38,
+        "THREE_YEAR": 21.06,
+        "SINCE_INCEPTION": 20.64
+      }
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -434,9 +438,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 850,
-    "asOfDate": "Nov 30 2026",
-    "asOf": "2026-11-30",
+    "totalRows": 851,
+    "asOfDate": "Dec 01 2026",
+    "asOf": "2026-12-01",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/FLOW",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -465,7 +469,7 @@
     "isin": "US37960A5781",
     "underlyingExposure": null,
     "indexName": null,
-    "benchmarkIndexName": null
+    "benchmarkIndexName": "Index"
   },
   "expenseRatio": {
     "display": "0.25%",

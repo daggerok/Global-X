@@ -378,8 +378,12 @@
         "THREE_YEAR": 12.42,
         "SINCE_INCEPTION": 11.3
       },
-      "benchmarkName": null,
-      "benchmark": {}
+      "benchmarkName": "Index",
+      "benchmark": {
+        "ONE_YEAR": 8.01,
+        "THREE_YEAR": 12.71,
+        "SINCE_INCEPTION": 11.55
+      }
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -472,7 +476,7 @@
     "isin": "US37960A5112",
     "underlyingExposure": null,
     "indexName": null,
-    "benchmarkIndexName": null
+    "benchmarkIndexName": "Index"
   },
   "expenseRatio": {
     "display": "0.35%",
