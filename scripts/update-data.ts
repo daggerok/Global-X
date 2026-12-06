@@ -767,6 +767,25 @@ export function setFetchTuningForTests(timeoutMs: number, retryBaseMs: number): 
 class NonRetryableError extends Error {}
 
 /**
+ * globalxetfs.com sits behind Vercel: a bot challenge answers HTTP 429 with `x-vercel-mitigated: challenge` (red since
+ * 2026-11-27). Retrying or solving it is pointless and not ours to do: the run falls back to SKIP_GLOBALX by itself
+ * (owner 2026-12-06, plan data-update-schedule, Global-X option a) and the next run tries the site again.
+ */
+export class VercelChallengeError extends Error {}
+
+export function isVercelChallenge(response: Response): boolean {
+  return response.status === 429 && (response.headers.get('x-vercel-mitigated') ?? '').trim().toLowerCase() === 'challenge';
+}
+
+/** The warning of a run that kept the published Global X data: names the newest published holdings date. */
+export function challengeWarning(reason: string, rows: readonly Record<string, unknown>[]): string {
+  const dates = rows.map((row) => toIsoDate(row.asOfDate)).filter(Boolean).sort();
+  const newest = dates[dates.length - 1] ?? 'unknown';
+  const atNewest = dates.filter((date) => date === newest).length;
+  return `WARNING globalxetfs.com answered the Vercel challenge (${reason}): SKIP_GLOBALX for this run, the published Global X holdings and figures are kept (newest holdings date ${newest}, ${atNewest} of ${rows.length} funds), Yahoo prices and history are refreshed; the next run tries the site again`;
+}
+
+/**
  * Every attempt is bounded by AbortSignal.timeout, which also covers reading
  * the body (`read` runs inside the attempt), and is retried per MAX_RETRIES.
  * 403 is retried (the WAF answers it while throttling); other 4xx are final.
@@ -784,6 +803,7 @@ export async function fetchWithRetry<T = Response>(
     try {
       const response = await fetch(url, { headers, redirect: 'follow', signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
       if (response.ok) return await read(response);
+      if (isVercelChallenge(response)) throw new VercelChallengeError(`${label}: HTTP 429, x-vercel-mitigated: challenge`);
       // globalxetfs.com answers 403 from its WAF while throttling, and the CSV
       // endpoint answers 200 with an HTML error page when the ticker is unknown.
       if (!RETRY_STATUS.has(response.status) && response.status !== 403) {
@@ -791,7 +811,7 @@ export async function fetchWithRetry<T = Response>(
       }
       lastError = new Error(`${label}: HTTP ${response.status}`);
     } catch (error) {
-      if (error instanceof NonRetryableError) throw error;
+      if (error instanceof NonRetryableError || error instanceof VercelChallengeError) throw error;
       lastError = error;
     }
     if (attempt < config.maxRetries) await sleep(RETRY_BASE_MS * (attempt + 1));
@@ -1939,7 +1959,7 @@ export function passesDataFilters(metrics: Record<string, any>, monthEnd: Record
 // Per-fund update
 // ---------------------------------------------------------------------------
 
-type RunStats = { updated: number; unchanged: number; skipped: number; failed: number };
+type RunStats = { updated: number; unchanged: number; skipped: number; failed: number; challenged: string[] };
 
 // --- metrics contract (STANDARD.md section 9a) -----------------------------
 export const OFFICIAL_RETURNS_BASIS = 'official Global X fund page NAV Performance (monthly series)';
@@ -2151,7 +2171,14 @@ async function updateFund(
 
   let pageHtml = '';
   {
-    pageHtml = await fetchText(globalxFundPageUrl(ticker), browserHeaders(), config, `${ticker} fund page`);
+    try {
+      pageHtml = await fetchText(globalxFundPageUrl(ticker), browserHeaders(), config, `${ticker} fund page`);
+    } catch (error) {
+      // the challenge mid-run: this fund like SKIP_GLOBALX (published figures kept, Yahoo refreshed) when it was published before
+      if (!(error instanceof VercelChallengeError) || !previousEntry || !previousMeta) throw error;
+      stats.challenged.push(ticker);
+      return updateHistoryOnly(fund, previousEntry, config, stats);
+    }
     if (config.storeRawDownloads) {
       await writeIfChanged(path.join(API_ROOT, 'raw', `${ticker}-fund-page.html`), pageHtml);
     }
@@ -2746,7 +2773,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   const deadlineAt = startedAt + (options.deadlineMs ?? SOFT_DEADLINE_MS);
   outputPrintConfig('Global X', config);
   resetSecState();
-  const stats: RunStats = { updated: 0, unchanged: 0, skipped: 0, failed: 0 };
+  const stats: RunStats = { updated: 0, unchanged: 0, skipped: 0, failed: 0, challenged: [] };
 
   // The lineup table is the catalog: it lists every fund, its asset class, the
   // declared distribution frequency and the headline figures.
@@ -2763,8 +2790,20 @@ export async function main(env: Record<string, string | undefined> = process.env
     }
   }
 
+  let home: string | null = null;
   if (!config.skipGlobalX) {
-    const home = await fetchText(GLOBALX_LINEUP_URL, browserHeaders(), config, 'Global X home page');
+    try {
+      home = await fetchText(GLOBALX_LINEUP_URL, browserHeaders(), config, 'Global X home page');
+    } catch (error) {
+      // nothing published yet: nothing to keep, the run fails as before
+      if (!(error instanceof VercelChallengeError) || !Object.keys(previous).length) throw error;
+      config.skipGlobalX = true;
+      const warning = challengeWarning(error.message, Object.values(previous) as Record<string, unknown>[]);
+      console.log(warning);
+      if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `### Global X\n\n${warning}\n`, 'utf8');
+    }
+  }
+  if (home !== null) {
     if (config.storeRawDownloads) await writeIfChanged(path.join(API_ROOT, 'raw', 'lineup.html'), home);
     lineup = parseGlobalXLineup(home);
     if (!lineup.length) throw new Error('lineup: no ETF table rows were found on globalxetfs.com/explore');
@@ -2907,6 +2946,11 @@ export async function main(env: Record<string, string | undefined> = process.env
     }
   }
 
+  if (stats.challenged.length) {
+    const warning = `WARNING globalxetfs.com answered the Vercel challenge for ${stats.challenged.length} fund page(s) (${stats.challenged.sort().join(', ')}): their published Global X figures are kept, Yahoo history refreshed`;
+    console.log(warning);
+    if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `### Global X\n\n${warning}\n`, 'utf8');
+  }
   console.log(output.summary(startedAt));
   console.log(outputCounts(counts.funds, counts.holdings, counts.history));
   if (attempted.length > 0 && stats.failed === attempted.length) {
