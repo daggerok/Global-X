@@ -45,6 +45,7 @@ import {
   runtimeControls,
   sanitizeTicker,
   setFetchTuningForTests,
+  challengeWarning,
   toIsoDate,
   withMetricsContract,
   writeIfChanged,
@@ -445,7 +446,10 @@ function yahooJson(close = 10, dividend = false): unknown {
   return { chart: { result: [{ timestamp: [1790380800, 1790467200], indicators: { quote: [{ close: [close, close + 1], volume: [100, 200] }], adjclose: [{ adjclose: [close, close + 1] }] }, events: { dividends: dividend ? { '1790467200': { amount: 0.25, date: 1790467200 } } : {} }, meta: dividend ? { exchangeName: 'PCX', dataGranularity: '1d', firstTradeDate: 1790380800 } : { exchangeName: 'PCX' } }] } };
 }
 
-function installMock(funds: () => MockFund[], hooks: { delayMs?: number; failYahoo?: Set<string>; calls?: string[] } = {}) {
+// globalxetfs.com behind the Vercel bot challenge (red since 2026-11-27): HTTP 429 with x-vercel-mitigated: challenge
+const challenged = () => new Response('<html>Vercel Security Checkpoint</html>', { status: 429, headers: { 'x-vercel-mitigated': 'challenge' } });
+
+function installMock(funds: () => MockFund[], hooks: { delayMs?: number; failYahoo?: Set<string>; calls?: string[]; challenge?: 'lineup' | string[]; close?: number } = {}) {
   const original = globalThis.fetch;
   const state = { inFlight: 0, peak: 0, calls: hooks.calls ?? ([] as string[]) };
   globalThis.fetch = (async (input: any) => {
@@ -455,8 +459,9 @@ function installMock(funds: () => MockFund[], hooks: { delayMs?: number; failYah
     state.peak = Math.max(state.peak, state.inFlight);
     try {
       if (hooks.delayMs) await new Promise((resolve) => setTimeout(resolve, hooks.delayMs));
-      if (url === 'https://www.globalxetfs.com/explore') return new Response(lineupPage(funds()));
+      if (url === 'https://www.globalxetfs.com/explore') return hooks.challenge === 'lineup' ? challenged() : new Response(lineupPage(funds()));
       const fundMatch = /globalxetfs\.com\/funds\/([a-z]+)\/?$/.exec(url);
+      if (fundMatch && Array.isArray(hooks.challenge) && hooks.challenge.includes(fundMatch[1].toUpperCase())) return challenged();
       if (fundMatch) {
         const fund = funds().find((f) => f.ticker.toLowerCase() === fundMatch[1]);
         if (!fund || fund.pageOk === false) return new Response('blocked', { status: 500 });
@@ -470,7 +475,7 @@ function installMock(funds: () => MockFund[], hooks: { delayMs?: number; failYah
       if (url.includes('finance.yahoo.com')) {
         const ticker = /chart\/([A-Z]+)\?/.exec(url)![1];
         if (hooks.failYahoo?.has(ticker)) return new Response('no', { status: 404 });
-        return new Response(JSON.stringify(yahooJson(10, DIVIDEND_CHART_URL.test(url))));
+        return new Response(JSON.stringify(yahooJson(hooks.close ?? 10, DIVIDEND_CHART_URL.test(url))));
       }
       return new Response('not mocked', { status: 404 });
     } finally {
@@ -831,6 +836,43 @@ describe("pipeline 4", () => {
     await run(dir, { EDGAR_FALLBACK: "true", TICKERS: "AAA,CCC" });
     expect(snapshot(dir)).toEqual(second);
     expect(lines.some((line) => /AAA/.test(line) && /failed/.test(line) && /not newer than the published holdings \(2026-09-30\)/.test(line))).toBe(true);
+  });
+
+  test("Vercel challenge on the lineup: SKIP_GLOBALX by itself, never retried, holdings kept, Yahoo refreshed, a warning, green; the site answering again is normal mode", async () => {
+    const dir = fresh(); installMock(() => THREE); quiet();
+    await run(dir);
+    const holdings = readFileSync(join(dir, "funds", "AAA", "holdings", "001.json"), "utf8");
+    const history = readFileSync(join(dir, "funds", "AAA", "history", "001.json"), "utf8");
+    const lines: string[] = []; console.log = (...a: unknown[]) => { lines.push(a.join(" ")); };
+    const calls: string[] = [];
+    installMock(() => THREE, { challenge: "lineup", calls, close: 12 });
+    await run(dir, { MAX_RETRIES: "3" });
+    expect(lines.filter((l) => l.startsWith("WARNING globalxetfs.com answered the Vercel challenge"))).toEqual([
+      "WARNING globalxetfs.com answered the Vercel challenge (Global X home page: HTTP 429, x-vercel-mitigated: challenge): SKIP_GLOBALX for this run, the published Global X holdings and figures are kept (newest holdings date 2026-09-25, 3 of 3 funds), Yahoo prices and history are refreshed; the next run tries the site again",
+    ]);
+    expect(calls.filter((u) => u.includes("globalxetfs.com"))).toEqual(["https://www.globalxetfs.com/explore"]);
+    expect(readFileSync(join(dir, "funds", "AAA", "holdings", "001.json"), "utf8")).toBe(holdings);
+    expect(readFileSync(join(dir, "funds", "AAA", "history", "001.json"), "utf8")).not.toBe(history);
+    expect(index(dir).funds.map((f: any) => f.ticker)).toEqual(["AAA", "BBB", "CCC"]);
+    calls.length = 0; installMock(() => THREE, { calls, close: 12 }); quiet();
+    await run(dir);
+    expect(calls.some((u) => u.endsWith("/funds/aaa/"))).toBe(true);
+    // nothing published yet: nothing to keep, the challenge fails the run as before
+    installMock(() => THREE, { challenge: "lineup" });
+    await expect(run(fresh())).rejects.toThrow("HTTP 429, x-vercel-mitigated: challenge");
+    expect(challengeWarning("x", [])).toContain("newest holdings date unknown, 0 of 0 funds");
+  });
+
+  test("Vercel challenge on one fund page: that fund keeps its published figures and gets fresh Yahoo history, the others update, a warning", async () => {
+    const dir = fresh(); installMock(() => THREE); quiet();
+    await run(dir);
+    const holdings = readFileSync(join(dir, "funds", "BBB", "holdings", "001.json"), "utf8");
+    const lines: string[] = []; console.log = (...a: unknown[]) => { lines.push(a.join(" ")); };
+    installMock(() => THREE, { challenge: ["BBB"], close: 12 });
+    await run(dir);
+    expect(lines).toContain("WARNING globalxetfs.com answered the Vercel challenge for 1 fund page(s) (BBB): their published Global X figures are kept, Yahoo history refreshed");
+    expect(readFileSync(join(dir, "funds", "BBB", "holdings", "001.json"), "utf8")).toBe(holdings);
+    expect(index(dir).funds.find((f: any) => f.ticker === "BBB").dataFile).toBe("./funds/BBB/meta.json");
   });
 
   test("writeIfChanged goes through a temp file and leaves only the target", async () => {
