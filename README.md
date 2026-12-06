@@ -160,6 +160,10 @@ A bounded or partly failed run preserves previously published files. `TICKERS` c
 
 Config keys, `CONTROL_NAMES`, `--help` and this table are kept in sync by `scripts/update-data.test.ts`. `HISTORICAL_PAGE_SIZE` still works as an environment alias of `HISTORY_PAGE_SIZE`, and every control also accepts a `GLOBALX_<NAME>` environment variable that wins over the plain name (an explicitly empty value counts).
 
+The data commit of the workflow (and of `investments/scripts/update-data.sh`) is the shared `scripts/data-commit.ts`: a run whose values did not change commits nothing (our own `generatedAt`-like stamps are ignored, issuer dates such as `asOf` are data), every data commit is `chore(data): update data`, and 10 or more data commits in a row at the tip of `main` become one commit (`--force-with-lease`, the files stay the same and no other commit is rewritten; repository variable `SQUASH_AFTER`, `0` = never).
+
+The data schedule of the workflow: it starts every workday at 9:30 and 20:00 New York time, minutes computed for this repo from measured run times so that the data apps sharing a source start one after another instead of all at once. `scripts/slot-guard.ts` lets one successful run serve a slot (morning 9:30 to 19:59, evening 20:00 to 9:29): a late or second automatic start (the schedule, or a dispatch with `advanced` `{"starter":"..."}`) ends green in seconds, a manual run always runs.
+
 ### Examples
 
 ```bash
