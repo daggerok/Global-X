@@ -531,6 +531,11 @@ describe("pipeline", () => {
     await run(dir);
     const idx = index(dir);
     expect(idx.funds.map((f: any) => f.ticker)).toEqual(["AAA", "BBB", "CCC"]);
+    // ranges.json (shared price-ranges block) from the same Yahoo daily chart request: the mock has two closes (10 and 11, 2026-09-26 and 2026-09-27),
+    // too short for any window, so every window is null (never a range since listing)
+    const ranges = JSON.parse(readFileSync(join(dir, "ranges.json"), "utf8"));
+    expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([["1W", "1M", "1Q", "6M", "1Y", "2Y", "3Y", "5Y", "10Y"], { symbols: 3 }, ["AAA", "BBB", "CCC"]]);
+    expect(ranges.ranges.AAA).toEqual({ asOf: "2026-09-27", close: 11, since: "2026-09-26", low: Array(9).fill(null), high: Array(9).fill(null) });
     for (const f of idx.funds) {
       expect(f.dataFile).toBe(`./funds/${f.ticker}/meta.json`);
       expect(existsSync(join(dir, "funds", f.ticker, "meta.json"))).toBe(true);
