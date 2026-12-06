@@ -2,7 +2,7 @@
   "ticker": "COPX",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 4180,
+  "totalRows": 4184,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,30 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-08",
+      "Close": "36.71",
+      "Adj Close": "33.76",
+      "Volume": "421700"
+    },
+    {
+      "Date": "2022-12-07",
+      "Close": "35.94",
+      "Adj Close": "33.05",
+      "Volume": "382500"
+    },
+    {
+      "Date": "2022-12-06",
+      "Close": "36.07",
+      "Adj Close": "33.17",
+      "Volume": "369400"
+    },
+    {
+      "Date": "2022-12-05",
+      "Close": "36.17",
+      "Adj Close": "33.26",
+      "Volume": "999800"
+    },
     {
       "Date": "2022-12-02",
       "Close": "36.94",
@@ -5985,30 +6009,6 @@
       "Close": "18.43",
       "Adj Close": "15.47",
       "Volume": "29800"
-    },
-    {
-      "Date": "2018-12-19",
-      "Close": "18.60",
-      "Adj Close": "15.61",
-      "Volume": "11900"
-    },
-    {
-      "Date": "2018-12-18",
-      "Close": "18.91",
-      "Adj Close": "15.87",
-      "Volume": "58500"
-    },
-    {
-      "Date": "2018-12-17",
-      "Close": "18.96",
-      "Adj Close": "15.92",
-      "Volume": "10800"
-    },
-    {
-      "Date": "2018-12-14",
-      "Close": "19.12",
-      "Adj Close": "16.05",
-      "Volume": "10400"
     }
   ]
 }

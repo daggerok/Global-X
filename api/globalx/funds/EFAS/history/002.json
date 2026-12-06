@@ -2,7 +2,7 @@
   "ticker": "EFAS",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2502,
+  "totalRows": 2506,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,30 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-08",
+      "Close": "13.56",
+      "Adj Close": "10.71",
+      "Volume": "3400"
+    },
+    {
+      "Date": "2022-12-07",
+      "Close": "13.43",
+      "Adj Close": "10.61",
+      "Volume": "1000"
+    },
+    {
+      "Date": "2022-12-06",
+      "Close": "13.49",
+      "Adj Close": "10.65",
+      "Volume": "3300"
+    },
+    {
+      "Date": "2022-12-05",
+      "Close": "13.44",
+      "Adj Close": "10.61",
+      "Volume": "2300"
+    },
     {
       "Date": "2022-12-02",
       "Close": "13.70",
@@ -5985,30 +6009,6 @@
       "Close": "15.22",
       "Adj Close": "9.52",
       "Volume": "4600"
-    },
-    {
-      "Date": "2018-12-19",
-      "Close": "15.19",
-      "Adj Close": "9.50",
-      "Volume": "300"
-    },
-    {
-      "Date": "2018-12-18",
-      "Close": "15.24",
-      "Adj Close": "9.54",
-      "Volume": "1700"
-    },
-    {
-      "Date": "2018-12-17",
-      "Close": "15.29",
-      "Adj Close": "9.57",
-      "Volume": "5300"
-    },
-    {
-      "Date": "2018-12-14",
-      "Close": "15.43",
-      "Adj Close": "9.66",
-      "Volume": "3300"
     }
   ]
 }

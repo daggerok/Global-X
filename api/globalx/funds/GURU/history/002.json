@@ -2,7 +2,7 @@
   "ticker": "GURU",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3643,
+  "totalRows": 3647,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,30 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-08",
+      "Close": "35.17",
+      "Adj Close": "34.80",
+      "Volume": "1000"
+    },
+    {
+      "Date": "2022-12-07",
+      "Close": "34.85",
+      "Adj Close": "34.48",
+      "Volume": "500"
+    },
+    {
+      "Date": "2022-12-06",
+      "Close": "34.91",
+      "Adj Close": "34.54",
+      "Volume": "800"
+    },
+    {
+      "Date": "2022-12-05",
+      "Close": "35.21",
+      "Adj Close": "34.84",
+      "Volume": "1500"
+    },
     {
       "Date": "2022-12-02",
       "Close": "36.11",
@@ -5985,30 +6009,6 @@
       "Close": "27.35",
       "Adj Close": "26.01",
       "Volume": "10100"
-    },
-    {
-      "Date": "2018-12-19",
-      "Close": "27.90",
-      "Adj Close": "26.53",
-      "Volume": "10800"
-    },
-    {
-      "Date": "2018-12-18",
-      "Close": "28.39",
-      "Adj Close": "26.99",
-      "Volume": "3100"
-    },
-    {
-      "Date": "2018-12-17",
-      "Close": "28.18",
-      "Adj Close": "26.80",
-      "Volume": "8100"
-    },
-    {
-      "Date": "2018-12-14",
-      "Close": "28.99",
-      "Adj Close": "27.57",
-      "Volume": "5600"
     }
   ]
 }

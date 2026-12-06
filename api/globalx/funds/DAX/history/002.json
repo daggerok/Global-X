@@ -2,7 +2,7 @@
   "ticker": "DAX",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3043,
+  "totalRows": 3047,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,30 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-08",
+      "Close": "26.10",
+      "Adj Close": "23.91",
+      "Volume": "21400"
+    },
+    {
+      "Date": "2022-12-07",
+      "Close": "26.04",
+      "Adj Close": "23.85",
+      "Volume": "2600"
+    },
+    {
+      "Date": "2022-12-06",
+      "Close": "25.90",
+      "Adj Close": "23.72",
+      "Volume": "8300"
+    },
+    {
+      "Date": "2022-12-05",
+      "Close": "26.11",
+      "Adj Close": "23.92",
+      "Volume": "4400"
+    },
     {
       "Date": "2022-12-02",
       "Close": "26.57",
@@ -5985,30 +6009,6 @@
       "Close": "24.09",
       "Adj Close": "19.59",
       "Volume": "4100"
-    },
-    {
-      "Date": "2018-12-19",
-      "Close": "24.24",
-      "Adj Close": "19.70",
-      "Volume": "5000"
-    },
-    {
-      "Date": "2018-12-18",
-      "Close": "24.47",
-      "Adj Close": "19.89",
-      "Volume": "4800"
-    },
-    {
-      "Date": "2018-12-17",
-      "Close": "23.98",
-      "Adj Close": "19.49",
-      "Volume": "13700"
-    },
-    {
-      "Date": "2018-12-14",
-      "Close": "24.55",
-      "Adj Close": "19.96",
-      "Volume": "2400"
     }
   ]
 }

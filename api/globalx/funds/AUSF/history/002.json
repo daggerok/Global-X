@@ -2,7 +2,7 @@
   "ticker": "AUSF",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2075,
+  "totalRows": 2079,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,30 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-08",
+      "Close": "31.65",
+      "Adj Close": "28.56",
+      "Volume": "6000"
+    },
+    {
+      "Date": "2022-12-07",
+      "Close": "31.62",
+      "Adj Close": "28.53",
+      "Volume": "2900"
+    },
+    {
+      "Date": "2022-12-06",
+      "Close": "31.54",
+      "Adj Close": "28.46",
+      "Volume": "12100"
+    },
+    {
+      "Date": "2022-12-05",
+      "Close": "31.88",
+      "Adj Close": "28.77",
+      "Volume": "16500"
+    },
     {
       "Date": "2022-12-02",
       "Close": "32.28",
@@ -5985,30 +6009,6 @@
       "Close": "21.97",
       "Adj Close": "17.43",
       "Volume": "37100"
-    },
-    {
-      "Date": "2018-12-19",
-      "Close": "22.37",
-      "Adj Close": "17.75",
-      "Volume": "31300"
-    },
-    {
-      "Date": "2018-12-18",
-      "Close": "22.64",
-      "Adj Close": "17.96",
-      "Volume": "7000"
-    },
-    {
-      "Date": "2018-12-17",
-      "Close": "22.70",
-      "Adj Close": "18.01",
-      "Volume": "120300"
-    },
-    {
-      "Date": "2018-12-14",
-      "Close": "23.17",
-      "Adj Close": "18.38",
-      "Volume": "27000"
     }
   ]
 }
