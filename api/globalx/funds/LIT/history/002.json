@@ -2,7 +2,7 @@
   "ticker": "LIT",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 4118,
+  "totalRows": 4119,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-09",
+      "Close": "66.70",
+      "Adj Close": "64.14",
+      "Volume": "514200"
+    },
     {
       "Date": "2022-12-08",
       "Close": "67.81",
@@ -6003,12 +6009,6 @@
       "Close": "26.93",
       "Adj Close": "24.54",
       "Volume": "326900"
-    },
-    {
-      "Date": "2018-12-20",
-      "Close": "27.24",
-      "Adj Close": "24.82",
-      "Volume": "389700"
     }
   ]
 }

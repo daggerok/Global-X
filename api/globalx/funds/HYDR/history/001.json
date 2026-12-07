@@ -2,7 +2,7 @@
   "ticker": "HYDR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1356,
+  "totalRows": 1357,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-07",
+      "Close": "33.26",
+      "Adj Close": "33.26",
+      "Volume": "20589"
+    },
     {
       "Date": "2026-12-04",
       "Close": "34.71",
@@ -6003,12 +6009,6 @@
       "Close": "60.75",
       "Adj Close": "57.66",
       "Volume": "4720"
-    },
-    {
-      "Date": "2022-12-09",
-      "Close": "59.60",
-      "Adj Close": "56.57",
-      "Volume": "1340"
     }
   ]
 }

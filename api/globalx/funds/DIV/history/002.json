@@ -2,7 +2,7 @@
   "ticker": "DIV",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3456,
+  "totalRows": 3457,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-09",
+      "Close": "19.09",
+      "Adj Close": "14.62",
+      "Volume": "91900"
+    },
     {
       "Date": "2022-12-08",
       "Close": "19.11",
@@ -6003,12 +6009,6 @@
       "Close": "22.17",
       "Adj Close": "12.83",
       "Volume": "81500"
-    },
-    {
-      "Date": "2018-12-20",
-      "Close": "22.45",
-      "Adj Close": "12.99",
-      "Volume": "299400"
     }
   ]
 }

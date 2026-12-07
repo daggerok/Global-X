@@ -2,7 +2,7 @@
   "ticker": "MLPA",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3679,
+  "totalRows": 3680,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-09",
+      "Close": "40.30",
+      "Adj Close": "29.78",
+      "Volume": "83500"
+    },
     {
       "Date": "2022-12-08",
       "Close": "40.69",
@@ -6003,12 +6009,6 @@
       "Close": "46.02",
       "Adj Close": "23.27",
       "Volume": "836750"
-    },
-    {
-      "Date": "2018-12-20",
-      "Close": "46.86",
-      "Adj Close": "23.69",
-      "Volume": "462283"
     }
   ]
 }

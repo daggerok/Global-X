@@ -2,7 +2,7 @@
   "ticker": "HERO",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1783,
+  "totalRows": 1784,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-07",
+      "Close": "28.58",
+      "Adj Close": "28.58",
+      "Volume": "4230"
+    },
     {
       "Date": "2026-12-04",
       "Close": "28.39",
@@ -6003,12 +6009,6 @@
       "Close": "18.98",
       "Adj Close": "18.25",
       "Volume": "19600"
-    },
-    {
-      "Date": "2022-12-09",
-      "Close": "18.88",
-      "Adj Close": "18.15",
-      "Volume": "24400"
     }
   ]
 }

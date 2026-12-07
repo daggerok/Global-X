@@ -2,7 +2,7 @@
   "ticker": "GOEX",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4045,
+  "totalRows": 4046,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2011-01-10",
+      "Close": "139.52",
+      "Adj Close": "71.53",
+      "Volume": "2813"
+    },
     {
       "Date": "2011-01-07",
       "Close": "138.08",

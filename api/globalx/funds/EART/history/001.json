@@ -2,7 +2,7 @@
   "ticker": "EART",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1219,
+  "totalRows": 1220,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-07",
+      "Close": "22.30",
+      "Adj Close": "22.30",
+      "Volume": "25714"
+    },
     {
       "Date": "2026-12-04",
       "Close": "22.65",
@@ -6003,12 +6009,6 @@
       "Close": "20.83",
       "Adj Close": "19.84",
       "Volume": "400"
-    },
-    {
-      "Date": "2022-12-09",
-      "Close": "20.99",
-      "Adj Close": "19.99",
-      "Volume": "2400"
     }
   ]
 }
