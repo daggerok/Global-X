@@ -2,7 +2,7 @@
   "ticker": "GXDW",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1781,
+  "totalRows": 1782,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-07",
+      "Close": "22.84",
+      "Adj Close": "22.84",
+      "Volume": "100"
+    },
     {
       "Date": "2026-12-04",
       "Close": "23.38",
@@ -6003,12 +6009,6 @@
       "Close": "25.01",
       "Adj Close": "23.54",
       "Volume": "7200"
-    },
-    {
-      "Date": "2022-12-09",
-      "Close": "25.03",
-      "Adj Close": "23.56",
-      "Volume": "5600"
     }
   ]
 }
