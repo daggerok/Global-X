@@ -536,6 +536,10 @@ describe("pipeline", () => {
     const ranges = JSON.parse(readFileSync(join(dir, "ranges.json"), "utf8"));
     expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([["1W", "1M", "1Q", "6M", "1Y", "2Y", "3Y", "5Y", "10Y"], { symbols: 3 }, ["AAA", "BBB", "CCC"]]);
     expect(ranges.ranges.AAA).toEqual({ asOf: "2026-09-27", close: 11, since: "2026-09-26", low: Array(9).fill(null), high: Array(9).fill(null) });
+    const candles = JSON.parse(readFileSync(join(dir, "candles.json"), "utf8"));
+    expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([["D", "W", "M", "Q", "Y"], { symbols: 3 }, ["AAA", "BBB", "CCC"]]);
+    // the two closes 10 and 11 on Sat 2026-09-26 and Sun 09-27: D has one empty slot, W starts on Monday 09-21, M, Q and Y hold both bars and nothing earlier, ath has no bar before September
+    expect(candles.candles.AAA).toEqual({ asOf: "2026-09-27", close: 11, since: "2026-09-26", D: [null, ["2026-09-26", 10, 10, 10], ["2026-09-27", 11, 11, 11]], W: [null, null, ["2026-09-21", 10, 11, 11]], M: [null, null, ["2026-09-01", 10, 11, 11]], Q: [null, null, ["2026-07-01", 10, 11, 11]], Y: [null, null, ["2026-01-01", 10, 11, 11]], ath: [null, null] });
     for (const f of idx.funds) {
       expect(f.dataFile).toBe(`./funds/${f.ticker}/meta.json`);
       expect(existsSync(join(dir, "funds", f.ticker, "meta.json"))).toBe(true);
