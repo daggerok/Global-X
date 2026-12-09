@@ -109,7 +109,7 @@ describe("controls", () => {
     expect(resolveControls(defaults, {}, {}, {})).toEqual(Object.fromEntries(Object.entries(defaults).map(([k, v]) => [k, String(v)])));
     expect(Object.keys(defaults).sort()).toEqual([...CONTROL_NAMES].sort());
     for (const [key, value] of Object.entries(defaults)) if (/^(PERFORMANCE|TOTAL_RETURN)_/.test(key)) expect(value).toBe(":");
-    expect(defaults.SEC_UA).toBe("daggerok ETF feed daggerok@gmail.com");
+    expect(defaults.SEC_UA).toBe("");
   });
 
   test("config defaults parse into the documented runtime values", async () => {
