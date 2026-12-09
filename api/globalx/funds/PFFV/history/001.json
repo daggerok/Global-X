@@ -2,7 +2,7 @@
   "ticker": "PFFV",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1621,
+  "totalRows": 1622,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-08",
+      "Close": "20.51",
+      "Adj Close": "20.51",
+      "Volume": "1586006"
+    },
     {
       "Date": "2026-12-07",
       "Close": "20.73",
@@ -6003,12 +6009,6 @@
       "Close": "23.26",
       "Adj Close": "17.41",
       "Volume": "69800"
-    },
-    {
-      "Date": "2022-12-12",
-      "Close": "23.04",
-      "Adj Close": "17.24",
-      "Volume": "106800"
     }
   ]
 }
