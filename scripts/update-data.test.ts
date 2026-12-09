@@ -925,7 +925,7 @@ describe("pipeline 5", () => {
       return new Response(JSON.stringify(payload));
     }) as unknown as typeof fetch;
     await run(dir);
-    await expect(run(dir, { SKIP_GLOBALX: "true" })).rejects.toThrow("every selected fund failed"); // history-only run: the fund is kept as published
+    await run(dir, { SKIP_GLOBALX: "true" }); // history-only run: the fund is kept as published and no longer failed (joinWindowedChart, 2026-12-09)
     expect(JSON.parse(readFileSync(join(dir, "funds", "AAA", "meta.json"), "utf8")).history.totalRows).toBe(2);
   });
 
@@ -981,6 +981,52 @@ describe("pipeline 5", () => {
     installMock(() => THREE);
     await run(dir);
     expect(lines).toEqual(["NEW FUNDS: CCC"]);
+  });
+
+  test("a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund", async () => {
+    const dir = fresh(); installMock(() => THREE); quiet();
+    await run(dir, { TICKERS: "AAA" });
+    const history = () => Object.fromEntries(Object.entries(snapshot(dir)).filter(([file]) => file.startsWith("/funds/AAA/history/")));
+    const published = history();
+    const meta = readFileSync(join(dir, "funds", "AAA", "meta.json"), "utf8");
+    const last = 1790467200; // the last published day (Sep 27 2026) of the default chart: closes 10 and 11
+    const chart = (timestamps: number[]) => {
+      const close = timestamps.map((ts) => (ts === last ? 11 : 10));
+      return new Response(JSON.stringify({ chart: { result: [{ timestamp: timestamps, indicators: { quote: [{ close, volume: close.map(() => 100) }], adjclose: [{ adjclose: close }] }, events: {}, meta: { exchangeName: "PCX" } }] } }));
+    };
+    let retry: number[] | null = null;
+    const chartUrls: string[] = [];
+    const base = globalThis.fetch;
+    globalThis.fetch = (async (input: any, init?: RequestInit) => {
+      const url = String(input);
+      if (/globalxetfs\.com\/funds\/aaa\/?$/.test(url)) return new Response((await (await base(input, init)).text()).replace("$$10.50", "$$10.75"));
+      if (!url.includes("finance.yahoo.com/v8/finance/chart/AAA?") || url.includes("includePrePost=false")) return base(input, init);
+      chartUrls.push(url);
+      return chart(url.includes("period1=0&") ? [last + 13 * 86_400] : retry ?? [last + 13 * 86_400]);
+    }) as unknown as typeof fetch;
+    const warned: string[] = [];
+    const realWarn = console.warn;
+    console.warn = (...args: unknown[]) => { warned.push(args.join(" ")); };
+    try {
+      // no overlap twice (Yahoo serves one bar of Oct 10): the history stays byte for byte, the new NAV is published, not failed
+      await run(dir, { TICKERS: "AAA" });
+      expect(history()).toEqual(published);
+      expect(readFileSync(join(dir, "funds", "AAA", "meta.json"), "utf8")).not.toBe(meta);
+      expect(readFileSync(join(dir, "funds", "AAA", "meta.json"), "utf8")).toContain("10.75");
+      expect(chartUrls.some((url) => url.includes(`period1=${last - 10 * 86_400}&`))).toBe(true); // Sep 27 minus 10 days
+      expect(warned.filter((line) => line.startsWith("[ chart    ] AAA:"))).toHaveLength(1);
+      expect(warned[warned.length - 1]).toContain("kept the published history");
+      expect(process.exitCode ?? 0).toBe(0);
+
+      // the request from Sep 17 overlaps the published days: joined, the history grows
+      retry = [last - 86_400, last, last + 13 * 86_400];
+      await run(dir, { TICKERS: "AAA" });
+      expect(JSON.parse(readFileSync(join(dir, "funds", "AAA", "meta.json"), "utf8")).history.totalRows).toBe(3);
+      expect(warned[warned.length - 1]).toContain("joined it");
+      expect(process.exitCode ?? 0).toBe(0);
+    } finally {
+      console.warn = realWarn;
+    }
   });
 });
 
