@@ -2,7 +2,7 @@
   "ticker": "TYLG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1013,
+  "totalRows": 1014,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-08",
+      "Close": "36.51",
+      "Adj Close": "36.51",
+      "Volume": "1300"
+    },
     {
       "Date": "2026-12-07",
       "Close": "36.03",
@@ -6002,12 +6008,6 @@
       "Date": "2022-12-13",
       "Close": "25.57",
       "Adj Close": "17.54",
-      "Volume": "100"
-    },
-    {
-      "Date": "2022-12-12",
-      "Close": "25.29",
-      "Adj Close": "17.35",
       "Volume": "100"
     }
   ]

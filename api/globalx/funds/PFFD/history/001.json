@@ -2,7 +2,7 @@
   "ticker": "PFFD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2320,
+  "totalRows": 2321,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-08",
+      "Close": "16.34",
+      "Adj Close": "16.34",
+      "Volume": "2978500"
+    },
     {
       "Date": "2026-12-07",
       "Close": "16.48",
@@ -6003,12 +6009,6 @@
       "Close": "20.30",
       "Adj Close": "15.81",
       "Volume": "1132700"
-    },
-    {
-      "Date": "2022-12-12",
-      "Close": "20.07",
-      "Adj Close": "15.63",
-      "Volume": "939000"
     }
   ]
 }
