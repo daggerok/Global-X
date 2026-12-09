@@ -2,7 +2,7 @@
   "ticker": "QDIV",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2111,
+  "totalRows": 2112,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-13",
+      "Close": "32.63",
+      "Adj Close": "28.91",
+      "Volume": "4900"
+    },
     {
       "Date": "2022-12-12",
       "Close": "32.50",
@@ -6003,12 +6009,6 @@
       "Close": "21.92",
       "Adj Close": "17.24",
       "Volume": "400"
-    },
-    {
-      "Date": "2018-12-24",
-      "Close": "21.03",
-      "Adj Close": "16.54",
-      "Volume": "600"
     }
   ]
 }

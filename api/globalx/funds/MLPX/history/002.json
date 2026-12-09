@@ -2,7 +2,7 @@
   "ticker": "MLPX",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3355,
+  "totalRows": 3356,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-13",
+      "Close": "41.81",
+      "Adj Close": "34.25",
+      "Volume": "64500"
+    },
     {
       "Date": "2022-12-12",
       "Close": "41.11",
@@ -6003,12 +6009,6 @@
       "Close": "32.88",
       "Adj Close": "20.76",
       "Volume": "1352233"
-    },
-    {
-      "Date": "2018-12-24",
-      "Close": "31.20",
-      "Adj Close": "19.70",
-      "Volume": "264133"
     }
   ]
 }

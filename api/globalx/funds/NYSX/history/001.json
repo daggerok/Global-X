@@ -2,7 +2,7 @@
   "ticker": "NYSX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 178,
+  "totalRows": 179,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-09",
+      "Close": "22.23",
+      "Adj Close": "22.23",
+      "Volume": "2846"
+    },
     {
       "Date": "2026-12-08",
       "Close": "22.13",

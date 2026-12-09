@@ -2,7 +2,7 @@
   "ticker": "URA",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4046,
+  "totalRows": 4047,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2011-01-12",
+      "Close": "123.30",
+      "Adj Close": "81.27",
+      "Volume": "72133"
+    },
     {
       "Date": "2011-01-11",
       "Close": "118.02",

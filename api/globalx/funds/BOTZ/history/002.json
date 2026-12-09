@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2574,
+  "totalRows": 2575,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-13",
+      "Close": "21.95",
+      "Adj Close": "21.72",
+      "Volume": "632300"
+    },
     {
       "Date": "2022-12-12",
       "Close": "21.49",
@@ -6003,12 +6009,6 @@
       "Close": "16.78",
       "Adj Close": "16.11",
       "Volume": "1555600"
-    },
-    {
-      "Date": "2018-12-24",
-      "Close": "16.06",
-      "Adj Close": "15.42",
-      "Volume": "1601000"
     }
   ]
 }
