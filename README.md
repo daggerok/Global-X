@@ -44,7 +44,7 @@ Run `bun ./scripts/update-data.ts -h` (or `--help`) to print every control with 
 
 Defaults live in `scripts/update-data.config.json`, a flat JSON object that lists every supported control as a string. Precedence: file defaults < `advanced` JSON < nonblank workflow inputs < protected Actions variable/env. A blank workflow input inherits the file value, and `advanced` may set a key to an empty string on purpose. Unknown keys, non-scalar values and values with line breaks are rejected, and the CLI and the workflow use the same `resolveControls`.
 
-The **Update Global X ETF data** GitHub Actions workflow (`.github/workflows/update-data.yml`) exposes the main controls as manual inputs plus an `advanced` JSON object for any other control, runs weekly on Sunday at 00:00 UTC, and commits `api/globalx` and nothing else. The protected `SEC_UA` repository variable wins over the file and inputs when it is nonblank. All supplied filters use **AND** logic.
+The **Update Global X ETF data** GitHub Actions workflow (`.github/workflows/update-data.yml`) exposes the main controls as manual inputs plus an `advanced` JSON object for any other control, runs weekly on Sunday at 00:00 UTC, and commits `api/globalx` and nothing else. the repository secret `SEC_UA` wins over the file and inputs when it is nonblank. All supplied filters use **AND** logic.
 
 ### Data sources
 
@@ -154,7 +154,7 @@ Every `funds[].metrics` object also carries `dividendYieldBasis`, a short code f
 | `EDGAR_FALLBACK` | `false` | Use SEC N-PORT-P if a holdings CSV is unavailable; off by default because EDGAR can reject GitHub-hosted runners. |
 | `SKIP_YAHOO` / `SKIP_GLOBALX` | `false` | `SKIP_YAHOO` keeps the published history. `SKIP_GLOBALX` keeps every published figure and only refreshes the Yahoo history of already published funds. The run switches to it by itself when globalxetfs.com answers the Vercel bot challenge (HTTP 429 with `x-vercel-mitigated: challenge`, never retried or solved): it prints a `WARNING` line with the newest kept holdings date (also in the run summary) and stays green; the next run tries the site again. A challenged fund page alone keeps that fund the same way. |
 | `STORE_RAW_DOWNLOADS` | `false` | Keep raw catalog, fund pages and CSV samples under `api/globalx/raw`. |
-| `SEC_UA` | `daggerok ETF feed daggerok@gmail.com` | Declared User-Agent for SEC EDGAR, redacted in config logs; the protected `SEC_UA` Actions variable wins in the workflow. |
+| `SEC_UA` | the line of `~/.config/daggerok/sec-ua` | SEC User-Agent with your contact (`<your name> <your email>`); SEC policy requires automated tools to declare one. Never in a repo file. Order: the environment variable `SEC_UA` (your shell; in the workflow the repository secret `SEC_UA`, masked, passed only to the updater step, never a workflow input), else the one line of `~/.config/daggerok/sec-ua` (outside every repo: the first run of `investments/scripts/update-data.sh` asks for it once and saves it there), else blank: no request reaches SEC EDGAR, the EDGAR fallback is skipped with one `[ notice   ]` line and the published data is kept. Redacted in logs |
 | `VERBOSE` | `false` | Print per-fund retry and fallback notices. |
 | `USE_SYSTEM_CA` | `auto` | TLS trust store: `auto` restarts the updater once with Bun's `--use-system-ca` when a request fails with an untrusted-certificate error; `true` always uses the system CA store; `false` never restarts. Not an individual workflow input: use `advanced`, the config file or the CLI environment. |
 
