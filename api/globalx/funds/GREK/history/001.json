@@ -2,7 +2,7 @@
   "ticker": "GREK",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 3772,
+  "totalRows": 3773,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-10",
+      "Close": "78.39",
+      "Adj Close": "78.39",
+      "Volume": "5150"
+    },
     {
       "Date": "2026-12-09",
       "Close": "77.96",
@@ -6003,12 +6009,6 @@
       "Close": "27.04",
       "Adj Close": "23.50",
       "Volume": "3700"
-    },
-    {
-      "Date": "2022-12-14",
-      "Close": "27.13",
-      "Adj Close": "23.58",
-      "Volume": "62100"
     }
   ]
 }
