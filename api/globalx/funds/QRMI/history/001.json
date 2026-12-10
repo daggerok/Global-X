@@ -2,7 +2,7 @@
   "ticker": "QRMI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1327,
+  "totalRows": 1328,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-09",
+      "Close": "14.22",
+      "Adj Close": "14.22",
+      "Volume": "1500"
+    },
     {
       "Date": "2026-12-08",
       "Close": "14.21",
@@ -6003,12 +6009,6 @@
       "Close": "18.16",
       "Adj Close": "11.20",
       "Volume": "52700"
-    },
-    {
-      "Date": "2022-12-13",
-      "Close": "18.17",
-      "Adj Close": "11.20",
-      "Volume": "43400"
     }
   ]
 }
