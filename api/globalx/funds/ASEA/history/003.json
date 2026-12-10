@@ -2,7 +2,7 @@
   "ticker": "ASEA",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 3976,
+  "totalRows": 3977,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2018-12-26",
+      "Close": "15.64",
+      "Adj Close": "11.78",
+      "Volume": "500"
+    },
     {
       "Date": "2018-12-24",
       "Close": "15.44",
@@ -6003,12 +6009,6 @@
       "Close": "15.37",
       "Adj Close": "10.70",
       "Volume": "15200"
-    },
-    {
-      "Date": "2015-01-06",
-      "Close": "15.18",
-      "Adj Close": "10.57",
-      "Volume": "14300"
     }
   ]
 }

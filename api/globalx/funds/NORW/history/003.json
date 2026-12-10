@@ -2,7 +2,7 @@
   "ticker": "NORW",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 4354,
+  "totalRows": 4355,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2018-12-26",
+      "Close": "19.85",
+      "Adj Close": "14.13",
+      "Volume": "8500"
+    },
     {
       "Date": "2018-12-24",
       "Close": "19.33",
@@ -6003,12 +6009,6 @@
       "Close": "21.38",
       "Adj Close": "13.74",
       "Volume": "9600"
-    },
-    {
-      "Date": "2015-01-06",
-      "Close": "21.35",
-      "Adj Close": "13.72",
-      "Volume": "18800"
     }
   ]
 }
