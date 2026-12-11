@@ -2,7 +2,7 @@
   "ticker": "COLO",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4488,
+  "totalRows": 4489,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-11",
+      "Close": "41.44",
+      "Adj Close": "41.44",
+      "Volume": "5020"
+    },
     {
       "Date": "2026-12-10",
       "Close": "41.26",
@@ -6003,12 +6009,6 @@
       "Close": "19.87",
       "Adj Close": "15.32",
       "Volume": "12300"
-    },
-    {
-      "Date": "2022-12-15",
-      "Close": "20.12",
-      "Adj Close": "15.51",
-      "Volume": "14000"
     }
   ]
 }

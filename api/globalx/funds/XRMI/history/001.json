@@ -2,7 +2,7 @@
   "ticker": "XRMI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1329,
+  "totalRows": 1330,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-11",
+      "Close": "16.11",
+      "Adj Close": "16.11",
+      "Volume": "149"
+    },
     {
       "Date": "2026-12-10",
       "Close": "16.11",
@@ -6003,12 +6009,6 @@
       "Close": "20.59",
       "Adj Close": "12.84",
       "Volume": "3600"
-    },
-    {
-      "Date": "2022-12-15",
-      "Close": "20.87",
-      "Adj Close": "13.02",
-      "Volume": "1900"
     }
   ]
 }

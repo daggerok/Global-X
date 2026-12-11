@@ -2,7 +2,7 @@
   "ticker": "CATH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2673,
+  "totalRows": 2674,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-11",
+      "Close": "83.61",
+      "Adj Close": "83.61",
+      "Volume": "1837"
+    },
     {
       "Date": "2026-12-10",
       "Close": "83.64",
@@ -6003,12 +6009,6 @@
       "Close": "46.99",
       "Adj Close": "45.08",
       "Volume": "38100"
-    },
-    {
-      "Date": "2022-12-15",
-      "Close": "47.49",
-      "Adj Close": "45.56",
-      "Volume": "53500"
     }
   ]
 }
