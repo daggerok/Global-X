@@ -2,7 +2,7 @@
   "ticker": "QYLD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3267,
+  "totalRows": 3268,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-14",
+      "Close": "16.71",
+      "Adj Close": "10.28",
+      "Volume": "3562300"
+    },
     {
       "Date": "2022-12-13",
       "Close": "16.66",
@@ -6003,12 +6009,6 @@
       "Close": "21.34",
       "Adj Close": "8.24",
       "Volume": "222000"
-    },
-    {
-      "Date": "2018-12-26",
-      "Close": "20.60",
-      "Adj Close": "7.95",
-      "Volume": "308500"
     }
   ]
 }

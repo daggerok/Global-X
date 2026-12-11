@@ -2,7 +2,7 @@
   "ticker": "LNGX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 279,
+  "totalRows": 280,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-10",
+      "Close": "42.51",
+      "Adj Close": "42.51",
+      "Volume": "18300"
+    },
     {
       "Date": "2026-12-09",
       "Close": "43.29",

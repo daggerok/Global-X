@@ -2,7 +2,7 @@
   "ticker": "LIT",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4121,
+  "totalRows": 4122,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2015-01-06",
+      "Close": "22.02",
+      "Adj Close": "18.98",
+      "Volume": "6350"
+    },
     {
       "Date": "2015-01-05",
       "Close": "22.02",
@@ -6003,12 +6009,6 @@
       "Close": "45.72",
       "Adj Close": "37.88",
       "Volume": "86550"
-    },
-    {
-      "Date": "2011-01-13",
-      "Close": "45.88",
-      "Adj Close": "38.01",
-      "Volume": "118950"
     }
   ]
 }
