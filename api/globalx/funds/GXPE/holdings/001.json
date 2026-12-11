@@ -2,7 +2,7 @@
   "ticker": "GXPE",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 24,
+  "totalRows": 25,
   "headers": [
     "Name",
     "Ticker",
@@ -14,22 +14,242 @@
   ],
   "rows": [
     {
+      "Name": "EXXONMOBIL HOLDINGS CORP",
+      "Ticker": "XOM",
+      "Identifier": "BVSRPD7",
+      "Weight": "29.10%",
+      "Market Value": "422,973.27",
+      "Shares Held": "2,627.00",
+      "Asset Category": "Equity",
+      "Price": "161.01"
+    },
+    {
+      "Name": "CHEVRON CORP",
+      "Ticker": "CVX",
+      "Identifier": "2838555",
+      "Weight": "16.87%",
+      "Market Value": "245,163.36",
+      "Shares Held": "1,167.00",
+      "Asset Category": "Equity",
+      "Price": "210.08"
+    },
+    {
+      "Name": "CONOCOPHILLIPS",
+      "Ticker": "COP",
+      "Identifier": "2685717",
+      "Weight": "7.13%",
+      "Market Value": "103,698.40",
+      "Shares Held": "767.00",
+      "Asset Category": "Equity",
+      "Price": "135.2"
+    },
+    {
+      "Name": "MARATHON PETROLEUM CORP",
+      "Ticker": "MPC",
+      "Identifier": "B3K3L40",
+      "Weight": "4.39%",
+      "Market Value": "63,764.94",
+      "Shares Held": "178.00",
+      "Asset Category": "Equity",
+      "Price": "358.23"
+    },
+    {
+      "Name": "VALERO ENERGY CORP",
+      "Ticker": "VLO",
+      "Identifier": "2041364",
+      "Weight": "4.34%",
+      "Market Value": "63,144.15",
+      "Shares Held": "183.00",
+      "Asset Category": "Equity",
+      "Price": "345.05"
+    },
+    {
+      "Name": "PHILLIPS 66",
+      "Ticker": "PSX",
+      "Identifier": "B78C4Y8",
+      "Weight": "4.32%",
+      "Market Value": "62,737.65",
+      "Shares Held": "255.00",
+      "Asset Category": "Equity",
+      "Price": "246.03"
+    },
+    {
+      "Name": "WILLIAMS COS INC",
+      "Ticker": "WMB",
+      "Identifier": "2967181",
+      "Weight": "3.80%",
+      "Market Value": "55,181.56",
+      "Shares Held": "781.00",
+      "Asset Category": "Equity",
+      "Price": "70.65500640204866"
+    },
+    {
+      "Name": "EOG RESOURCES INC",
+      "Ticker": "EOG",
+      "Identifier": "2318024",
+      "Weight": "3.42%",
+      "Market Value": "49,704.48",
+      "Shares Held": "336.00",
+      "Asset Category": "Equity",
+      "Price": "147.93"
+    },
+    {
+      "Name": "SLB LTD",
+      "Ticker": "SLB",
+      "Identifier": "2779201",
+      "Weight": "3.02%",
+      "Market Value": "43,831.78",
+      "Shares Held": "941.00",
+      "Asset Category": "Equity",
+      "Price": "46.58"
+    },
+    {
+      "Name": "CHENIERE ENERGY INC",
+      "Ticker": "LNG",
+      "Identifier": "2654364",
+      "Weight": "2.85%",
+      "Market Value": "41,388.36",
+      "Shares Held": "129.00",
+      "Asset Category": "Equity",
+      "Price": "320.84"
+    },
+    {
+      "Name": "TARGA RESOURCES CORP",
+      "Ticker": "TRGP",
+      "Identifier": "B55PZY3",
+      "Weight": "2.84%",
+      "Market Value": "41,218.40",
+      "Shares Held": "134.00",
+      "Asset Category": "Equity",
+      "Price": "307.6"
+    },
+    {
+      "Name": "KINDER MORGAN INC",
+      "Ticker": "KMI",
+      "Identifier": "B3NQ4P8",
+      "Weight": "2.67%",
+      "Market Value": "38,756.30",
+      "Shares Held": "1,210.00",
+      "Asset Category": "Equity",
+      "Price": "32.03"
+    },
+    {
+      "Name": "ONEOK INC",
+      "Ticker": "OKE",
+      "Identifier": "BWJJFW8",
+      "Weight": "2.56%",
+      "Market Value": "37,136.45",
+      "Shares Held": "403.00",
+      "Asset Category": "Equity",
+      "Price": "92.14999999999999"
+    },
+    {
+      "Name": "BAKER HUGHES CO",
+      "Ticker": "BKR",
+      "Identifier": "BDHLTQ5",
+      "Weight": "2.04%",
+      "Market Value": "29,620.48",
+      "Shares Held": "634.00",
+      "Asset Category": "Equity",
+      "Price": "46.72"
+    },
+    {
+      "Name": "DEVON ENERGY CORP",
+      "Ticker": "DVN",
+      "Identifier": "2480677",
+      "Weight": "2.00%",
+      "Market Value": "29,122.08",
+      "Shares Held": "676.00",
+      "Asset Category": "Equity",
+      "Price": "43.08000000000001"
+    },
+    {
+      "Name": "OCCIDENTAL PETROLEUM CORP",
+      "Ticker": "OXY",
+      "Identifier": "2655408",
+      "Weight": "1.74%",
+      "Market Value": "25,238.40",
+      "Shares Held": "480.00",
+      "Asset Category": "Equity",
+      "Price": "52.58000000000001"
+    },
+    {
+      "Name": "DIAMONDBACK ENERGY INC",
+      "Ticker": "FANG",
+      "Identifier": "B7Y8YR3",
+      "Weight": "1.59%",
+      "Market Value": "23,104.00",
+      "Shares Held": "128.00",
+      "Asset Category": "Equity",
+      "Price": "180.5"
+    },
+    {
+      "Name": "EQT CORP",
+      "Ticker": "EQT",
+      "Identifier": "2319414",
+      "Weight": "1.35%",
+      "Market Value": "19,557.12",
+      "Shares Held": "384.00",
+      "Asset Category": "Equity",
+      "Price": "50.93"
+    },
+    {
+      "Name": "HALLIBURTON CO",
+      "Ticker": "HAL",
+      "Identifier": "2405302",
+      "Weight": "1.10%",
+      "Market Value": "15,931.21",
+      "Shares Held": "527.00",
+      "Asset Category": "Equity",
+      "Price": "30.23"
+    },
+    {
+      "Name": "TECHNIPFMC PLC",
+      "Ticker": "FTI",
+      "Identifier": "BDSFG98",
+      "Weight": "1.03%",
+      "Market Value": "15,034.62",
+      "Shares Held": "249.00",
+      "Asset Category": "Equity",
+      "Price": "60.38"
+    },
+    {
+      "Name": "EXPAND ENERGY CORP",
+      "Ticker": "EXE",
+      "Identifier": "BMZ5LZ5",
+      "Weight": "0.83%",
+      "Market Value": "12,106.38",
+      "Shares Held": "143.00",
+      "Asset Category": "Equity",
+      "Price": "84.66"
+    },
+    {
       "Name": "TEXAS PACIFIC LAND CORP",
       "Ticker": "TPL",
       "Identifier": "BM99VY2",
-      "Weight": "0.69%",
-      "Market Value": "10,162.05",
+      "Weight": "0.68%",
+      "Market Value": "9,907.86",
       "Shares Held": "37.00",
       "Asset Category": "Equity",
-      "Price": "274.65"
+      "Price": "267.78"
+    },
+    {
+      "Name": "VANGUARD ENERGY ETF",
+      "Ticker": "VDE",
+      "Identifier": "B031N66",
+      "Weight": "0.21%",
+      "Market Value": "3,079.44",
+      "Shares Held": "18.00",
+      "Asset Category": "Fund",
+      "Price": "171.08"
     },
     {
       "Name": "OTHER PAYABLE & RECEIVABLES",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "0.39%",
-      "Market Value": "5,753.80",
-      "Shares Held": "5,753.80",
+      "Weight": "0.07%",
+      "Market Value": "1,095.01",
+      "Shares Held": "1,095.01",
       "Asset Category": "Cash",
       "Price": "1.0"
     },
@@ -37,221 +257,11 @@
       "Name": "CASH",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "0.14%",
-      "Market Value": "2,051.10",
-      "Shares Held": "2,051.10",
+      "Weight": "0.06%",
+      "Market Value": "798.00",
+      "Shares Held": "798.00",
       "Asset Category": "Cash",
       "Price": "1.0"
-    },
-    {
-      "Name": "EXXONMOBIL HOLDINGS CORP",
-      "Ticker": "XOM",
-      "Identifier": "BVSRPD7",
-      "Weight": "29.06%",
-      "Market Value": "429,015.37",
-      "Shares Held": "2,627.00",
-      "Asset Category": "Equity",
-      "Price": "163.31"
-    },
-    {
-      "Name": "CHEVRON CORP",
-      "Ticker": "CVX",
-      "Identifier": "2838555",
-      "Weight": "16.79%",
-      "Market Value": "247,835.79",
-      "Shares Held": "1,167.00",
-      "Asset Category": "Equity",
-      "Price": "212.37"
-    },
-    {
-      "Name": "CONOCOPHILLIPS",
-      "Ticker": "COP",
-      "Identifier": "2685717",
-      "Weight": "7.07%",
-      "Market Value": "104,404.04",
-      "Shares Held": "767.00",
-      "Asset Category": "Equity",
-      "Price": "136.12"
-    },
-    {
-      "Name": "MARATHON PETROLEUM CORP",
-      "Ticker": "MPC",
-      "Identifier": "B3K3L40",
-      "Weight": "4.41%",
-      "Market Value": "65,130.20",
-      "Shares Held": "178.00",
-      "Asset Category": "Equity",
-      "Price": "365.9"
-    },
-    {
-      "Name": "VALERO ENERGY CORP",
-      "Ticker": "VLO",
-      "Identifier": "2041364",
-      "Weight": "4.31%",
-      "Market Value": "63,603.48",
-      "Shares Held": "183.00",
-      "Asset Category": "Equity",
-      "Price": "347.56"
-    },
-    {
-      "Name": "PHILLIPS 66",
-      "Ticker": "PSX",
-      "Identifier": "B78C4Y8",
-      "Weight": "4.28%",
-      "Market Value": "63,166.51",
-      "Shares Held": "253.00",
-      "Asset Category": "Equity",
-      "Price": "249.67"
-    },
-    {
-      "Name": "WILLIAMS COS INC",
-      "Ticker": "WMB",
-      "Identifier": "2967181",
-      "Weight": "3.85%",
-      "Market Value": "56,911.84",
-      "Shares Held": "776.00",
-      "Asset Category": "Equity",
-      "Price": "73.33999999999999"
-    },
-    {
-      "Name": "EOG RESOURCES INC",
-      "Ticker": "EOG",
-      "Identifier": "2318024",
-      "Weight": "3.42%",
-      "Market Value": "50,436.96",
-      "Shares Held": "336.00",
-      "Asset Category": "Equity",
-      "Price": "150.11"
-    },
-    {
-      "Name": "SLB LTD",
-      "Ticker": "SLB",
-      "Identifier": "2779201",
-      "Weight": "3.10%",
-      "Market Value": "45,732.60",
-      "Shares Held": "941.00",
-      "Asset Category": "Equity",
-      "Price": "48.6"
-    },
-    {
-      "Name": "CHENIERE ENERGY INC",
-      "Ticker": "LNG",
-      "Identifier": "2654364",
-      "Weight": "2.83%",
-      "Market Value": "41,718.60",
-      "Shares Held": "129.00",
-      "Asset Category": "Equity",
-      "Price": "323.4"
-    },
-    {
-      "Name": "TARGA RESOURCES CORP",
-      "Ticker": "TRGP",
-      "Identifier": "B55PZY3",
-      "Weight": "2.79%",
-      "Market Value": "41,261.88",
-      "Shares Held": "132.00",
-      "Asset Category": "Equity",
-      "Price": "312.59"
-    },
-    {
-      "Name": "KINDER MORGAN INC",
-      "Ticker": "KMI",
-      "Identifier": "B3NQ4P8",
-      "Weight": "2.67%",
-      "Market Value": "39,393.27",
-      "Shares Held": "1,197.00",
-      "Asset Category": "Equity",
-      "Price": "32.91"
-    },
-    {
-      "Name": "ONEOK INC",
-      "Ticker": "OKE",
-      "Identifier": "BWJJFW8",
-      "Weight": "2.51%",
-      "Market Value": "37,097.58",
-      "Shares Held": "398.00",
-      "Asset Category": "Equity",
-      "Price": "93.21000000000001"
-    },
-    {
-      "Name": "BAKER HUGHES CO",
-      "Ticker": "BKR",
-      "Identifier": "BDHLTQ5",
-      "Weight": "2.07%",
-      "Market Value": "30,498.72",
-      "Shares Held": "626.00",
-      "Asset Category": "Equity",
-      "Price": "48.72"
-    },
-    {
-      "Name": "DEVON ENERGY CORP",
-      "Ticker": "DVN",
-      "Identifier": "2480677",
-      "Weight": "1.99%",
-      "Market Value": "29,372.20",
-      "Shares Held": "676.00",
-      "Asset Category": "Equity",
-      "Price": "43.45"
-    },
-    {
-      "Name": "OCCIDENTAL PETROLEUM CORP",
-      "Ticker": "OXY",
-      "Identifier": "2655408",
-      "Weight": "1.73%",
-      "Market Value": "25,490.52",
-      "Shares Held": "471.00",
-      "Asset Category": "Equity",
-      "Price": "54.12"
-    },
-    {
-      "Name": "DIAMONDBACK ENERGY INC",
-      "Ticker": "FANG",
-      "Identifier": "B7Y8YR3",
-      "Weight": "1.58%",
-      "Market Value": "23,328.00",
-      "Shares Held": "128.00",
-      "Asset Category": "Equity",
-      "Price": "182.25"
-    },
-    {
-      "Name": "EQT CORP",
-      "Ticker": "EQT",
-      "Identifier": "2319414",
-      "Weight": "1.33%",
-      "Market Value": "19,626.24",
-      "Shares Held": "384.00",
-      "Asset Category": "Equity",
-      "Price": "51.11000000000001"
-    },
-    {
-      "Name": "HALLIBURTON CO",
-      "Ticker": "HAL",
-      "Identifier": "2405302",
-      "Weight": "1.12%",
-      "Market Value": "16,584.69",
-      "Shares Held": "527.00",
-      "Asset Category": "Equity",
-      "Price": "31.47"
-    },
-    {
-      "Name": "TECHNIPFMC PLC",
-      "Ticker": "FTI",
-      "Identifier": "BDSFG98",
-      "Weight": "1.06%",
-      "Market Value": "15,677.04",
-      "Shares Held": "249.00",
-      "Asset Category": "Equity",
-      "Price": "62.96"
-    },
-    {
-      "Name": "EXPAND ENERGY CORP",
-      "Ticker": "EXE",
-      "Identifier": "BMZ5LZ5",
-      "Weight": "0.82%",
-      "Market Value": "12,124.97",
-      "Shares Held": "143.00",
-      "Asset Category": "Equity",
-      "Price": "84.78999999999999"
     }
   ]
 }

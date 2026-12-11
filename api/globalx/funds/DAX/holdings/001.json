@@ -14,172 +14,432 @@
   ],
   "rows": [
     {
-      "Name": "CASH",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-0.08%",
-      "Market Value": "-145,422.33",
-      "Shares Held": "-145,422.33",
-      "Asset Category": "Cash",
-      "Price": "1.0"
+      "Name": "SIEMENS AG-REG",
+      "Ticker": "SIE GR",
+      "Identifier": "5727973",
+      "Weight": "11.04%",
+      "Market Value": "20,525,880.04",
+      "Shares Held": "71,612.00",
+      "Asset Category": "Equity",
+      "Price": "286.6262643132436"
+    },
+    {
+      "Name": "SAP SE",
+      "Ticker": "SAP GR",
+      "Identifier": "4846288",
+      "Weight": "10.62%",
+      "Market Value": "19,736,933.16",
+      "Shares Held": "98,086.00",
+      "Asset Category": "Equity",
+      "Price": "201.2206957160043"
+    },
+    {
+      "Name": "ALLIANZ SE-REG",
+      "Ticker": "ALV GR",
+      "Identifier": "5231485",
+      "Weight": "9.96%",
+      "Market Value": "18,508,166.58",
+      "Shares Held": "37,118.00",
+      "Asset Category": "Equity",
+      "Price": "498.6304914057869"
+    },
+    {
+      "Name": "AIRBUS SE",
+      "Ticker": "AIR GR",
+      "Identifier": "4012346",
+      "Weight": "6.70%",
+      "Market Value": "12,457,025.47",
+      "Shares Held": "57,415.00",
+      "Asset Category": "Equity",
+      "Price": "216.9646515718889"
+    },
+    {
+      "Name": "SIEMENS ENERGY AG",
+      "Ticker": "ENR GR",
+      "Identifier": "BMTVQK9",
+      "Weight": "6.11%",
+      "Market Value": "11,353,911.21",
+      "Shares Held": "84,003.00",
+      "Asset Category": "Equity",
+      "Price": "135.1607824720546"
+    },
+    {
+      "Name": "DEUTSCHE TELEKOM AG-REG",
+      "Ticker": "DTE GR",
+      "Identifier": "5842359",
+      "Weight": "5.26%",
+      "Market Value": "9,776,397.88",
+      "Shares Held": "337,907.00",
+      "Asset Category": "Equity",
+      "Price": "28.93221472180215"
+    },
+    {
+      "Name": "MUENCHENER RUECKVER AG-REG",
+      "Ticker": "MUV2 GR",
+      "Identifier": "5294121",
+      "Weight": "4.21%",
+      "Market Value": "7,835,327.71",
+      "Shares Held": "12,374.00",
+      "Asset Category": "Equity",
+      "Price": "633.2089631485372"
+    },
+    {
+      "Name": "INFINEON TECHNOLOGIES AG",
+      "Ticker": "IFX GR",
+      "Identifier": "5889505",
+      "Weight": "3.37%",
+      "Market Value": "6,265,465.14",
+      "Shares Held": "127,431.00",
+      "Asset Category": "Equity",
+      "Price": "49.16751135908844"
+    },
+    {
+      "Name": "DEUTSCHE BOERSE AG",
+      "Ticker": "DB1 GR",
+      "Identifier": "7021963",
+      "Weight": "3.35%",
+      "Market Value": "6,219,560.89",
+      "Shares Held": "18,183.00",
+      "Asset Category": "Equity",
+      "Price": "342.0536154649948"
+    },
+    {
+      "Name": "DEUTSCHE BANK AG-REGISTERED",
+      "Ticker": "DBK GR",
+      "Identifier": "5750355",
+      "Weight": "3.27%",
+      "Market Value": "6,087,894.40",
+      "Shares Held": "186,414.00",
+      "Asset Category": "Equity",
+      "Price": "32.6579248339717"
+    },
+    {
+      "Name": "DHL AG",
+      "Ticker": "DHL GR",
+      "Identifier": "4617859",
+      "Weight": "3.19%",
+      "Market Value": "5,936,538.36",
+      "Shares Held": "92,307.00",
+      "Asset Category": "Equity",
+      "Price": "64.31298124735936"
+    },
+    {
+      "Name": "BAYER AG-REG",
+      "Ticker": "BAYN GR",
+      "Identifier": "5069211",
+      "Weight": "3.00%",
+      "Market Value": "5,567,616.47",
+      "Shares Held": "95,861.00",
+      "Asset Category": "Equity",
+      "Price": "58.0801000406839"
+    },
+    {
+      "Name": "BASF SE",
+      "Ticker": "BAS GR",
+      "Identifier": "5086577",
+      "Weight": "2.56%",
+      "Market Value": "4,752,048.36",
+      "Shares Held": "87,073.00",
+      "Asset Category": "Equity",
+      "Price": "54.5754523216152"
+    },
+    {
+      "Name": "E.ON SE",
+      "Ticker": "EOAN GR",
+      "Identifier": "4942904",
+      "Weight": "2.49%",
+      "Market Value": "4,631,867.03",
+      "Shares Held": "219,037.00",
+      "Asset Category": "Equity",
+      "Price": "21.14650506535425"
+    },
+    {
+      "Name": "RWE AG",
+      "Ticker": "RWE GR",
+      "Identifier": "4768962",
+      "Weight": "2.38%",
+      "Market Value": "4,428,914.23",
+      "Shares Held": "68,589.00",
+      "Asset Category": "Equity",
+      "Price": "64.57178600067067"
+    },
+    {
+      "Name": "RHEINMETALL AG",
+      "Ticker": "RHM GR",
+      "Identifier": "5334588",
+      "Weight": "2.15%",
+      "Market Value": "3,989,507.62",
+      "Shares Held": "4,545.00",
+      "Asset Category": "Equity",
+      "Price": "877.7794543454346"
+    },
+    {
+      "Name": "ADIDAS AG",
+      "Ticker": "ADS GR",
+      "Identifier": "4031976",
+      "Weight": "1.68%",
+      "Market Value": "3,121,339.10",
+      "Shares Held": "17,548.00",
+      "Asset Category": "Equity",
+      "Price": "177.8743503533166"
+    },
+    {
+      "Name": "MERCEDES-BENZ GROUP AG",
+      "Ticker": "MBG GR",
+      "Identifier": "5529027",
+      "Weight": "1.47%",
+      "Market Value": "2,734,893.22",
+      "Shares Held": "70,225.00",
+      "Asset Category": "Equity",
+      "Price": "38.94472367390531"
+    },
+    {
+      "Name": "DAIMLER TRUCK HOLDING AG",
+      "Ticker": "DTG GR",
+      "Identifier": "BP6VLQ4",
+      "Weight": "1.32%",
+      "Market Value": "2,450,472.94",
+      "Shares Held": "50,622.00",
+      "Asset Category": "Equity",
+      "Price": "48.40727233218759"
+    },
+    {
+      "Name": "HEIDELBERG MATERIALS AG",
+      "Ticker": "HEI GR",
+      "Identifier": "5120679",
+      "Weight": "1.32%",
+      "Market Value": "2,448,414.34",
+      "Shares Held": "12,283.00",
+      "Asset Category": "Equity",
+      "Price": "199.3335781160954"
+    },
+    {
+      "Name": "FRESENIUS SE & CO KGAA",
+      "Ticker": "FRE GR",
+      "Identifier": "BT7JGG0",
+      "Weight": "1.19%",
+      "Market Value": "2,202,345.63",
+      "Shares Held": "40,140.00",
+      "Asset Category": "Equity",
+      "Price": "54.86660762331838"
+    },
+    {
+      "Name": "MERCK KGAA",
+      "Ticker": "MRK GR",
+      "Identifier": "4741844",
+      "Weight": "1.13%",
+      "Market Value": "2,102,048.28",
+      "Shares Held": "12,621.00",
+      "Asset Category": "Equity",
+      "Price": "166.5516425005942"
+    },
+    {
+      "Name": "MTU AERO ENGINES AG",
+      "Ticker": "MTX GR",
+      "Identifier": "B09DHL9",
+      "Weight": "1.08%",
+      "Market Value": "2,006,826.84",
+      "Shares Held": "5,269.00",
+      "Asset Category": "Equity",
+      "Price": "380.8743290947049"
+    },
+    {
+      "Name": "BAYERISCHE MOTOREN WERKE AG",
+      "Ticker": "BMW GR",
+      "Identifier": "5756029",
+      "Weight": "1.05%",
+      "Market Value": "1,961,892.36",
+      "Shares Held": "32,593.00",
+      "Asset Category": "Equity",
+      "Price": "60.19367226091492"
+    },
+    {
+      "Name": "HANNOVER RUECK SE",
+      "Ticker": "HNR1 GR",
+      "Identifier": "4511809",
+      "Weight": "1.00%",
+      "Market Value": "1,868,162.27",
+      "Shares Held": "5,837.00",
+      "Asset Category": "Equity",
+      "Price": "320.0552115812918"
+    },
+    {
+      "Name": "SIEMENS HEALTHINEERS AG",
+      "Ticker": "SHL GR",
+      "Identifier": "BD594Y4",
+      "Weight": "0.92%",
+      "Market Value": "1,700,956.88",
+      "Shares Held": "36,303.00",
+      "Asset Category": "Equity",
+      "Price": "46.85444398534556"
     },
     {
       "Name": "HENKEL AG & CO KGAA",
       "Ticker": "HEN3 GR",
       "Identifier": "5076705",
       "Weight": "0.75%",
-      "Market Value": "1,430,800.91",
+      "Market Value": "1,401,713.72",
       "Shares Held": "14,788.00",
       "Asset Category": "Equity",
-      "Price": "96.75418650256965"
+      "Price": "94.78724100622127"
     },
     {
       "Name": "VONOVIA SE",
       "Ticker": "VNA GR",
       "Identifier": "BBJPFY1",
       "Weight": "0.75%",
-      "Market Value": "1,423,386.21",
+      "Market Value": "1,397,580.34",
       "Shares Held": "71,191.00",
       "Asset Category": "Equity",
-      "Price": "19.99390667359638"
+      "Price": "19.63141885912545"
     },
     {
       "Name": "VOLKSWAGEN AG",
       "Ticker": "VOW3 GR",
       "Identifier": "5497168",
       "Weight": "0.74%",
-      "Market Value": "1,412,492.06",
+      "Market Value": "1,371,222.27",
       "Shares Held": "20,101.00",
       "Asset Category": "Equity",
-      "Price": "70.26974080891499"
+      "Price": "68.21661957116561"
     },
     {
       "Name": "SYMRISE AG",
       "Ticker": "SY1 GR",
       "Identifier": "B1JB4K8",
       "Weight": "0.72%",
-      "Market Value": "1,372,599.94",
+      "Market Value": "1,348,007.20",
       "Shares Held": "12,954.00",
       "Asset Category": "Equity",
-      "Price": "105.9595445422263"
+      "Price": "104.0610776594102"
     },
     {
       "Name": "COMMERZBANK AG",
       "Ticker": "CBK GR",
       "Identifier": "B90LKT4",
-      "Weight": "0.70%",
-      "Market Value": "1,334,970.73",
+      "Weight": "0.72%",
+      "Market Value": "1,334,809.19",
       "Shares Held": "39,085.00",
       "Asset Category": "Equity",
-      "Price": "34.15557707560445"
+      "Price": "34.15144403223743"
     },
     {
       "Name": "GEA GROUP AG",
       "Ticker": "G1A GR",
       "Identifier": "4557104",
       "Weight": "0.61%",
-      "Market Value": "1,158,386.56",
+      "Market Value": "1,128,872.69",
       "Shares Held": "14,786.00",
       "Asset Category": "Equity",
-      "Price": "78.34347085080482"
+      "Price": "76.34740227241986"
     },
     {
       "Name": "QIAGEN N.V.",
       "Ticker": "QIA GR",
       "Identifier": "BV6JKC9",
-      "Weight": "0.52%",
-      "Market Value": "994,882.04",
+      "Weight": "0.53%",
+      "Market Value": "982,596.15",
       "Shares Held": "20,166.00",
       "Asset Category": "Equity",
-      "Price": "49.33462461568978"
+      "Price": "48.72538678964594"
     },
     {
       "Name": "CONTINENTAL AG",
       "Ticker": "CON GR",
       "Identifier": "4598589",
       "Weight": "0.46%",
-      "Market Value": "872,413.87",
+      "Market Value": "847,290.49",
       "Shares Held": "10,558.00",
       "Asset Category": "Equity",
-      "Price": "82.63059954536844"
+      "Price": "80.25104091684031"
     },
     {
       "Name": "FRESENIUS MEDICAL CARE AG",
       "Ticker": "FME GR",
       "Identifier": "5129074",
       "Weight": "0.42%",
-      "Market Value": "806,320.25",
+      "Market Value": "788,510.69",
       "Shares Held": "19,630.00",
       "Asset Category": "Equity",
-      "Price": "41.07591696383087"
+      "Price": "40.16865461029037"
     },
     {
       "Name": "BEIERSDORF AG",
       "Ticker": "BEI GR",
       "Identifier": "5107401",
-      "Weight": "0.40%",
-      "Market Value": "750,934.88",
+      "Weight": "0.39%",
+      "Market Value": "733,277.81",
       "Shares Held": "8,588.00",
       "Asset Category": "Equity",
-      "Price": "87.44001863064742"
+      "Price": "85.38400209594784"
     },
     {
       "Name": "DAX MINI FUTURE DEC26",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "0.37%",
-      "Market Value": "708,056.32",
+      "Market Value": "690,496.47",
       "Shares Held": "5.00",
       "Asset Category": "Future",
-      "Price": "141611.264"
+      "Price": "138099.294"
     },
     {
       "Name": "BRENNTAG SE",
       "Ticker": "BNR GR",
       "Identifier": "B4YVF56",
-      "Weight": "0.37%",
-      "Market Value": "695,916.35",
+      "Weight": "0.36%",
+      "Market Value": "666,124.18",
       "Shares Held": "11,260.00",
       "Asset Category": "Equity",
-      "Price": "61.80429396092362"
+      "Price": "59.15845293072825"
     },
     {
       "Name": "ZALANDO SE",
       "Ticker": "ZAL GR",
       "Identifier": "BQV0SV7",
       "Weight": "0.36%",
-      "Market Value": "679,441.10",
+      "Market Value": "661,131.14",
       "Shares Held": "21,795.00",
       "Asset Category": "Equity",
-      "Price": "31.17417297545309"
+      "Price": "30.33407387015371"
     },
     {
       "Name": "SCOUT24 SE",
       "Ticker": "G24 GR",
       "Identifier": "BYT9340",
       "Weight": "0.35%",
-      "Market Value": "661,464.81",
+      "Market Value": "644,347.00",
       "Shares Held": "6,695.00",
       "Asset Category": "Equity",
-      "Price": "98.7998222554145"
+      "Price": "96.24301717699775"
     },
     {
       "Name": "HOCHTIEF AG",
       "Ticker": "HOT GR",
       "Identifier": "5108664",
       "Weight": "0.34%",
-      "Market Value": "649,653.44",
+      "Market Value": "640,163.26",
       "Shares Held": "1,701.00",
       "Asset Category": "Equity",
-      "Price": "381.9244209288653"
+      "Price": "376.3452439741329"
     },
     {
       "Name": "OTHER PAYABLE & RECEIVABLES",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "0.29%",
-      "Market Value": "551,024.22",
-      "Shares Held": "551,024.22",
+      "Market Value": "544,957.99",
+      "Shares Held": "544,957.99",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "CASH",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.08%",
+      "Market Value": "-145,422.30",
+      "Shares Held": "-145,422.30",
       "Asset Category": "Cash",
       "Price": "1.0"
     },
@@ -187,271 +447,11 @@
       "Name": "EURO",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "0.12%",
-      "Market Value": "219,891.96",
-      "Shares Held": "202,087.31",
+      "Weight": "0.11%",
+      "Market Value": "206,706.61",
+      "Shares Held": "191,687.31",
       "Asset Category": "Equity",
-      "Price": "1.088103750799593"
-    },
-    {
-      "Name": "SIEMENS AG-REG",
-      "Ticker": "SIE GR",
-      "Identifier": "5727973",
-      "Weight": "10.93%",
-      "Market Value": "20,808,879.58",
-      "Shares Held": "71,612.00",
-      "Asset Category": "Equity",
-      "Price": "290.5781095347148"
-    },
-    {
-      "Name": "SAP SE",
-      "Ticker": "SAP GR",
-      "Identifier": "4846288",
-      "Weight": "10.84%",
-      "Market Value": "20,621,935.00",
-      "Shares Held": "98,086.00",
-      "Asset Category": "Equity",
-      "Price": "210.243408845299"
-    },
-    {
-      "Name": "ALLIANZ SE-REG",
-      "Ticker": "ALV GR",
-      "Identifier": "5231485",
-      "Weight": "10.02%",
-      "Market Value": "19,071,324.77",
-      "Shares Held": "37,118.00",
-      "Asset Category": "Equity",
-      "Price": "513.8025963144565"
-    },
-    {
-      "Name": "AIRBUS SE",
-      "Ticker": "AIR GR",
-      "Identifier": "4012346",
-      "Weight": "6.62%",
-      "Market Value": "12,604,024.08",
-      "Shares Held": "57,415.00",
-      "Asset Category": "Equity",
-      "Price": "219.5249339022903"
-    },
-    {
-      "Name": "SIEMENS ENERGY AG",
-      "Ticker": "ENR GR",
-      "Identifier": "BMTVQK9",
-      "Weight": "6.18%",
-      "Market Value": "11,763,692.26",
-      "Shares Held": "84,003.00",
-      "Asset Category": "Equity",
-      "Price": "140.0389540849731"
-    },
-    {
-      "Name": "DEUTSCHE TELEKOM AG-REG",
-      "Ticker": "DTE GR",
-      "Identifier": "5842359",
-      "Weight": "5.21%",
-      "Market Value": "9,912,595.58",
-      "Shares Held": "337,907.00",
-      "Asset Category": "Equity",
-      "Price": "29.33527739881092"
-    },
-    {
-      "Name": "MUENCHENER RUECKVER AG-REG",
-      "Ticker": "MUV2 GR",
-      "Identifier": "5294121",
-      "Weight": "4.14%",
-      "Market Value": "7,876,554.63",
-      "Shares Held": "12,374.00",
-      "Asset Category": "Equity",
-      "Price": "636.5407006626798"
-    },
-    {
-      "Name": "INFINEON TECHNOLOGIES AG",
-      "Ticker": "IFX GR",
-      "Identifier": "5889505",
-      "Weight": "3.37%",
-      "Market Value": "6,409,473.00",
-      "Shares Held": "127,431.00",
-      "Asset Category": "Equity",
-      "Price": "50.29759634625798"
-    },
-    {
-      "Name": "DEUTSCHE BOERSE AG",
-      "Ticker": "DB1 GR",
-      "Identifier": "7021963",
-      "Weight": "3.35%",
-      "Market Value": "6,374,724.00",
-      "Shares Held": "18,183.00",
-      "Asset Category": "Equity",
-      "Price": "350.5870318429302"
-    },
-    {
-      "Name": "DEUTSCHE BANK AG-REGISTERED",
-      "Ticker": "DBK GR",
-      "Identifier": "5750355",
-      "Weight": "3.29%",
-      "Market Value": "6,251,460.21",
-      "Shares Held": "186,414.00",
-      "Asset Category": "Equity",
-      "Price": "33.53535791303229"
-    },
-    {
-      "Name": "DHL AG",
-      "Ticker": "DHL GR",
-      "Identifier": "4617859",
-      "Weight": "3.21%",
-      "Market Value": "6,110,744.89",
-      "Shares Held": "92,307.00",
-      "Asset Category": "Equity",
-      "Price": "66.2002328100794"
-    },
-    {
-      "Name": "BAYER AG-REG",
-      "Ticker": "BAYN GR",
-      "Identifier": "5069211",
-      "Weight": "3.01%",
-      "Market Value": "5,726,438.64",
-      "Shares Held": "95,861.00",
-      "Asset Category": "Equity",
-      "Price": "59.73689654812697"
-    },
-    {
-      "Name": "BASF SE",
-      "Ticker": "BAS GR",
-      "Identifier": "5086577",
-      "Weight": "2.60%",
-      "Market Value": "4,940,923.53",
-      "Shares Held": "87,073.00",
-      "Asset Category": "Equity",
-      "Price": "56.74461118831326"
-    },
-    {
-      "Name": "E.ON SE",
-      "Ticker": "EOAN GR",
-      "Identifier": "4942904",
-      "Weight": "2.45%",
-      "Market Value": "4,659,448.93",
-      "Shares Held": "219,037.00",
-      "Asset Category": "Equity",
-      "Price": "21.2724285394705"
-    },
-    {
-      "Name": "RWE AG",
-      "Ticker": "RWE GR",
-      "Identifier": "4768962",
-      "Weight": "2.34%",
-      "Market Value": "4,449,556.79",
-      "Shares Held": "68,589.00",
-      "Asset Category": "Equity",
-      "Price": "64.8727462129496"
-    },
-    {
-      "Name": "RHEINMETALL AG",
-      "Ticker": "RHM GR",
-      "Identifier": "5334588",
-      "Weight": "2.05%",
-      "Market Value": "3,904,912.79",
-      "Shares Held": "4,545.00",
-      "Asset Category": "Equity",
-      "Price": "859.1667304730473"
-    },
-    {
-      "Name": "ADIDAS AG",
-      "Ticker": "ADS GR",
-      "Identifier": "4031976",
-      "Weight": "1.71%",
-      "Market Value": "3,246,942.32",
-      "Shares Held": "17,548.00",
-      "Asset Category": "Equity",
-      "Price": "185.0320446774561"
-    },
-    {
-      "Name": "MERCEDES-BENZ GROUP AG",
-      "Ticker": "MBG GR",
-      "Identifier": "5529027",
-      "Weight": "1.48%",
-      "Market Value": "2,812,728.91",
-      "Shares Held": "70,225.00",
-      "Asset Category": "Equity",
-      "Price": "40.05309946600214"
-    },
-    {
-      "Name": "DAIMLER TRUCK HOLDING AG",
-      "Ticker": "DTG GR",
-      "Identifier": "BP6VLQ4",
-      "Weight": "1.33%",
-      "Market Value": "2,534,322.30",
-      "Shares Held": "50,622.00",
-      "Asset Category": "Equity",
-      "Price": "50.0636541424677"
-    },
-    {
-      "Name": "HEIDELBERG MATERIALS AG",
-      "Ticker": "HEI GR",
-      "Identifier": "5120679",
-      "Weight": "1.32%",
-      "Market Value": "2,515,326.59",
-      "Shares Held": "12,283.00",
-      "Asset Category": "Equity",
-      "Price": "204.7811275746967"
-    },
-    {
-      "Name": "FRESENIUS SE & CO KGAA",
-      "Ticker": "FRE GR",
-      "Identifier": "BT7JGG0",
-      "Weight": "1.21%",
-      "Market Value": "2,294,762.52",
-      "Shares Held": "40,140.00",
-      "Asset Category": "Equity",
-      "Price": "57.16897159940209"
-    },
-    {
-      "Name": "MERCK KGAA",
-      "Ticker": "MRK GR",
-      "Identifier": "4741844",
-      "Weight": "1.13%",
-      "Market Value": "2,157,447.64",
-      "Shares Held": "12,621.00",
-      "Asset Category": "Equity",
-      "Price": "170.9411013390381"
-    },
-    {
-      "Name": "MTU AERO ENGINES AG",
-      "Ticker": "MTX GR",
-      "Identifier": "B09DHL9",
-      "Weight": "1.06%",
-      "Market Value": "2,019,812.95",
-      "Shares Held": "5,269.00",
-      "Asset Category": "Equity",
-      "Price": "383.3389542607705"
-    },
-    {
-      "Name": "BAYERISCHE MOTOREN WERKE AG",
-      "Ticker": "BMW GR",
-      "Identifier": "5756029",
-      "Weight": "1.06%",
-      "Market Value": "2,018,643.09",
-      "Shares Held": "32,593.00",
-      "Asset Category": "Equity",
-      "Price": "61.93486607553769"
-    },
-    {
-      "Name": "HANNOVER RUECK SE",
-      "Ticker": "HNR1 GR",
-      "Identifier": "4511809",
-      "Weight": "1.00%",
-      "Market Value": "1,900,297.49",
-      "Shares Held": "5,837.00",
-      "Asset Category": "Equity",
-      "Price": "325.5606458797328"
-    },
-    {
-      "Name": "SIEMENS HEALTHINEERS AG",
-      "Ticker": "SHL GR",
-      "Identifier": "BD594Y4",
-      "Weight": "0.92%",
-      "Market Value": "1,749,123.36",
-      "Shares Held": "36,303.00",
-      "Asset Category": "Equity",
-      "Price": "48.18123460871003"
+      "Price": "1.078353126245029"
     }
   ]
 }

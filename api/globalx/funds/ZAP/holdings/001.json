@@ -14,82 +14,482 @@
   ],
   "rows": [
     {
+      "Name": "DUKE ENERGY CORP",
+      "Ticker": "DUK",
+      "Identifier": "B7VD3F2",
+      "Weight": "4.37%",
+      "Market Value": "20,248,799.22",
+      "Shares Held": "156,858.00",
+      "Asset Category": "Equity",
+      "Price": "129.09"
+    },
+    {
+      "Name": "CONSOLIDATED EDISON INC",
+      "Ticker": "ED",
+      "Identifier": "2216850",
+      "Weight": "4.35%",
+      "Market Value": "20,154,081.30",
+      "Shares Held": "169,690.00",
+      "Asset Category": "Equity",
+      "Price": "118.77"
+    },
+    {
+      "Name": "DOMINION ENERGY INC",
+      "Ticker": "D",
+      "Identifier": "2542049",
+      "Weight": "4.25%",
+      "Market Value": "19,682,612.40",
+      "Shares Held": "299,720.00",
+      "Asset Category": "Equity",
+      "Price": "65.67"
+    },
+    {
+      "Name": "NEXTERA ENERGY INC",
+      "Ticker": "NEE",
+      "Identifier": "2328915",
+      "Weight": "4.25%",
+      "Market Value": "19,679,750.35",
+      "Shares Held": "238,745.00",
+      "Asset Category": "Equity",
+      "Price": "82.43"
+    },
+    {
+      "Name": "SOUTHERN CO/THE",
+      "Ticker": "SO",
+      "Identifier": "2829601",
+      "Weight": "4.23%",
+      "Market Value": "19,624,607.04",
+      "Shares Held": "208,928.00",
+      "Asset Category": "Equity",
+      "Price": "93.92999999999999"
+    },
+    {
+      "Name": "PUBLIC SERVICE ENTERPRISE GP",
+      "Ticker": "PEG",
+      "Identifier": "2707677",
+      "Weight": "4.23%",
+      "Market Value": "19,620,192.90",
+      "Shares Held": "266,217.00",
+      "Asset Category": "Equity",
+      "Price": "73.69999999999999"
+    },
+    {
+      "Name": "EXELON CORP",
+      "Ticker": "EXC",
+      "Identifier": "2670519",
+      "Weight": "4.20%",
+      "Market Value": "19,464,008.96",
+      "Shares Held": "437,984.00",
+      "Asset Category": "Equity",
+      "Price": "44.44"
+    },
+    {
+      "Name": "XCEL ENERGY INC",
+      "Ticker": "XEL",
+      "Identifier": "2614807",
+      "Weight": "4.20%",
+      "Market Value": "19,447,579.20",
+      "Shares Held": "249,648.00",
+      "Asset Category": "Equity",
+      "Price": "77.89999999999999"
+    },
+    {
+      "Name": "NATIONAL GRID PLC-SP ADR",
+      "Ticker": "NGG",
+      "Identifier": "BZ8FYV0",
+      "Weight": "4.11%",
+      "Market Value": "19,038,829.35",
+      "Shares Held": "234,555.00",
+      "Asset Category": "Equity",
+      "Price": "81.17"
+    },
+    {
+      "Name": "ENTERGY CORP",
+      "Ticker": "ETR",
+      "Identifier": "2317087",
+      "Weight": "4.09%",
+      "Market Value": "18,939,752.91",
+      "Shares Held": "181,259.00",
+      "Asset Category": "Equity",
+      "Price": "104.49"
+    },
+    {
+      "Name": "AMERICAN ELECTRIC POWER",
+      "Ticker": "AEP",
+      "Identifier": "2026242",
+      "Weight": "4.01%",
+      "Market Value": "18,590,400.66",
+      "Shares Held": "149,838.00",
+      "Asset Category": "Equity",
+      "Price": "124.07"
+    },
+    {
+      "Name": "QUANTA SERVICES INC",
+      "Ticker": "PWR",
+      "Identifier": "2150204",
+      "Weight": "3.89%",
+      "Market Value": "18,049,878.35",
+      "Shares Held": "30,155.00",
+      "Asset Category": "Equity",
+      "Price": "598.57"
+    },
+    {
+      "Name": "AMETEK INC",
+      "Ticker": "AME",
+      "Identifier": "2089212",
+      "Weight": "3.72%",
+      "Market Value": "17,231,640.86",
+      "Shares Held": "76,783.00",
+      "Asset Category": "Equity",
+      "Price": "224.42"
+    },
+    {
+      "Name": "VISTRA CORP.",
+      "Ticker": "VST",
+      "Identifier": "BZ8VJQ8",
+      "Weight": "3.56%",
+      "Market Value": "16,495,802.98",
+      "Shares Held": "125,329.00",
+      "Asset Category": "Equity",
+      "Price": "131.62"
+    },
+    {
+      "Name": "CONSTELLATION ENERGY",
+      "Ticker": "CEG",
+      "Identifier": "BMH4FS1",
+      "Weight": "3.53%",
+      "Market Value": "16,361,769.84",
+      "Shares Held": "70,174.00",
+      "Asset Category": "Equity",
+      "Price": "233.16"
+    },
+    {
+      "Name": "EATON CORP PLC",
+      "Ticker": "ETN",
+      "Identifier": "B8KQN82",
+      "Weight": "3.36%",
+      "Market Value": "15,573,872.47",
+      "Shares Held": "48,679.00",
+      "Asset Category": "Equity",
+      "Price": "319.93"
+    },
+    {
+      "Name": "BLOOM ENERGY CORP- A",
+      "Ticker": "BE",
+      "Identifier": "BDD1BB8",
+      "Weight": "3.35%",
+      "Market Value": "15,522,707.59",
+      "Shares Held": "86,089.00",
+      "Asset Category": "Equity",
+      "Price": "180.31"
+    },
+    {
+      "Name": "AMEREN CORPORATION",
+      "Ticker": "AEE",
+      "Identifier": "2050832",
+      "Weight": "3.31%",
+      "Market Value": "15,341,289.92",
+      "Shares Held": "140,591.00",
+      "Asset Category": "Equity",
+      "Price": "109.12"
+    },
+    {
+      "Name": "EVERSOURCE ENERGY",
+      "Ticker": "ES",
+      "Identifier": "BVVN4Q8",
+      "Weight": "2.97%",
+      "Market Value": "13,765,722.92",
+      "Shares Held": "195,647.00",
+      "Asset Category": "Equity",
+      "Price": "70.36"
+    },
+    {
+      "Name": "FIRSTENERGY CORP",
+      "Ticker": "FE",
+      "Identifier": "2100920",
+      "Weight": "2.93%",
+      "Market Value": "13,569,515.61",
+      "Shares Held": "297,773.00",
+      "Asset Category": "Equity",
+      "Price": "45.57"
+    },
+    {
+      "Name": "EDISON INTERNATIONAL",
+      "Ticker": "EIX",
+      "Identifier": "2829515",
+      "Weight": "2.71%",
+      "Market Value": "12,574,880.61",
+      "Shares Held": "200,973.00",
+      "Asset Category": "Equity",
+      "Price": "62.57"
+    },
+    {
+      "Name": "HUBBELL INC",
+      "Ticker": "HUBB",
+      "Identifier": "BDFG6S3",
+      "Weight": "2.59%",
+      "Market Value": "11,985,267.20",
+      "Shares Held": "28,640.00",
+      "Asset Category": "Equity",
+      "Price": "418.48"
+    },
+    {
+      "Name": "EVERGY INC",
+      "Ticker": "EVRG",
+      "Identifier": "BFMXGR0",
+      "Weight": "2.11%",
+      "Market Value": "9,770,921.48",
+      "Shares Held": "116,933.00",
+      "Asset Category": "Equity",
+      "Price": "83.56"
+    },
+    {
+      "Name": "ALLIANT ENERGY CORP",
+      "Ticker": "LNT",
+      "Identifier": "2973821",
+      "Weight": "2.04%",
+      "Market Value": "9,459,191.66",
+      "Shares Held": "132,001.00",
+      "Asset Category": "Equity",
+      "Price": "71.66"
+    },
+    {
+      "Name": "TALEN ENERGY CORP",
+      "Ticker": "TLN",
+      "Identifier": "BRRF114",
+      "Weight": "1.95%",
+      "Market Value": "9,046,870.56",
+      "Shares Held": "25,272.00",
+      "Asset Category": "Equity",
+      "Price": "357.98"
+    },
+    {
+      "Name": "EMERA INC",
+      "Ticker": "EMA",
+      "Identifier": "B11JS64",
+      "Weight": "1.73%",
+      "Market Value": "8,037,589.08",
+      "Shares Held": "155,076.00",
+      "Asset Category": "Equity",
+      "Price": "51.83"
+    },
+    {
+      "Name": "PINNACLE WEST CAPITAL",
+      "Ticker": "PNW",
+      "Identifier": "2048804",
+      "Weight": "1.32%",
+      "Market Value": "6,098,218.56",
+      "Shares Held": "61,264.00",
+      "Asset Category": "Equity",
+      "Price": "99.53999999999999"
+    },
+    {
+      "Name": "MASTEC INC",
+      "Ticker": "MTZ",
+      "Identifier": "2155306",
+      "Weight": "1.31%",
+      "Market Value": "6,087,119.22",
+      "Shares Held": "36,738.00",
+      "Asset Category": "Equity",
+      "Price": "165.69"
+    },
+    {
+      "Name": "OGE ENERGY CORP",
+      "Ticker": "OGE",
+      "Identifier": "2657802",
+      "Weight": "1.17%",
+      "Market Value": "5,428,452.36",
+      "Shares Held": "106,482.00",
+      "Asset Category": "Equity",
+      "Price": "50.98"
+    },
+    {
+      "Name": "IDACORP INC",
+      "Ticker": "IDA",
+      "Identifier": "2296937",
+      "Weight": "0.89%",
+      "Market Value": "4,136,178.20",
+      "Shares Held": "29,890.00",
+      "Asset Category": "Equity",
+      "Price": "138.38"
+    },
+    {
+      "Name": "EROCK INC-A",
+      "Ticker": "EROC",
+      "Identifier": "BM927N2",
+      "Weight": "0.03%",
+      "Market Value": "126,386.26",
+      "Shares Held": "19,474.00",
+      "Asset Category": "Equity",
+      "Price": "6.489999999999999"
+    },
+    {
+      "Name": "CHARGEPOINT HOLDINGS INC",
+      "Ticker": "CHPT",
+      "Identifier": "BVN2B39",
+      "Weight": "0.03%",
+      "Market Value": "115,648.40",
+      "Shares Held": "14,420.00",
+      "Asset Category": "Equity",
+      "Price": "8.02"
+    },
+    {
+      "Name": "EVGO INC",
+      "Ticker": "EVGO",
+      "Identifier": "BP2Q7L0",
+      "Weight": "0.02%",
+      "Market Value": "108,634.42",
+      "Shares Held": "80,173.00",
+      "Asset Category": "Equity",
+      "Price": "1.355000062365135"
+    },
+    {
+      "Name": "NUSCALE POWER CORP",
+      "Ticker": "SMR",
+      "Identifier": "BNXK803",
+      "Weight": "0.16%",
+      "Market Value": "732,746.84",
+      "Shares Held": "263,578.00",
+      "Asset Category": "Equity",
+      "Price": "2.78"
+    },
+    {
+      "Name": "HAWAIIAN ELECTRIC INDS",
+      "Ticker": "HE",
+      "Identifier": "2415204",
+      "Weight": "0.16%",
+      "Market Value": "728,330.94",
+      "Shares Held": "93,018.00",
+      "Asset Category": "Equity",
+      "Price": "7.829999999999999"
+    },
+    {
+      "Name": "AMERICAN SUPERCONDUCTOR CORP",
+      "Ticker": "AMSC",
+      "Identifier": "BWH64F7",
+      "Weight": "0.15%",
+      "Market Value": "686,326.55",
+      "Shares Held": "29,393.00",
+      "Asset Category": "Equity",
+      "Price": "23.35"
+    },
+    {
+      "Name": "CASH",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.12%",
+      "Market Value": "537,924.03",
+      "Shares Held": "537,924.03",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "FUELCELL ENERGY INC",
+      "Ticker": "FCEL",
+      "Identifier": "BSPS0J3",
+      "Weight": "0.10%",
+      "Market Value": "473,692.80",
+      "Shares Held": "55,860.00",
+      "Asset Category": "Equity",
+      "Price": "8.48"
+    },
+    {
+      "Name": "AMERESCO INC-CL A",
+      "Ticker": "AMRC",
+      "Identifier": "B3SWPT2",
+      "Weight": "0.08%",
+      "Market Value": "373,994.72",
+      "Shares Held": "18,478.00",
+      "Asset Category": "Equity",
+      "Price": "20.24"
+    },
+    {
+      "Name": "EOS ENERGY ENTERPRISES INC",
+      "Ticker": "EOSE",
+      "Identifier": "BN7KCQ3",
+      "Weight": "0.08%",
+      "Market Value": "367,143.36",
+      "Shares Held": "261,312.00",
+      "Asset Category": "Equity",
+      "Price": "1.405"
+    },
+    {
       "Name": "TXNM ENERGY INC",
       "Ticker": "TXNM",
       "Identifier": "2707826",
-      "Weight": "0.72%",
-      "Market Value": "3,446,242.14",
-      "Shares Held": "57,959.00",
+      "Weight": "0.74%",
+      "Market Value": "3,429,167.84",
+      "Shares Held": "57,769.00",
       "Asset Category": "Equity",
-      "Price": "59.46"
+      "Price": "59.36"
     },
     {
       "Name": "PORTLAND GENERAL ELECTRIC CO",
       "Ticker": "POR",
       "Identifier": "B125XQ6",
-      "Weight": "0.61%",
-      "Market Value": "2,920,224.56",
-      "Shares Held": "63,844.00",
+      "Weight": "0.62%",
+      "Market Value": "2,880,074.84",
+      "Shares Held": "63,634.00",
       "Asset Category": "Equity",
-      "Price": "45.74"
+      "Price": "45.26"
     },
     {
       "Name": "FORGENT POWER SOLUTIONS-CL A",
       "Ticker": "FPS",
       "Identifier": "BV9C843",
-      "Weight": "0.60%",
-      "Market Value": "2,885,926.45",
-      "Shares Held": "127,979.00",
+      "Weight": "0.58%",
+      "Market Value": "2,683,841.36",
+      "Shares Held": "127,559.00",
       "Asset Category": "Equity",
-      "Price": "22.55"
+      "Price": "21.04"
     },
     {
       "Name": "ENERSYS",
       "Ticker": "ENS",
       "Identifier": "B020GQ5",
-      "Weight": "0.58%",
-      "Market Value": "2,758,178.26",
-      "Shares Held": "20,077.00",
+      "Weight": "0.56%",
+      "Market Value": "2,611,966.24",
+      "Shares Held": "20,012.00",
       "Asset Category": "Equity",
-      "Price": "137.38"
+      "Price": "130.52"
     },
     {
       "Name": "ORMAT TECHNOLOGIES INC",
       "Ticker": "ORA",
       "Identifier": "B03L311",
-      "Weight": "0.55%",
-      "Market Value": "2,639,826.20",
-      "Shares Held": "32,252.00",
+      "Weight": "0.56%",
+      "Market Value": "2,589,119.38",
+      "Shares Held": "32,147.00",
       "Asset Category": "Equity",
-      "Price": "81.85000000000001"
+      "Price": "80.53999999999999"
     },
     {
       "Name": "CLEARWAY ENERGY INC-C",
       "Ticker": "CWEN",
       "Identifier": "BGJRH57",
       "Weight": "0.43%",
-      "Market Value": "2,079,016.32",
-      "Shares Held": "64,326.00",
+      "Market Value": "1,998,495.72",
+      "Shares Held": "64,116.00",
       "Asset Category": "Equity",
-      "Price": "32.32"
+      "Price": "31.17"
     },
     {
       "Name": "AVISTA CORP",
       "Ticker": "AVA",
       "Identifier": "2942605",
       "Weight": "0.35%",
-      "Market Value": "1,656,566.04",
-      "Shares Held": "42,684.00",
+      "Market Value": "1,638,369.44",
+      "Shares Held": "42,544.00",
       "Asset Category": "Equity",
-      "Price": "38.81"
+      "Price": "38.51"
     },
     {
       "Name": "OTHER PAYABLE & RECEIVABLES",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "0.35%",
-      "Market Value": "1,653,622.94",
-      "Shares Held": "1,653,622.94",
+      "Weight": "0.33%",
+      "Market Value": "1,515,676.53",
+      "Shares Held": "1,515,676.53",
       "Asset Category": "Cash",
       "Price": "1.0"
     },
@@ -98,410 +498,10 @@
       "Ticker": "PLUG",
       "Identifier": "2508386",
       "Weight": "0.20%",
-      "Market Value": "939,612.70",
-      "Shares Held": "862,030.00",
+      "Market Value": "910,741.40",
+      "Shares Held": "859,190.00",
       "Asset Category": "Equity",
-      "Price": "1.09"
-    },
-    {
-      "Name": "NUSCALE POWER CORP",
-      "Ticker": "SMR",
-      "Identifier": "BNXK803",
-      "Weight": "0.17%",
-      "Market Value": "811,855.36",
-      "Shares Held": "264,448.00",
-      "Asset Category": "Equity",
-      "Price": "3.07"
-    },
-    {
-      "Name": "EROCK INC-A",
-      "Ticker": "EROC",
-      "Identifier": "BM927N2",
-      "Weight": "0.03%",
-      "Market Value": "149,473.35",
-      "Shares Held": "19,539.00",
-      "Asset Category": "Equity",
-      "Price": "7.65"
-    },
-    {
-      "Name": "CHARGEPOINT HOLDINGS INC",
-      "Ticker": "CHPT",
-      "Identifier": "BVN2B39",
-      "Weight": "0.02%",
-      "Market Value": "114,747.10",
-      "Shares Held": "14,470.00",
-      "Asset Category": "Equity",
-      "Price": "7.930000000000001"
-    },
-    {
-      "Name": "EVGO INC",
-      "Ticker": "EVGO",
-      "Identifier": "BP2Q7L0",
-      "Weight": "0.02%",
-      "Market Value": "109,395.68",
-      "Shares Held": "80,438.00",
-      "Asset Category": "Equity",
-      "Price": "1.36"
-    },
-    {
-      "Name": "HAWAIIAN ELECTRIC INDS",
-      "Ticker": "HE",
-      "Identifier": "2415204",
-      "Weight": "0.16%",
-      "Market Value": "762,489.76",
-      "Shares Held": "93,328.00",
-      "Asset Category": "Equity",
-      "Price": "8.17"
-    },
-    {
-      "Name": "AMERICAN SUPERCONDUCTOR CORP",
-      "Ticker": "AMSC",
-      "Identifier": "BWH64F7",
-      "Weight": "0.16%",
-      "Market Value": "749,290.08",
-      "Shares Held": "29,488.00",
-      "Asset Category": "Equity",
-      "Price": "25.41"
-    },
-    {
-      "Name": "FUELCELL ENERGY INC",
-      "Ticker": "FCEL",
-      "Identifier": "BSPS0J3",
-      "Weight": "0.10%",
-      "Market Value": "499,360.95",
-      "Shares Held": "56,045.00",
-      "Asset Category": "Equity",
-      "Price": "8.91"
-    },
-    {
-      "Name": "CASH",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.09%",
-      "Market Value": "411,689.14",
-      "Shares Held": "411,689.14",
-      "Asset Category": "Cash",
-      "Price": "1.0"
-    },
-    {
-      "Name": "AMERESCO INC-CL A",
-      "Ticker": "AMRC",
-      "Identifier": "B3SWPT2",
-      "Weight": "0.09%",
-      "Market Value": "408,577.52",
-      "Shares Held": "18,538.00",
-      "Asset Category": "Equity",
-      "Price": "22.04"
-    },
-    {
-      "Name": "EOS ENERGY ENTERPRISES INC",
-      "Ticker": "EOSE",
-      "Identifier": "BN7KCQ3",
-      "Weight": "0.08%",
-      "Market Value": "403,752.58",
-      "Shares Held": "262,177.00",
-      "Asset Category": "Equity",
-      "Price": "1.54"
-    },
-    {
-      "Name": "DUKE ENERGY CORP",
-      "Ticker": "DUK",
-      "Identifier": "B7VD3F2",
-      "Weight": "4.27%",
-      "Market Value": "20,424,516.84",
-      "Shares Held": "157,378.00",
-      "Asset Category": "Equity",
-      "Price": "129.78"
-    },
-    {
-      "Name": "NEXTERA ENERGY INC",
-      "Ticker": "NEE",
-      "Identifier": "2328915",
-      "Weight": "4.25%",
-      "Market Value": "20,338,916.85",
-      "Shares Held": "239,535.00",
-      "Asset Category": "Equity",
-      "Price": "84.91000000000001"
-    },
-    {
-      "Name": "CONSOLIDATED EDISON INC",
-      "Ticker": "ED",
-      "Identifier": "2216850",
-      "Weight": "4.23%",
-      "Market Value": "20,241,022.50",
-      "Shares Held": "170,250.00",
-      "Asset Category": "Equity",
-      "Price": "118.89"
-    },
-    {
-      "Name": "DOMINION ENERGY INC",
-      "Ticker": "D",
-      "Identifier": "2542049",
-      "Weight": "4.23%",
-      "Market Value": "20,222,747.50",
-      "Shares Held": "300,710.00",
-      "Asset Category": "Equity",
-      "Price": "67.25"
-    },
-    {
-      "Name": "PUBLIC SERVICE ENTERPRISE GP",
-      "Ticker": "PEG",
-      "Identifier": "2707677",
-      "Weight": "4.19%",
-      "Market Value": "20,029,604.03",
-      "Shares Held": "267,097.00",
-      "Asset Category": "Equity",
-      "Price": "74.99000000000001"
-    },
-    {
-      "Name": "XCEL ENERGY INC",
-      "Ticker": "XEL",
-      "Identifier": "2614807",
-      "Weight": "4.15%",
-      "Market Value": "19,860,004.17",
-      "Shares Held": "250,473.00",
-      "Asset Category": "Equity",
-      "Price": "79.29"
-    },
-    {
-      "Name": "EXELON CORP",
-      "Ticker": "EXC",
-      "Identifier": "2670519",
-      "Weight": "4.15%",
-      "Market Value": "19,844,839.44",
-      "Shares Held": "439,434.00",
-      "Asset Category": "Equity",
-      "Price": "45.16"
-    },
-    {
-      "Name": "SOUTHERN CO/THE",
-      "Ticker": "SO",
-      "Identifier": "2829601",
-      "Weight": "4.14%",
-      "Market Value": "19,817,285.72",
-      "Shares Held": "209,618.00",
-      "Asset Category": "Equity",
-      "Price": "94.53999999999999"
-    },
-    {
-      "Name": "ENTERGY CORP",
-      "Ticker": "ETR",
-      "Identifier": "2317087",
-      "Weight": "4.07%",
-      "Market Value": "19,462,550.18",
-      "Shares Held": "181,859.00",
-      "Asset Category": "Equity",
-      "Price": "107.02"
-    },
-    {
-      "Name": "QUANTA SERVICES INC",
-      "Ticker": "PWR",
-      "Identifier": "2150204",
-      "Weight": "4.05%",
-      "Market Value": "19,372,579.05",
-      "Shares Held": "30,255.00",
-      "Asset Category": "Equity",
-      "Price": "640.3100000000001"
-    },
-    {
-      "Name": "NATIONAL GRID PLC-SP ADR",
-      "Ticker": "NGG",
-      "Identifier": "BZ8FYV0",
-      "Weight": "4.05%",
-      "Market Value": "19,365,305.70",
-      "Shares Held": "235,330.00",
-      "Asset Category": "Equity",
-      "Price": "82.28999999999999"
-    },
-    {
-      "Name": "AMERICAN ELECTRIC POWER",
-      "Ticker": "AEP",
-      "Identifier": "2026242",
-      "Weight": "4.01%",
-      "Market Value": "19,193,014.11",
-      "Shares Held": "150,333.00",
-      "Asset Category": "Equity",
-      "Price": "127.67"
-    },
-    {
-      "Name": "AMETEK INC",
-      "Ticker": "AME",
-      "Identifier": "2089212",
-      "Weight": "3.82%",
-      "Market Value": "18,253,383.72",
-      "Shares Held": "77,038.00",
-      "Asset Category": "Equity",
-      "Price": "236.94"
-    },
-    {
-      "Name": "VISTRA CORP.",
-      "Ticker": "VST",
-      "Identifier": "BZ8VJQ8",
-      "Weight": "3.60%",
-      "Market Value": "17,231,957.76",
-      "Shares Held": "125,744.00",
-      "Asset Category": "Equity",
-      "Price": "137.04"
-    },
-    {
-      "Name": "CONSTELLATION ENERGY",
-      "Ticker": "CEG",
-      "Identifier": "BMH4FS1",
-      "Weight": "3.57%",
-      "Market Value": "17,060,297.28",
-      "Shares Held": "70,404.00",
-      "Asset Category": "Equity",
-      "Price": "242.32"
-    },
-    {
-      "Name": "BLOOM ENERGY CORP- A",
-      "Ticker": "BE",
-      "Identifier": "BDD1BB8",
-      "Weight": "3.50%",
-      "Market Value": "16,721,142.66",
-      "Shares Held": "86,374.00",
-      "Asset Category": "Equity",
-      "Price": "193.59"
-    },
-    {
-      "Name": "EATON CORP PLC",
-      "Ticker": "ETN",
-      "Identifier": "B8KQN82",
-      "Weight": "3.44%",
-      "Market Value": "16,437,253.84",
-      "Shares Held": "48,839.00",
-      "Asset Category": "Equity",
-      "Price": "336.56"
-    },
-    {
-      "Name": "AMEREN CORPORATION",
-      "Ticker": "AEE",
-      "Identifier": "2050832",
-      "Weight": "3.26%",
-      "Market Value": "15,593,740.80",
-      "Shares Held": "141,056.00",
-      "Asset Category": "Equity",
-      "Price": "110.55"
-    },
-    {
-      "Name": "EVERSOURCE ENERGY",
-      "Ticker": "ES",
-      "Identifier": "BVVN4Q8",
-      "Weight": "2.92%",
-      "Market Value": "13,972,064.56",
-      "Shares Held": "196,292.00",
-      "Asset Category": "Equity",
-      "Price": "71.18"
-    },
-    {
-      "Name": "FIRSTENERGY CORP",
-      "Ticker": "FE",
-      "Identifier": "2100920",
-      "Weight": "2.90%",
-      "Market Value": "13,868,346.36",
-      "Shares Held": "298,758.00",
-      "Asset Category": "Equity",
-      "Price": "46.41999999999999"
-    },
-    {
-      "Name": "EDISON INTERNATIONAL",
-      "Ticker": "EIX",
-      "Identifier": "2829515",
-      "Weight": "2.69%",
-      "Market Value": "12,850,389.74",
-      "Shares Held": "201,638.00",
-      "Asset Category": "Equity",
-      "Price": "63.73"
-    },
-    {
-      "Name": "HUBBELL INC",
-      "Ticker": "HUBB",
-      "Identifier": "BDFG6S3",
-      "Weight": "2.66%",
-      "Market Value": "12,714,662.80",
-      "Shares Held": "28,735.00",
-      "Asset Category": "Equity",
-      "Price": "442.48"
-    },
-    {
-      "Name": "EVERGY INC",
-      "Ticker": "EVRG",
-      "Identifier": "BFMXGR0",
-      "Weight": "2.10%",
-      "Market Value": "10,025,996.28",
-      "Shares Held": "117,318.00",
-      "Asset Category": "Equity",
-      "Price": "85.46"
-    },
-    {
-      "Name": "ALLIANT ENERGY CORP",
-      "Ticker": "LNT",
-      "Identifier": "2973821",
-      "Weight": "2.01%",
-      "Market Value": "9,600,285.64",
-      "Shares Held": "132,436.00",
-      "Asset Category": "Equity",
-      "Price": "72.49000000000001"
-    },
-    {
-      "Name": "TALEN ENERGY CORP",
-      "Ticker": "TLN",
-      "Identifier": "BRRF114",
-      "Weight": "2.01%",
-      "Market Value": "9,599,145.92",
-      "Shares Held": "25,357.00",
-      "Asset Category": "Equity",
-      "Price": "378.56"
-    },
-    {
-      "Name": "EMERA INC",
-      "Ticker": "EMA",
-      "Identifier": "B11JS64",
-      "Weight": "1.69%",
-      "Market Value": "8,090,732.00",
-      "Shares Held": "155,591.00",
-      "Asset Category": "Equity",
-      "Price": "52.0"
-    },
-    {
-      "Name": "MASTEC INC",
-      "Ticker": "MTZ",
-      "Identifier": "2155306",
-      "Weight": "1.38%",
-      "Market Value": "6,591,684.72",
-      "Shares Held": "36,858.00",
-      "Asset Category": "Equity",
-      "Price": "178.84"
-    },
-    {
-      "Name": "PINNACLE WEST CAPITAL",
-      "Ticker": "PNW",
-      "Identifier": "2048804",
-      "Weight": "1.31%",
-      "Market Value": "6,242,791.64",
-      "Shares Held": "61,469.00",
-      "Asset Category": "Equity",
-      "Price": "101.56"
-    },
-    {
-      "Name": "OGE ENERGY CORP",
-      "Ticker": "OGE",
-      "Identifier": "2657802",
-      "Weight": "1.15%",
-      "Market Value": "5,503,984.64",
-      "Shares Held": "106,832.00",
-      "Asset Category": "Equity",
-      "Price": "51.52"
-    },
-    {
-      "Name": "IDACORP INC",
-      "Ticker": "IDA",
-      "Identifier": "2296937",
-      "Weight": "0.88%",
-      "Market Value": "4,218,093.50",
-      "Shares Held": "29,990.00",
-      "Asset Category": "Equity",
-      "Price": "140.65"
+      "Price": "1.06"
     }
   ]
 }

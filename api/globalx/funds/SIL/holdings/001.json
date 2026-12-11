@@ -2,7 +2,7 @@
   "ticker": "SIL",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 43,
+  "totalRows": 42,
   "headers": [
     "Name",
     "Ticker",
@@ -14,202 +14,372 @@
   ],
   "rows": [
     {
+      "Name": "WHEATON PRECIOUS METALS CORP",
+      "Ticker": "WPM",
+      "Identifier": "BDG1S92",
+      "Weight": "25.96%",
+      "Market Value": "903,675,989.80",
+      "Shares Held": "6,802,228.00",
+      "Asset Category": "Equity",
+      "Price": "132.85"
+    },
+    {
+      "Name": "PAN AMERICAN SILVER CORP",
+      "Ticker": "PAAS",
+      "Identifier": "2703396",
+      "Weight": "10.44%",
+      "Market Value": "363,460,181.82",
+      "Shares Held": "10,498,561.00",
+      "Asset Category": "Equity",
+      "Price": "34.62"
+    },
+    {
+      "Name": "COEUR MINING INC",
+      "Ticker": "CDE",
+      "Identifier": "2208136",
+      "Weight": "9.36%",
+      "Market Value": "325,851,358.40",
+      "Shares Held": "25,881,760.00",
+      "Asset Category": "Equity",
+      "Price": "12.59"
+    },
+    {
+      "Name": "OR ROYALTIES INC",
+      "Ticker": "OR CN",
+      "Identifier": "BPJJWP1",
+      "Weight": "5.16%",
+      "Market Value": "179,461,621.99",
+      "Shares Held": "5,060,382.00",
+      "Asset Category": "Equity",
+      "Price": "35.46404638819757"
+    },
+    {
+      "Name": "HECLA MINING CO",
+      "Ticker": "HL",
+      "Identifier": "2418601",
+      "Weight": "4.46%",
+      "Market Value": "155,281,997.88",
+      "Shares Held": "12,593,836.00",
+      "Asset Category": "Equity",
+      "Price": "12.33"
+    },
+    {
+      "Name": "FRESNILLO PLC",
+      "Ticker": "FRES LN",
+      "Identifier": "B2QPKJ1",
+      "Weight": "4.42%",
+      "Market Value": "153,977,204.77",
+      "Shares Held": "4,993,473.00",
+      "Asset Category": "Equity",
+      "Price": "30.8356938687763"
+    },
+    {
+      "Name": "FIRST MAJESTIC SILVER CORP",
+      "Ticker": "AG CN",
+      "Identifier": "2833583",
+      "Weight": "4.19%",
+      "Market Value": "145,764,615.63",
+      "Shares Held": "12,049,847.00",
+      "Asset Category": "Equity",
+      "Price": "12.09680219425193"
+    },
+    {
+      "Name": "INDUSTRIAS PENOLES SAB DE CV",
+      "Ticker": "PE&OLES* MM",
+      "Identifier": "2448200",
+      "Weight": "4.01%",
+      "Market Value": "139,557,901.94",
+      "Shares Held": "3,950,593.00",
+      "Asset Category": "Equity",
+      "Price": "35.32581107190743"
+    },
+    {
+      "Name": "SSR MINING INC",
+      "Ticker": "SSRM",
+      "Identifier": "BF7MQ72",
+      "Weight": "3.94%",
+      "Market Value": "137,294,069.24",
+      "Shares Held": "5,456,839.00",
+      "Asset Category": "Equity",
+      "Price": "25.16"
+    },
+    {
+      "Name": "DISCOVERY MINING LTD",
+      "Ticker": "DSV CN",
+      "Identifier": "BSBFLD9",
+      "Weight": "3.40%",
+      "Market Value": "118,226,026.01",
+      "Shares Held": "16,229,875.00",
+      "Asset Category": "Equity",
+      "Price": "7.284469289504695"
+    },
+    {
+      "Name": "CIA DE MINAS BUENAVENTUR-ADR",
+      "Ticker": "BVN",
+      "Identifier": "2210476",
+      "Weight": "2.92%",
+      "Market Value": "101,533,175.01",
+      "Shares Held": "4,746,759.00",
+      "Asset Category": "Equity",
+      "Price": "21.39"
+    },
+    {
+      "Name": "KOREA ZINC CO LTD",
+      "Ticker": "010130 KS",
+      "Identifier": "6495428",
+      "Weight": "2.82%",
+      "Market Value": "98,295,555.56",
+      "Shares Held": "130,652.00",
+      "Asset Category": "Equity",
+      "Price": "752.3463518354101"
+    },
+    {
+      "Name": "AYA GOLD & SILVER INC",
+      "Ticker": "AYA CN",
+      "Identifier": "BK94091",
+      "Weight": "2.45%",
+      "Market Value": "85,244,023.54",
+      "Shares Held": "3,791,095.00",
+      "Asset Category": "Equity",
+      "Price": "22.48533037024923"
+    },
+    {
+      "Name": "FORTUNA MINING CORP",
+      "Ticker": "FVI CN",
+      "Identifier": "BPLQGB4",
+      "Weight": "1.99%",
+      "Market Value": "69,204,214.22",
+      "Shares Held": "8,175,351.00",
+      "Asset Category": "Equity",
+      "Price": "8.464983854515848"
+    },
+    {
+      "Name": "TRIPLE FLAG PRECIOUS MET",
+      "Ticker": "TFPM CN",
+      "Identifier": "BJ171P4",
+      "Weight": "1.67%",
+      "Market Value": "58,177,301.90",
+      "Shares Held": "1,859,672.00",
+      "Asset Category": "Equity",
+      "Price": "31.28363598527052"
+    },
+    {
+      "Name": "ENDEAVOUR SILVER CORP",
+      "Ticker": "EXK",
+      "Identifier": "B018TM7",
+      "Weight": "1.58%",
+      "Market Value": "54,936,718.48",
+      "Shares Held": "8,008,268.00",
+      "Asset Category": "Equity",
+      "Price": "6.859999999999999"
+    },
+    {
+      "Name": "HOCHSCHILD MINING PLC",
+      "Ticker": "HOC LN",
+      "Identifier": "B1FW502",
+      "Weight": "1.37%",
+      "Market Value": "47,556,185.94",
+      "Shares Held": "8,390,487.00",
+      "Asset Category": "Equity",
+      "Price": "5.667869569430237"
+    },
+    {
+      "Name": "SILVERCORP METALS INC",
+      "Ticker": "SVM CN",
+      "Identifier": "2784261",
+      "Weight": "1.21%",
+      "Market Value": "41,929,736.41",
+      "Shares Held": "5,745,092.00",
+      "Asset Category": "Equity",
+      "Price": "7.298357695577372"
+    },
+    {
       "Name": "VIZSLA SILVER CORP",
       "Ticker": "VZLA CN",
       "Identifier": "BS84LB7",
       "Weight": "0.78%",
-      "Market Value": "28,840,957.69",
-      "Shares Held": "8,875,121.00",
+      "Market Value": "27,121,993.42",
+      "Shares Held": "8,896,817.00",
       "Asset Category": "Equity",
-      "Price": "3.249641068555572"
+      "Price": "3.048505259802467"
     },
     {
       "Name": "ABRASILVER RESOURCE CORP",
       "Ticker": "ABRA CN",
       "Identifier": "BR4XSQ5",
-      "Weight": "0.74%",
-      "Market Value": "27,294,724.15",
-      "Shares Held": "3,920,802.00",
+      "Weight": "0.71%",
+      "Market Value": "24,891,605.71",
+      "Shares Held": "3,930,390.00",
       "Asset Category": "Equity",
-      "Price": "6.961515564927788"
+      "Price": "6.333113434035808"
     },
     {
       "Name": "HYCROFT MINING HOLDING CO-A",
       "Ticker": "HYMC",
       "Identifier": "BS70KX1",
-      "Weight": "0.72%",
-      "Market Value": "26,778,893.31",
-      "Shares Held": "1,431,261.00",
+      "Weight": "0.70%",
+      "Market Value": "24,233,180.85",
+      "Shares Held": "1,434,765.00",
       "Asset Category": "Equity",
-      "Price": "18.71"
+      "Price": "16.89"
     },
     {
       "Name": "GOGOLD RESOURCES INC",
       "Ticker": "GGD CN",
       "Identifier": "B60BNP0",
-      "Weight": "0.68%",
-      "Market Value": "25,048,879.08",
-      "Shares Held": "11,004,936.00",
+      "Weight": "0.67%",
+      "Market Value": "23,135,416.69",
+      "Shares Held": "11,031,840.00",
       "Asset Category": "Equity",
-      "Price": "2.276149455117231"
+      "Price": "2.097149404813703"
     },
     {
       "Name": "SUNSHINE SILVER MINING & REF",
       "Ticker": "SSMR",
       "Identifier": "BV3PYS4",
-      "Weight": "0.59%",
-      "Market Value": "21,832,143.75",
-      "Shares Held": "1,625,625.00",
+      "Weight": "0.56%",
+      "Market Value": "19,620,347.88",
+      "Shares Held": "1,629,597.00",
       "Asset Category": "Equity",
-      "Price": "13.43"
-    },
-    {
-      "Name": "SANTACRUZ SILVER MINING LTD",
-      "Ticker": "SCZ CN",
-      "Identifier": "BVV5T70",
-      "Weight": "0.54%",
-      "Market Value": "19,888,883.34",
-      "Shares Held": "2,333,471.00",
-      "Asset Category": "Equity",
-      "Price": "8.52330427076231"
+      "Price": "12.04"
     },
     {
       "Name": "KINGSGATE CONSOLIDATED LTD",
       "Ticker": "KCN AU",
       "Identifier": "6492731",
-      "Weight": "0.52%",
-      "Market Value": "19,243,033.45",
-      "Shares Held": "6,486,188.00",
+      "Weight": "0.55%",
+      "Market Value": "19,238,061.19",
+      "Shares Held": "6,502,040.00",
       "Asset Category": "Equity",
-      "Price": "2.966770844446692"
+      "Price": "2.958773121974027"
+    },
+    {
+      "Name": "SANTACRUZ SILVER MINING LTD",
+      "Ticker": "SCZ CN",
+      "Identifier": "BVV5T70",
+      "Weight": "0.52%",
+      "Market Value": "18,046,727.41",
+      "Shares Held": "2,339,171.00",
+      "Asset Category": "Equity",
+      "Price": "7.715009894531011"
     },
     {
       "Name": "LUNR ROYALTIES CORP",
       "Ticker": "LUNR CN",
       "Identifier": "BRCDGF2",
-      "Weight": "0.49%",
-      "Market Value": "18,173,552.40",
-      "Shares Held": "1,508,669.00",
+      "Weight": "0.48%",
+      "Market Value": "16,687,815.82",
+      "Shares Held": "1,512,353.00",
       "Asset Category": "Equity",
-      "Price": "12.0460832694249"
+      "Price": "11.03433908617895"
     },
     {
       "Name": "AVINO SILVER & GOLD MINES",
       "Ticker": "ASM CN",
       "Identifier": "2474261",
-      "Weight": "0.49%",
-      "Market Value": "18,107,796.06",
-      "Shares Held": "4,280,665.00",
+      "Weight": "0.48%",
+      "Market Value": "16,597,749.06",
+      "Shares Held": "4,291,129.00",
       "Asset Category": "Equity",
-      "Price": "4.230136219489261"
+      "Price": "3.8679212533578"
     },
     {
       "Name": "AMERICAS GOLD AND SILVER CORP",
       "Ticker": "USA CN",
       "Identifier": "BVMJP62",
-      "Weight": "0.43%",
-      "Market Value": "15,975,685.98",
-      "Shares Held": "7,454,537.00",
+      "Weight": "0.42%",
+      "Market Value": "14,529,871.88",
+      "Shares Held": "7,472,765.00",
       "Asset Category": "Equity",
-      "Price": "2.143082257154267"
+      "Price": "1.944376931430334"
     },
     {
       "Name": "HIGHLANDER SILVER CORP",
       "Ticker": "HSLV CN",
       "Identifier": "BRBR2F7",
       "Weight": "0.40%",
-      "Market Value": "14,785,230.49",
-      "Shares Held": "3,658,768.00",
+      "Market Value": "13,753,427.45",
+      "Shares Held": "3,667,708.00",
       "Asset Category": "Equity",
-      "Price": "4.041040724637364"
+      "Price": "3.749869796068825"
     },
     {
       "Name": "MCEWEN INC",
       "Ticker": "MUX",
       "Identifier": "BQGD8H7",
-      "Weight": "0.39%",
-      "Market Value": "14,304,407.52",
-      "Shares Held": "1,386,086.00",
+      "Weight": "0.38%",
+      "Market Value": "13,074,912.70",
+      "Shares Held": "1,389,470.00",
       "Asset Category": "Equity",
-      "Price": "10.32"
+      "Price": "9.41"
     },
     {
       "Name": "NEW PACIFIC METALS CORP",
       "Ticker": "NUAG CN",
       "Identifier": "BMW5909",
-      "Weight": "0.36%",
-      "Market Value": "13,207,343.21",
-      "Shares Held": "2,694,015.00",
+      "Weight": "0.35%",
+      "Market Value": "12,039,770.33",
+      "Shares Held": "2,700,603.00",
       "Asset Category": "Equity",
-      "Price": "4.902475750877408"
+      "Price": "4.458178536423162"
     },
     {
       "Name": "GOLDGROUP MINING INC",
       "Ticker": "GORO",
       "Identifier": "BTMT3W0",
       "Weight": "0.28%",
-      "Market Value": "10,193,363.34",
-      "Shares Held": "3,502,874.00",
+      "Market Value": "9,621,351.08",
+      "Shares Held": "3,511,442.00",
       "Asset Category": "Equity",
-      "Price": "2.91"
+      "Price": "2.74"
     },
     {
       "Name": "SILVER TIGER METALS INC",
       "Ticker": "SLVR CN",
       "Identifier": "BLFLCL9",
-      "Weight": "0.24%",
-      "Market Value": "8,836,681.06",
-      "Shares Held": "17,284,185.00",
+      "Weight": "0.23%",
+      "Market Value": "8,181,644.50",
+      "Shares Held": "17,326,437.00",
       "Asset Category": "Equity",
-      "Price": "0.5112581854452496"
+      "Price": "0.4722058262757657"
     },
     {
       "Name": "INTEGRA RESOURCES CORP",
       "Ticker": "ITR CN",
       "Identifier": "BRK42Y8",
       "Weight": "0.23%",
-      "Market Value": "8,399,887.34",
-      "Shares Held": "5,039,403.00",
+      "Market Value": "7,998,290.03",
+      "Shares Held": "5,051,727.00",
       "Asset Category": "Equity",
-      "Price": "1.666841754866598"
-    },
-    {
-      "Name": "OTHER PAYABLE & RECEIVABLES",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.01%",
-      "Market Value": "445,289.75",
-      "Shares Held": "445,289.75",
-      "Asset Category": "Cash",
-      "Price": "1.0"
-    },
-    {
-      "Name": "KOREAN WON",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-0.01%",
-      "Market Value": "-202,797.99",
-      "Shares Held": "-267,632,510.00",
-      "Asset Category": "Equity",
-      "Price": "0.0007577479656712856"
+      "Price": "1.583278358074377"
     },
     {
       "Name": "SILVER MINES LTD",
       "Ticker": "SVL AU",
       "Identifier": "B1HMJH5",
-      "Weight": "0.16%",
-      "Market Value": "5,948,623.09",
-      "Shares Held": "66,687,590.00",
+      "Weight": "0.17%",
+      "Market Value": "5,894,577.52",
+      "Shares Held": "66,850,622.00",
       "Asset Category": "Equity",
-      "Price": "0.08920135050614364"
+      "Price": "0.08817535788971417"
+    },
+    {
+      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.00%",
+      "Market Value": "131,644.55",
+      "Shares Held": "131,644.55",
+      "Asset Category": "Cash",
+      "Price": "1.0"
     },
     {
       "Name": "CASH",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "0.14%",
-      "Market Value": "5,197,341.18",
-      "Shares Held": "5,197,341.18",
+      "Weight": "0.15%",
+      "Market Value": "5,270,865.77",
+      "Shares Held": "5,270,865.77",
       "Asset Category": "Cash",
       "Price": "1.0"
     },
@@ -217,231 +387,51 @@
       "Name": "ANDEAN SILVER LTD",
       "Ticker": "ASL AU",
       "Identifier": "BSFS736",
-      "Weight": "0.14%",
-      "Market Value": "5,115,702.35",
-      "Shares Held": "5,471,560.00",
+      "Weight": "0.15%",
+      "Market Value": "5,140,877.38",
+      "Shares Held": "5,484,940.00",
       "Asset Category": "Equity",
-      "Price": "0.934962305083011"
+      "Price": "0.9372713976816519"
     },
     {
       "Name": "UNICO SILVER LTD",
       "Ticker": "USL AU",
       "Identifier": "BQXR4J6",
-      "Weight": "0.14%",
-      "Market Value": "5,068,428.34",
-      "Shares Held": "15,815,900.00",
+      "Weight": "0.15%",
+      "Market Value": "5,074,156.36",
+      "Shares Held": "15,854,564.00",
       "Asset Category": "Equity",
-      "Price": "0.3204641114321664"
+      "Price": "0.3200438914624206"
     },
     {
       "Name": "ANDEAN PRECIOUS METALS CORP",
       "Ticker": "APM CN",
       "Identifier": "BNDS6V4",
-      "Weight": "0.12%",
-      "Market Value": "4,611,466.78",
-      "Shares Held": "1,489,702.00",
+      "Weight": "0.13%",
+      "Market Value": "4,396,898.11",
+      "Shares Held": "1,493,338.00",
       "Asset Category": "Equity",
-      "Price": "3.095563260303067"
+      "Price": "2.944342211877017"
     },
     {
       "Name": "BLACKROCK SILVER CORP",
       "Ticker": "BRC CN",
       "Identifier": "BNGHFP5",
       "Weight": "0.11%",
-      "Market Value": "3,918,978.44",
-      "Shares Held": "8,351,811.00",
+      "Market Value": "3,720,858.80",
+      "Shares Held": "8,372,223.00",
       "Asset Category": "Equity",
-      "Price": "0.4692369642943309"
+      "Price": "0.4444290124618037"
     },
     {
       "Name": "GUANAJUATO SILVER CO LTD",
       "Ticker": "GSVR CN",
       "Identifier": "BMDM727",
       "Weight": "0.09%",
-      "Market Value": "3,388,520.98",
-      "Shares Held": "20,159,582.00",
+      "Market Value": "3,087,358.44",
+      "Shares Held": "20,208,866.00",
       "Asset Category": "Equity",
-      "Price": "0.1680848829107667"
-    },
-    {
-      "Name": "WHEATON PRECIOUS METALS CORP",
-      "Ticker": "WPM",
-      "Identifier": "BDG1S92",
-      "Weight": "26.27%",
-      "Market Value": "974,554,191.28",
-      "Shares Held": "6,785,644.00",
-      "Asset Category": "Equity",
-      "Price": "143.62"
-    },
-    {
-      "Name": "PAN AMERICAN SILVER CORP",
-      "Ticker": "PAAS",
-      "Identifier": "2703396",
-      "Weight": "10.38%",
-      "Market Value": "384,881,022.75",
-      "Shares Held": "10,472,953.00",
-      "Asset Category": "Equity",
-      "Price": "36.75"
-    },
-    {
-      "Name": "COEUR MINING INC",
-      "Ticker": "CDE",
-      "Identifier": "2208136",
-      "Weight": "9.51%",
-      "Market Value": "352,682,622.40",
-      "Shares Held": "25,818,640.00",
-      "Asset Category": "Equity",
-      "Price": "13.66"
-    },
-    {
-      "Name": "OR ROYALTIES INC",
-      "Ticker": "OR CN",
-      "Identifier": "BPJJWP1",
-      "Weight": "5.13%",
-      "Market Value": "190,452,945.35",
-      "Shares Held": "5,048,046.00",
-      "Asset Category": "Equity",
-      "Price": "37.72805266631881"
-    },
-    {
-      "Name": "HECLA MINING CO",
-      "Ticker": "HL",
-      "Identifier": "2418601",
-      "Weight": "4.50%",
-      "Market Value": "166,838,339.84",
-      "Shares Held": "12,563,128.00",
-      "Asset Category": "Equity",
-      "Price": "13.28"
-    },
-    {
-      "Name": "FRESNILLO PLC",
-      "Ticker": "FRES LN",
-      "Identifier": "B2QPKJ1",
-      "Weight": "4.30%",
-      "Market Value": "159,541,803.99",
-      "Shares Held": "4,981,293.00",
-      "Asset Category": "Equity",
-      "Price": "32.02819107207707"
-    },
-    {
-      "Name": "FIRST MAJESTIC SILVER CORP",
-      "Ticker": "AG CN",
-      "Identifier": "2833583",
-      "Weight": "4.23%",
-      "Market Value": "156,753,823.29",
-      "Shares Held": "12,020,459.00",
-      "Asset Category": "Equity",
-      "Price": "13.04058549594487"
-    },
-    {
-      "Name": "SSR MINING INC",
-      "Ticker": "SSRM",
-      "Identifier": "BF7MQ72",
-      "Weight": "3.91%",
-      "Market Value": "144,961,230.53",
-      "Shares Held": "5,443,531.00",
-      "Asset Category": "Equity",
-      "Price": "26.63"
-    },
-    {
-      "Name": "INDUSTRIAS PENOLES SAB DE CV",
-      "Ticker": "PE&OLES* MM",
-      "Identifier": "2448200",
-      "Weight": "3.83%",
-      "Market Value": "141,942,183.19",
-      "Shares Held": "3,940,933.00",
-      "Asset Category": "Equity",
-      "Price": "36.01740582496581"
-    },
-    {
-      "Name": "DISCOVERY MINING LTD",
-      "Ticker": "DSV CN",
-      "Identifier": "BSBFLD9",
-      "Weight": "3.38%",
-      "Market Value": "125,181,847.50",
-      "Shares Held": "16,190,299.00",
-      "Asset Category": "Equity",
-      "Price": "7.731904611520763"
-    },
-    {
-      "Name": "CIA DE MINAS BUENAVENTUR-ADR",
-      "Ticker": "BVN",
-      "Identifier": "2210476",
-      "Weight": "2.95%",
-      "Market Value": "109,572,042.06",
-      "Shares Held": "4,735,179.00",
-      "Asset Category": "Equity",
-      "Price": "23.14"
-    },
-    {
-      "Name": "KOREA ZINC CO LTD",
-      "Ticker": "010130 KS",
-      "Identifier": "6495428",
-      "Weight": "2.64%",
-      "Market Value": "97,965,731.61",
-      "Shares Held": "130,328.00",
-      "Asset Category": "Equity",
-      "Price": "751.6859892732183"
-    },
-    {
-      "Name": "AYA GOLD & SILVER INC",
-      "Ticker": "AYA CN",
-      "Identifier": "BK94091",
-      "Weight": "2.48%",
-      "Market Value": "91,907,671.32",
-      "Shares Held": "3,781,855.00",
-      "Asset Category": "Equity",
-      "Price": "24.30227264662447"
-    },
-    {
-      "Name": "FORTUNA MINING CORP",
-      "Ticker": "FVI CN",
-      "Identifier": "BPLQGB4",
-      "Weight": "1.97%",
-      "Market Value": "72,881,007.42",
-      "Shares Held": "8,155,419.00",
-      "Asset Category": "Equity",
-      "Price": "8.936512939433278"
-    },
-    {
-      "Name": "TRIPLE FLAG PRECIOUS MET",
-      "Ticker": "TFPM CN",
-      "Identifier": "BJ171P4",
-      "Weight": "1.64%",
-      "Market Value": "60,804,961.87",
-      "Shares Held": "1,855,136.00",
-      "Asset Category": "Equity",
-      "Price": "32.77655216113536"
-    },
-    {
-      "Name": "ENDEAVOUR SILVER CORP",
-      "Ticker": "EXK",
-      "Identifier": "B018TM7",
-      "Weight": "1.60%",
-      "Market Value": "59,276,391.44",
-      "Shares Held": "7,988,732.00",
-      "Asset Category": "Equity",
-      "Price": "7.42"
-    },
-    {
-      "Name": "HOCHSCHILD MINING PLC",
-      "Ticker": "HOC LN",
-      "Identifier": "B1FW502",
-      "Weight": "1.33%",
-      "Market Value": "49,311,278.88",
-      "Shares Held": "8,370,027.00",
-      "Asset Category": "Equity",
-      "Price": "5.891412163903414"
-    },
-    {
-      "Name": "SILVERCORP METALS INC",
-      "Ticker": "SVM CN",
-      "Identifier": "2784261",
-      "Weight": "1.22%",
-      "Market Value": "45,235,302.39",
-      "Shares Held": "5,731,076.00",
-      "Asset Category": "Equity",
-      "Price": "7.892985957610753"
+      "Price": "0.1527724732303139"
     }
   ]
 }
