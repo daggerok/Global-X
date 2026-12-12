@@ -2,7 +2,7 @@
   "ticker": "COLO",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4486,
+  "totalRows": 4489,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-11",
+      "Close": "42.19",
+      "Adj Close": "42.19",
+      "Volume": "35100"
+    },
+    {
+      "Date": "2026-12-10",
+      "Close": "41.26",
+      "Adj Close": "41.26",
+      "Volume": "83200"
+    },
+    {
+      "Date": "2026-12-09",
+      "Close": "42.28",
+      "Adj Close": "42.28",
+      "Volume": "64100"
+    },
     {
       "Date": "2026-12-08",
       "Close": "41.91",
@@ -5991,24 +6009,6 @@
       "Close": "19.87",
       "Adj Close": "15.32",
       "Volume": "12300"
-    },
-    {
-      "Date": "2022-12-15",
-      "Close": "20.12",
-      "Adj Close": "15.51",
-      "Volume": "14000"
-    },
-    {
-      "Date": "2022-12-14",
-      "Close": "20.16",
-      "Adj Close": "15.54",
-      "Volume": "6000"
-    },
-    {
-      "Date": "2022-12-13",
-      "Close": "20.42",
-      "Adj Close": "15.74",
-      "Volume": "38000"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "QTR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1327,
+  "totalRows": 1330,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-11",
+      "Close": "30.53",
+      "Adj Close": "30.53",
+      "Volume": "1300"
+    },
+    {
+      "Date": "2026-12-10",
+      "Close": "30.49",
+      "Adj Close": "30.49",
+      "Volume": "300"
+    },
+    {
+      "Date": "2026-12-09",
+      "Close": "30.93",
+      "Adj Close": "30.93",
+      "Volume": "100"
+    },
     {
       "Date": "2026-12-08",
       "Close": "30.86",
@@ -5991,24 +6009,6 @@
       "Close": "18.52",
       "Adj Close": "15.40",
       "Volume": "100"
-    },
-    {
-      "Date": "2022-12-15",
-      "Close": "18.67",
-      "Adj Close": "15.53",
-      "Volume": "500"
-    },
-    {
-      "Date": "2022-12-14",
-      "Close": "19.38",
-      "Adj Close": "16.12",
-      "Volume": "100"
-    },
-    {
-      "Date": "2022-12-13",
-      "Close": "19.60",
-      "Adj Close": "16.30",
-      "Volume": "300"
     }
   ]
 }

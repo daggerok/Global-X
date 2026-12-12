@@ -2,7 +2,7 @@
   "ticker": "RYLG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1048,
+  "totalRows": 1051,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-11",
+      "Close": "22.34",
+      "Adj Close": "22.34",
+      "Volume": "1000"
+    },
+    {
+      "Date": "2026-12-10",
+      "Close": "22.36",
+      "Adj Close": "22.36",
+      "Volume": "600"
+    },
+    {
+      "Date": "2026-12-09",
+      "Close": "22.79",
+      "Adj Close": "22.79",
+      "Volume": "600"
+    },
     {
       "Date": "2026-12-08",
       "Close": "22.67",
@@ -5991,24 +6009,6 @@
       "Close": "25.59",
       "Adj Close": "15.76",
       "Volume": "200"
-    },
-    {
-      "Date": "2022-12-15",
-      "Close": "25.70",
-      "Adj Close": "15.83",
-      "Volume": "2000"
-    },
-    {
-      "Date": "2022-12-14",
-      "Close": "26.38",
-      "Adj Close": "16.24",
-      "Volume": "1400"
-    },
-    {
-      "Date": "2022-12-13",
-      "Close": "26.45",
-      "Adj Close": "16.29",
-      "Volume": "500"
     }
   ]
 }

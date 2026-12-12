@@ -2,7 +2,7 @@
   "ticker": "CHIQ",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4281,
+  "totalRows": 4284,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2015-01-07",
+      "Close": "12.65",
+      "Adj Close": "10.55",
+      "Volume": "19700"
+    },
+    {
+      "Date": "2015-01-06",
+      "Close": "12.53",
+      "Adj Close": "10.45",
+      "Volume": "45200"
+    },
+    {
+      "Date": "2015-01-05",
+      "Close": "12.55",
+      "Adj Close": "10.47",
+      "Volume": "20200"
+    },
     {
       "Date": "2015-01-02",
       "Close": "12.54",
@@ -5991,24 +6009,6 @@
       "Close": "18.20",
       "Adj Close": "14.51",
       "Volume": "224300"
-    },
-    {
-      "Date": "2011-01-14",
-      "Close": "18.39",
-      "Adj Close": "14.66",
-      "Volume": "60400"
-    },
-    {
-      "Date": "2011-01-13",
-      "Close": "18.43",
-      "Adj Close": "14.69",
-      "Volume": "78800"
-    },
-    {
-      "Date": "2011-01-12",
-      "Close": "18.55",
-      "Adj Close": "14.79",
-      "Volume": "147200"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "VNAM",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1253,
+  "totalRows": 1256,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-11",
+      "Close": "23.11",
+      "Adj Close": "23.11",
+      "Volume": "3100"
+    },
+    {
+      "Date": "2026-12-10",
+      "Close": "23.18",
+      "Adj Close": "23.18",
+      "Volume": "2600"
+    },
+    {
+      "Date": "2026-12-09",
+      "Close": "23.21",
+      "Adj Close": "23.21",
+      "Volume": "2700"
+    },
     {
       "Date": "2026-12-08",
       "Close": "22.84",
@@ -5991,24 +6009,6 @@
       "Close": "15.81",
       "Adj Close": "15.35",
       "Volume": "15800"
-    },
-    {
-      "Date": "2022-12-15",
-      "Close": "15.80",
-      "Adj Close": "15.34",
-      "Volume": "2400"
-    },
-    {
-      "Date": "2022-12-14",
-      "Close": "15.94",
-      "Adj Close": "15.48",
-      "Volume": "2500"
-    },
-    {
-      "Date": "2022-12-13",
-      "Close": "15.96",
-      "Adj Close": "15.50",
-      "Volume": "5300"
     }
   ]
 }

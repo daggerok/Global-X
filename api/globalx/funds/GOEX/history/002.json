@@ -2,7 +2,7 @@
   "ticker": "GOEX",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 4047,
+  "totalRows": 4050,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-15",
+      "Close": "24.14",
+      "Adj Close": "22.85",
+      "Volume": "1600"
+    },
+    {
+      "Date": "2022-12-14",
+      "Close": "25.18",
+      "Adj Close": "23.83",
+      "Volume": "1400"
+    },
+    {
+      "Date": "2022-12-13",
+      "Close": "25.43",
+      "Adj Close": "24.07",
+      "Volume": "8100"
+    },
     {
       "Date": "2022-12-12",
       "Close": "24.60",
@@ -5991,24 +6009,6 @@
       "Close": "19.62",
       "Adj Close": "17.34",
       "Volume": "7700"
-    },
-    {
-      "Date": "2018-12-27",
-      "Close": "19.38",
-      "Adj Close": "17.13",
-      "Volume": "26100"
-    },
-    {
-      "Date": "2018-12-26",
-      "Close": "19.49",
-      "Adj Close": "17.23",
-      "Volume": "4300"
-    },
-    {
-      "Date": "2018-12-24",
-      "Close": "19.53",
-      "Adj Close": "17.26",
-      "Volume": "9400"
     }
   ]
 }

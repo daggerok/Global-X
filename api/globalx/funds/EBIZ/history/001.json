@@ -2,7 +2,7 @@
   "ticker": "EBIZ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2015,
+  "totalRows": 2018,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-11",
+      "Close": "28.19",
+      "Adj Close": "28.19",
+      "Volume": "1100"
+    },
+    {
+      "Date": "2026-12-10",
+      "Close": "27.39",
+      "Adj Close": "27.39",
+      "Volume": "1200"
+    },
+    {
+      "Date": "2026-12-09",
+      "Close": "28.21",
+      "Adj Close": "28.21",
+      "Volume": "20300"
+    },
     {
       "Date": "2026-12-08",
       "Close": "28.08",
@@ -5991,24 +6009,6 @@
       "Close": "16.40",
       "Adj Close": "16.20",
       "Volume": "16900"
-    },
-    {
-      "Date": "2022-12-15",
-      "Close": "16.57",
-      "Adj Close": "16.37",
-      "Volume": "27100"
-    },
-    {
-      "Date": "2022-12-14",
-      "Close": "17.14",
-      "Adj Close": "16.94",
-      "Volume": "7000"
-    },
-    {
-      "Date": "2022-12-13",
-      "Close": "17.21",
-      "Adj Close": "17.01",
-      "Volume": "4400"
     }
   ]
 }

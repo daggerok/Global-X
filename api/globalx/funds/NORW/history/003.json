@@ -2,7 +2,7 @@
   "ticker": "NORW",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 4353,
+  "totalRows": 4356,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2018-12-27",
+      "Close": "19.81",
+      "Adj Close": "14.10",
+      "Volume": "4400"
+    },
+    {
+      "Date": "2018-12-26",
+      "Close": "19.85",
+      "Adj Close": "14.13",
+      "Volume": "8500"
+    },
+    {
+      "Date": "2018-12-24",
+      "Close": "19.33",
+      "Adj Close": "13.76",
+      "Volume": "11500"
+    },
     {
       "Date": "2018-12-21",
       "Close": "19.75",
@@ -5991,24 +6009,6 @@
       "Close": "21.64",
       "Adj Close": "13.91",
       "Volume": "18300"
-    },
-    {
-      "Date": "2015-01-07",
-      "Close": "21.38",
-      "Adj Close": "13.74",
-      "Volume": "9600"
-    },
-    {
-      "Date": "2015-01-06",
-      "Close": "21.35",
-      "Adj Close": "13.72",
-      "Volume": "18800"
-    },
-    {
-      "Date": "2015-01-05",
-      "Close": "21.54",
-      "Adj Close": "13.85",
-      "Volume": "10200"
     }
   ]
 }

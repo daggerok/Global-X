@@ -2,7 +2,7 @@
   "ticker": "RNRG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2901,
+  "totalRows": 2904,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-11",
+      "Close": "30.60",
+      "Adj Close": "30.60",
+      "Volume": "1200"
+    },
+    {
+      "Date": "2026-12-10",
+      "Close": "30.51",
+      "Adj Close": "30.51",
+      "Volume": "200"
+    },
+    {
+      "Date": "2026-12-09",
+      "Close": "30.84",
+      "Adj Close": "30.84",
+      "Volume": "1400"
+    },
     {
       "Date": "2026-12-08",
       "Close": "31.04",
@@ -5991,24 +6009,6 @@
       "Close": "39.94",
       "Adj Close": "37.86",
       "Volume": "14667"
-    },
-    {
-      "Date": "2022-12-15",
-      "Close": "40.41",
-      "Adj Close": "38.30",
-      "Volume": "13467"
-    },
-    {
-      "Date": "2022-12-14",
-      "Close": "41.43",
-      "Adj Close": "39.26",
-      "Volume": "28600"
-    },
-    {
-      "Date": "2022-12-13",
-      "Close": "40.98",
-      "Adj Close": "38.84",
-      "Volume": "39333"
     }
   ]
 }

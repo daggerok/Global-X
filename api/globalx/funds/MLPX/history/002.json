@@ -2,7 +2,7 @@
   "ticker": "MLPX",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3355,
+  "totalRows": 3358,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-15",
+      "Close": "40.85",
+      "Adj Close": "33.47",
+      "Volume": "59800"
+    },
+    {
+      "Date": "2022-12-14",
+      "Close": "41.50",
+      "Adj Close": "34.00",
+      "Volume": "74400"
+    },
+    {
+      "Date": "2022-12-13",
+      "Close": "41.81",
+      "Adj Close": "34.25",
+      "Volume": "64500"
+    },
     {
       "Date": "2022-12-12",
       "Close": "41.11",
@@ -5991,24 +6009,6 @@
       "Close": "32.43",
       "Adj Close": "20.51",
       "Volume": "403567"
-    },
-    {
-      "Date": "2018-12-27",
-      "Close": "32.58",
-      "Adj Close": "20.57",
-      "Volume": "567367"
-    },
-    {
-      "Date": "2018-12-26",
-      "Close": "32.88",
-      "Adj Close": "20.76",
-      "Volume": "1352233"
-    },
-    {
-      "Date": "2018-12-24",
-      "Close": "31.20",
-      "Adj Close": "19.70",
-      "Volume": "264133"
     }
   ]
 }
