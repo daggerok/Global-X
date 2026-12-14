@@ -2,7 +2,7 @@
   "ticker": "CTEC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1537,
+  "totalRows": 1538,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-14",
+      "Close": "44.65",
+      "Adj Close": "44.65",
+      "Volume": "965"
+    },
     {
       "Date": "2026-12-11",
       "Close": "44.54",
@@ -6003,12 +6009,6 @@
       "Close": "76.85",
       "Adj Close": "74.50",
       "Volume": "10000"
-    },
-    {
-      "Date": "2022-12-16",
-      "Close": "78.70",
-      "Adj Close": "76.30",
-      "Volume": "3660"
     }
   ]
 }

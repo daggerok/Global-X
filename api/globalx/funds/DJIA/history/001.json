@@ -2,7 +2,7 @@
   "ticker": "DJIA",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1205,
+  "totalRows": 1206,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-14",
+      "Close": "21.39",
+      "Adj Close": "21.39",
+      "Volume": "48370"
+    },
     {
       "Date": "2026-12-11",
       "Close": "21.52",
@@ -6003,12 +6009,6 @@
       "Close": "21.52",
       "Adj Close": "14.85",
       "Volume": "35200"
-    },
-    {
-      "Date": "2022-12-16",
-      "Close": "21.66",
-      "Adj Close": "14.95",
-      "Volume": "54100"
     }
   ]
 }

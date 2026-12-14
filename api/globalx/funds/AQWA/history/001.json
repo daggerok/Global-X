@@ -2,7 +2,7 @@
   "ticker": "AQWA",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1426,
+  "totalRows": 1427,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-14",
+      "Close": "18.84",
+      "Adj Close": "18.84",
+      "Volume": "3995"
+    },
     {
       "Date": "2026-12-11",
       "Close": "18.98",
@@ -6003,12 +6009,6 @@
       "Close": "13.84",
       "Adj Close": "13.03",
       "Volume": "500"
-    },
-    {
-      "Date": "2022-12-16",
-      "Close": "13.98",
-      "Adj Close": "13.16",
-      "Volume": "400"
     }
   ]
 }

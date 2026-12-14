@@ -2,7 +2,7 @@
   "ticker": "QYLD",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 3269,
+  "totalRows": 3270,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2018-12-28",
+      "Close": "21.08",
+      "Adj Close": "8.20",
+      "Volume": "216700"
+    },
     {
       "Date": "2018-12-27",
       "Close": "21.34",
@@ -6003,12 +6009,6 @@
       "Close": "23.86",
       "Adj Close": "6.57",
       "Volume": "3200"
-    },
-    {
-      "Date": "2015-01-08",
-      "Close": "24.00",
-      "Adj Close": "6.60",
-      "Volume": "100"
     }
   ]
 }

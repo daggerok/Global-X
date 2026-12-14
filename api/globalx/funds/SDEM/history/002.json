@@ -2,7 +2,7 @@
   "ticker": "SDEM",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2954,
+  "totalRows": 2955,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-16",
+      "Close": "23.88",
+      "Adj Close": "18.43",
+      "Volume": "16600"
+    },
     {
       "Date": "2022-12-15",
       "Close": "23.66",
@@ -6003,12 +6009,6 @@
       "Close": "38.10",
       "Adj Close": "22.06",
       "Volume": "4333"
-    },
-    {
-      "Date": "2018-12-28",
-      "Close": "38.04",
-      "Adj Close": "22.02",
-      "Volume": "15067"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "RYLG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1051,
+  "totalRows": 1052,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-14",
+      "Close": "22.24",
+      "Adj Close": "22.24",
+      "Volume": "800"
+    },
     {
       "Date": "2026-12-11",
       "Close": "22.34",
@@ -6002,12 +6008,6 @@
       "Date": "2022-12-19",
       "Close": "25.28",
       "Adj Close": "15.57",
-      "Volume": "200"
-    },
-    {
-      "Date": "2022-12-16",
-      "Close": "25.59",
-      "Adj Close": "15.76",
       "Volume": "200"
     }
   ]
