@@ -571,12 +571,12 @@ describe("pipeline", () => {
     const lines: string[] = [];
     console.log = (line: unknown) => { lines.push(...String(line).split("\n")); };
     await run(dir);
-    expect(lines).toContain("              TICKERS=all");
-    expect(lines.filter((line) => line.startsWith("[ catalog  ] "))).toEqual(["[ catalog  ] 3 Global X ETFs (globalxetfs.com Explore Our ETFs table)"]);
+    expect(lines).toContain("               TICKERS=all");
+    expect(lines.filter((line) => line.startsWith("[ catalog   ] "))).toEqual(["[ catalog   ] 3 Global X ETFs (globalxetfs.com Explore Our ETFs table)"]);
     expect(lines.some((line) => line === "")).toBe(false);
     expect(lines.filter((line) => /^\[ +\d+\/3 +\] /.test(line))).toHaveLength(3);
-    expect(lines.at(-2)).toMatch(/^\[ done {5}\] 3 funds: 3 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/);
-    expect(lines.at(-1)).toBe("[ done     ] counts: 3 funds / 6 holdings rows / 6 history rows");
+    expect(lines.at(-2)).toMatch(/^\[ done {6}\] 3 funds: 3 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/);
+    expect(lines.at(-1)).toBe("[ done      ] counts: 3 funds / 6 holdings rows / 6 history rows");
     lines.length = 0;
     await run(dir);
     expect(lines.at(-2)).toMatch(/ 3 funds: 0 updated, 3 unchanged, /);
@@ -732,7 +732,7 @@ describe("pipeline 2", () => {
       await run(dir, { TICKERS: "AAA" });
       expect(calls.filter((url) => /aaa/i.test(url))).toEqual([]);
       expect(process.exitCode).not.toBe(1);
-      expect(lines.some((line) => /^\[ closed {3}\] AAA: /.test(line))).toBe(true);
+      expect(lines.some((line) => /^\[ closed {4}\] AAA: /.test(line))).toBe(true);
       expect(lines.some((line) => /failed/.test(line) && !/ 0 failed/.test(line))).toBe(false);
       const closed = snapshot(dir);
       for (const key of Object.keys(first)) if (key !== "/index.json") expect([key, closed[key]]).toEqual([key, first[key]]);
@@ -1014,7 +1014,7 @@ describe("pipeline 5", () => {
       expect(readFileSync(join(dir, "funds", "AAA", "meta.json"), "utf8")).not.toBe(meta);
       expect(readFileSync(join(dir, "funds", "AAA", "meta.json"), "utf8")).toContain("10.75");
       expect(chartUrls.some((url) => url.includes(`period1=${last - 10 * 86_400}&`))).toBe(true); // Sep 27 minus 10 days
-      expect(warned.filter((line) => line.startsWith("[ chart    ] AAA:"))).toHaveLength(1);
+      expect(warned.filter((line) => line.startsWith("[ chart     ] AAA:"))).toHaveLength(1);
       expect(warned[warned.length - 1]).toContain("kept the published history");
       expect(process.exitCode ?? 0).toBe(0);
 
