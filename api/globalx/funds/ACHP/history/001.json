@@ -2,7 +2,7 @@
   "ticker": "ACHP",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 42,
+  "totalRows": 43,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-15",
+      "Close": "16.98",
+      "Adj Close": "16.98",
+      "Volume": "3839"
+    },
     {
       "Date": "2026-12-14",
       "Close": "17.16",
