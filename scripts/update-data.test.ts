@@ -50,6 +50,7 @@ import {
   withMetricsContract,
   writeIfChanged,
   yahooChartUrl,
+  cliFlags, CLI_FLAGS_HELP,
 } from "./update-data.ts";
 
 // Shared hygiene: pinned zone, no inherited control variables, restored globals
@@ -129,6 +130,7 @@ describe("controls", () => {
   ])("strict validation rejects %s", (_name, advanced) => {
     expect(() => resolveControls({}, advanced as any)).toThrow();
   });
+  test("cli flags set their env vars", () => { expect(cliFlags(["-l", "3", "-p", "2"]).env).toEqual({ MAX_FETCHES: "3", CONCURRENCY: "2" }); expect(CLI_FLAGS_HELP).toContain("--limit"); expect(CLI_FLAGS_HELP).toContain("for tests"); });
 });
 
 describe("controls 2", () => {
