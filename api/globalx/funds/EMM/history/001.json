@@ -2,7 +2,7 @@
   "ticker": "EMM",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 900,
+  "totalRows": 901,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-15",
+      "Close": "37.16",
+      "Adj Close": "37.16",
+      "Volume": "111"
+    },
     {
       "Date": "2026-12-14",
       "Close": "37.16",

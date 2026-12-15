@@ -2,7 +2,7 @@
   "ticker": "CLOU",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1927,
+  "totalRows": 1928,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-15",
+      "Close": "25.83",
+      "Adj Close": "25.83",
+      "Volume": "52439"
+    },
     {
       "Date": "2026-12-14",
       "Close": "25.57",
@@ -6003,12 +6009,6 @@
       "Close": "16.03",
       "Adj Close": "16.03",
       "Volume": "659700"
-    },
-    {
-      "Date": "2022-12-19",
-      "Close": "15.97",
-      "Adj Close": "15.97",
-      "Volume": "279900"
     }
   ]
 }

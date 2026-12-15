@@ -2,7 +2,7 @@
   "ticker": "XYLD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3390,
+  "totalRows": 3391,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-19",
+      "Close": "39.50",
+      "Adj Close": "25.57",
+      "Volume": "573800"
+    },
     {
       "Date": "2022-12-16",
       "Close": "39.64",
@@ -6003,12 +6009,6 @@
       "Close": "44.47",
       "Adj Close": "20.33",
       "Volume": "12400"
-    },
-    {
-      "Date": "2018-12-31",
-      "Close": "44.32",
-      "Adj Close": "20.26",
-      "Volume": "44600"
     }
   ]
 }
