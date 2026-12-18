@@ -2,7 +2,7 @@
   "ticker": "EFAS",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2512,
+  "totalRows": 2514,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-02",
+      "Close": "15.08",
+      "Adj Close": "9.50",
+      "Volume": "200"
+    },
+    {
+      "Date": "2018-12-31",
+      "Close": "15.08",
+      "Adj Close": "9.50",
+      "Volume": "900"
+    },
     {
       "Date": "2018-12-28",
       "Close": "15.04",

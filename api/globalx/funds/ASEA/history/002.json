@@ -2,7 +2,7 @@
   "ticker": "ASEA",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3979,
+  "totalRows": 3982,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-21",
+      "Close": "14.98",
+      "Adj Close": "12.91",
+      "Volume": "1800"
+    },
+    {
+      "Date": "2022-12-20",
+      "Close": "14.89",
+      "Adj Close": "12.83",
+      "Volume": "11700"
+    },
+    {
+      "Date": "2022-12-19",
+      "Close": "14.90",
+      "Adj Close": "12.84",
+      "Volume": "11000"
+    },
     {
       "Date": "2022-12-16",
       "Close": "14.87",
@@ -5991,24 +6009,6 @@
       "Close": "15.67",
       "Adj Close": "12.17",
       "Volume": "22500"
-    },
-    {
-      "Date": "2019-01-03",
-      "Close": "15.20",
-      "Adj Close": "11.81",
-      "Volume": "9500"
-    },
-    {
-      "Date": "2019-01-02",
-      "Close": "15.34",
-      "Adj Close": "11.92",
-      "Volume": "2200"
-    },
-    {
-      "Date": "2018-12-31",
-      "Close": "15.24",
-      "Adj Close": "11.84",
-      "Volume": "1400"
     }
   ]
 }

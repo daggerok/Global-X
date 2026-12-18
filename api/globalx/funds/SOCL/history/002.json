@@ -2,7 +2,7 @@
   "ticker": "SOCL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3791,
+  "totalRows": 3794,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-21",
+      "Close": "30.59",
+      "Adj Close": "30.12",
+      "Volume": "15500"
+    },
+    {
+      "Date": "2022-12-20",
+      "Close": "29.91",
+      "Adj Close": "29.45",
+      "Volume": "54200"
+    },
+    {
+      "Date": "2022-12-19",
+      "Close": "30.19",
+      "Adj Close": "29.73",
+      "Volume": "38500"
+    },
     {
       "Date": "2022-12-16",
       "Close": "30.47",
@@ -5991,24 +6009,6 @@
       "Close": "28.49",
       "Adj Close": "27.95",
       "Volume": "20100"
-    },
-    {
-      "Date": "2019-01-03",
-      "Close": "27.03",
-      "Adj Close": "26.52",
-      "Volume": "60200"
-    },
-    {
-      "Date": "2019-01-02",
-      "Close": "27.64",
-      "Adj Close": "27.12",
-      "Volume": "25800"
-    },
-    {
-      "Date": "2018-12-31",
-      "Close": "27.55",
-      "Adj Close": "27.03",
-      "Volume": "45700"
     }
   ]
 }

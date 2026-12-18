@@ -2,7 +2,7 @@
   "ticker": "AGNG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2665,
+  "totalRows": 2667,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-16",
+      "Close": "39.63",
+      "Adj Close": "39.63",
+      "Volume": "38200"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "39.78",
+      "Adj Close": "39.78",
+      "Volume": "16100"
+    },
     {
       "Date": "2026-12-14",
       "Close": "40.24",
@@ -5997,18 +6009,6 @@
       "Close": "26.25",
       "Adj Close": "25.41",
       "Volume": "5500"
-    },
-    {
-      "Date": "2022-12-20",
-      "Close": "25.97",
-      "Adj Close": "25.14",
-      "Volume": "2800"
-    },
-    {
-      "Date": "2022-12-19",
-      "Close": "25.89",
-      "Adj Close": "25.06",
-      "Volume": "400"
     }
   ]
 }

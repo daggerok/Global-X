@@ -2,7 +2,7 @@
   "ticker": "SIL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 4190,
+  "totalRows": 4193,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-21",
+      "Close": "28.67",
+      "Adj Close": "27.40",
+      "Volume": "319600"
+    },
+    {
+      "Date": "2022-12-20",
+      "Close": "28.46",
+      "Adj Close": "27.20",
+      "Volume": "467300"
+    },
+    {
+      "Date": "2022-12-19",
+      "Close": "27.29",
+      "Adj Close": "26.09",
+      "Volume": "370300"
+    },
     {
       "Date": "2022-12-16",
       "Close": "28.11",
@@ -5991,24 +6009,6 @@
       "Close": "26.00",
       "Adj Close": "23.54",
       "Volume": "157300"
-    },
-    {
-      "Date": "2019-01-03",
-      "Close": "25.87",
-      "Adj Close": "23.42",
-      "Volume": "202200"
-    },
-    {
-      "Date": "2019-01-02",
-      "Close": "25.17",
-      "Adj Close": "22.79",
-      "Volume": "85200"
-    },
-    {
-      "Date": "2018-12-31",
-      "Close": "25.02",
-      "Adj Close": "22.65",
-      "Volume": "335600"
     }
   ]
 }

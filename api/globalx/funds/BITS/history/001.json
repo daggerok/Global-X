@@ -2,7 +2,7 @@
   "ticker": "BITS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1274,
+  "totalRows": 1276,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-16",
+      "Close": "33.63",
+      "Adj Close": "33.63",
+      "Volume": "2000"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "33.89",
+      "Adj Close": "33.89",
+      "Volume": "700"
+    },
     {
       "Date": "2026-12-14",
       "Close": "34.49",
@@ -5997,18 +6009,6 @@
       "Close": "19.45",
       "Adj Close": "10.91",
       "Volume": "1800"
-    },
-    {
-      "Date": "2022-12-20",
-      "Close": "19.69",
-      "Adj Close": "11.04",
-      "Volume": "700"
-    },
-    {
-      "Date": "2022-12-19",
-      "Close": "19.44",
-      "Adj Close": "10.90",
-      "Volume": "3200"
     }
   ]
 }

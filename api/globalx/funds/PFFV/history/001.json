@@ -2,7 +2,7 @@
   "ticker": "PFFV",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1626,
+  "totalRows": 1628,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-16",
+      "Close": "20.23",
+      "Adj Close": "20.23",
+      "Volume": "408800"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "20.19",
+      "Adj Close": "20.19",
+      "Volume": "422200"
+    },
     {
       "Date": "2026-12-14",
       "Close": "20.35",
@@ -5997,18 +6009,6 @@
       "Close": "23.08",
       "Adj Close": "17.16",
       "Volume": "185800"
-    },
-    {
-      "Date": "2022-12-20",
-      "Close": "23.00",
-      "Adj Close": "17.10",
-      "Volume": "139200"
-    },
-    {
-      "Date": "2022-12-19",
-      "Close": "23.08",
-      "Adj Close": "17.16",
-      "Volume": "154300"
     }
   ]
 }

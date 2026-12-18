@@ -2,7 +2,7 @@
   "ticker": "KROP",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1362,
+  "totalRows": 1364,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-16",
+      "Close": "31.26",
+      "Adj Close": "31.27",
+      "Volume": "700"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "31.53",
+      "Adj Close": "31.53",
+      "Volume": "600"
+    },
     {
       "Date": "2026-12-14",
       "Close": "31.86",
@@ -5997,18 +6009,6 @@
       "Close": "43.01",
       "Adj Close": "40.29",
       "Volume": "233"
-    },
-    {
-      "Date": "2022-12-20",
-      "Close": "42.33",
-      "Adj Close": "39.66",
-      "Volume": "133"
-    },
-    {
-      "Date": "2022-12-19",
-      "Close": "42.81",
-      "Adj Close": "40.11",
-      "Volume": "367"
     }
   ]
 }

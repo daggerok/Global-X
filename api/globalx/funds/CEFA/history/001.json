@@ -2,7 +2,7 @@
   "ticker": "CEFA",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1627,
+  "totalRows": 1629,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-16",
+      "Close": "36.59",
+      "Adj Close": "36.59",
+      "Volume": "10200"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "36.49",
+      "Adj Close": "36.49",
+      "Volume": "5700"
+    },
     {
       "Date": "2026-12-14",
       "Close": "36.96",
@@ -5996,18 +6008,6 @@
       "Date": "2022-12-21",
       "Close": "26.19",
       "Adj Close": "23.59",
-      "Volume": "100"
-    },
-    {
-      "Date": "2022-12-20",
-      "Close": "25.93",
-      "Adj Close": "23.36",
-      "Volume": "1800"
-    },
-    {
-      "Date": "2022-12-19",
-      "Close": "25.83",
-      "Adj Close": "23.27",
       "Volume": "100"
     }
   ]

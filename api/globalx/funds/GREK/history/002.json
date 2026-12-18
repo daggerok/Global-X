@@ -2,7 +2,7 @@
   "ticker": "GREK",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3775,
+  "totalRows": 3778,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-21",
+      "Close": "27.28",
+      "Adj Close": "23.71",
+      "Volume": "15500"
+    },
+    {
+      "Date": "2022-12-20",
+      "Close": "26.98",
+      "Adj Close": "23.45",
+      "Volume": "12000"
+    },
+    {
+      "Date": "2022-12-19",
+      "Close": "26.77",
+      "Adj Close": "23.27",
+      "Volume": "13000"
+    },
     {
       "Date": "2022-12-16",
       "Close": "26.81",
@@ -5991,24 +6009,6 @@
       "Close": "21.24",
       "Adj Close": "17.14",
       "Volume": "155367"
-    },
-    {
-      "Date": "2019-01-03",
-      "Close": "20.49",
-      "Adj Close": "16.53",
-      "Volume": "63733"
-    },
-    {
-      "Date": "2019-01-02",
-      "Close": "20.49",
-      "Adj Close": "16.53",
-      "Volume": "217400"
-    },
-    {
-      "Date": "2018-12-31",
-      "Close": "20.70",
-      "Adj Close": "16.70",
-      "Volume": "207133"
     }
   ]
 }

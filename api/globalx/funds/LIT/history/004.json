@@ -2,7 +2,7 @@
   "ticker": "LIT",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4124,
+  "totalRows": 4127,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2015-01-13",
+      "Close": "22.40",
+      "Adj Close": "19.30",
+      "Volume": "10800"
+    },
+    {
+      "Date": "2015-01-12",
+      "Close": "22.38",
+      "Adj Close": "19.29",
+      "Volume": "15250"
+    },
+    {
+      "Date": "2015-01-09",
+      "Close": "22.26",
+      "Adj Close": "19.18",
+      "Volume": "26150"
+    },
     {
       "Date": "2015-01-08",
       "Close": "22.28",
@@ -5991,24 +6009,6 @@
       "Close": "43.80",
       "Adj Close": "36.29",
       "Volume": "80050"
-    },
-    {
-      "Date": "2011-01-21",
-      "Close": "43.44",
-      "Adj Close": "35.99",
-      "Volume": "90950"
-    },
-    {
-      "Date": "2011-01-20",
-      "Close": "43.46",
-      "Adj Close": "36.01",
-      "Volume": "166800"
-    },
-    {
-      "Date": "2011-01-19",
-      "Close": "44.72",
-      "Adj Close": "37.05",
-      "Volume": "108250"
     }
   ]
 }

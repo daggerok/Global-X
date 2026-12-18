@@ -2,7 +2,7 @@
   "ticker": "FINX",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2578,
+  "totalRows": 2580,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-02",
+      "Close": "22.14",
+      "Adj Close": "20.59",
+      "Volume": "73100"
+    },
+    {
+      "Date": "2018-12-31",
+      "Close": "22.09",
+      "Adj Close": "20.54",
+      "Volume": "265400"
+    },
     {
       "Date": "2018-12-28",
       "Close": "22.01",

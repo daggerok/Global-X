@@ -2,7 +2,7 @@
   "ticker": "SDIV",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3902,
+  "totalRows": 3905,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-21",
+      "Close": "24.43",
+      "Adj Close": "16.04",
+      "Volume": "218800"
+    },
+    {
+      "Date": "2022-12-20",
+      "Close": "24.16",
+      "Adj Close": "15.86",
+      "Volume": "192800"
+    },
+    {
+      "Date": "2022-12-19",
+      "Close": "24.18",
+      "Adj Close": "15.88",
+      "Volume": "384367"
+    },
     {
       "Date": "2022-12-16",
       "Close": "24.18",
@@ -5991,24 +6009,6 @@
       "Close": "53.40",
       "Adj Close": "24.32",
       "Volume": "94033"
-    },
-    {
-      "Date": "2019-01-03",
-      "Close": "51.93",
-      "Adj Close": "23.65",
-      "Volume": "130433"
-    },
-    {
-      "Date": "2019-01-02",
-      "Close": "51.84",
-      "Adj Close": "23.61",
-      "Volume": "610000"
-    },
-    {
-      "Date": "2018-12-31",
-      "Close": "51.30",
-      "Adj Close": "23.36",
-      "Volume": "188767"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "BKCH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1362,
+  "totalRows": 1364,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-16",
+      "Close": "33.26",
+      "Adj Close": "33.26",
+      "Volume": "29100"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "32.69",
+      "Adj Close": "32.69",
+      "Volume": "48700"
+    },
     {
       "Date": "2026-12-14",
       "Close": "32.97",
@@ -5997,18 +6009,6 @@
       "Close": "13.26",
       "Adj Close": "11.83",
       "Volume": "77000"
-    },
-    {
-      "Date": "2022-12-20",
-      "Close": "13.58",
-      "Adj Close": "12.12",
-      "Volume": "30500"
-    },
-    {
-      "Date": "2022-12-19",
-      "Close": "13.52",
-      "Adj Close": "12.07",
-      "Volume": "39100"
     }
   ]
 }
