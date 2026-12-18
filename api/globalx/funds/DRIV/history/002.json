@@ -2,7 +2,7 @@
   "ticker": "DRIV",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2180,
+  "totalRows": 2182,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-22",
+      "Close": "20.23",
+      "Adj Close": "19.11",
+      "Volume": "177600"
+    },
+    {
+      "Date": "2022-12-21",
+      "Close": "20.84",
+      "Adj Close": "19.68",
+      "Volume": "169300"
+    },
     {
       "Date": "2022-12-20",
       "Close": "20.68",
@@ -5997,18 +6009,6 @@
       "Close": "12.10",
       "Adj Close": "11.14",
       "Volume": "2100"
-    },
-    {
-      "Date": "2019-01-04",
-      "Close": "11.84",
-      "Adj Close": "10.90",
-      "Volume": "13100"
-    },
-    {
-      "Date": "2019-01-03",
-      "Close": "11.39",
-      "Adj Close": "10.48",
-      "Volume": "2800"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "MLPX",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 3361,
+  "totalRows": 3363,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-04",
+      "Close": "35.10",
+      "Adj Close": "22.20",
+      "Volume": "98500"
+    },
+    {
+      "Date": "2019-01-03",
+      "Close": "33.63",
+      "Adj Close": "21.27",
+      "Volume": "302733"
+    },
     {
       "Date": "2019-01-02",
       "Close": "33.48",
@@ -5997,18 +6009,6 @@
       "Close": "51.15",
       "Adj Close": "26.80",
       "Volume": "13533"
-    },
-    {
-      "Date": "2015-01-14",
-      "Close": "51.15",
-      "Adj Close": "26.80",
-      "Volume": "74567"
-    },
-    {
-      "Date": "2015-01-13",
-      "Close": "50.67",
-      "Adj Close": "26.55",
-      "Volume": "22267"
     }
   ]
 }

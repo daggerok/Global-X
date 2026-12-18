@@ -2,7 +2,7 @@
   "ticker": "AUSF",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2087,
+  "totalRows": 2089,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-22",
+      "Close": "30.99",
+      "Adj Close": "27.97",
+      "Volume": "1600"
+    },
+    {
+      "Date": "2022-12-21",
+      "Close": "31.20",
+      "Adj Close": "28.16",
+      "Volume": "2500"
+    },
     {
       "Date": "2022-12-20",
       "Close": "30.87",
@@ -5997,18 +6009,6 @@
       "Close": "22.66",
       "Adj Close": "18.07",
       "Volume": "12000"
-    },
-    {
-      "Date": "2019-01-04",
-      "Close": "22.44",
-      "Adj Close": "17.89",
-      "Volume": "58500"
-    },
-    {
-      "Date": "2019-01-03",
-      "Close": "21.99",
-      "Adj Close": "17.53",
-      "Volume": "14500"
     }
   ]
 }

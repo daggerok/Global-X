@@ -2,7 +2,7 @@
   "ticker": "CPTL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2624,
+  "totalRows": 2626,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-18",
+      "Close": "47.41",
+      "Adj Close": "47.41",
+      "Volume": "76815"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "47.13",
+      "Adj Close": "47.13",
+      "Volume": "4000"
+    },
     {
       "Date": "2026-12-16",
       "Close": "45.83",
@@ -5997,18 +6009,6 @@
       "Close": "27.77",
       "Adj Close": "26.28",
       "Volume": "4500"
-    },
-    {
-      "Date": "2022-12-22",
-      "Close": "27.73",
-      "Adj Close": "26.24",
-      "Volume": "2900"
-    },
-    {
-      "Date": "2022-12-21",
-      "Close": "27.98",
-      "Adj Close": "26.48",
-      "Volume": "19300"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "QYLD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 3272,
+  "totalRows": 3274,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-18",
+      "Close": "17.10",
+      "Adj Close": "17.10",
+      "Volume": "4615208"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "16.87",
+      "Adj Close": "16.87",
+      "Volume": "5030500"
+    },
     {
       "Date": "2026-12-16",
       "Close": "16.74",
@@ -5997,18 +6009,6 @@
       "Close": "16.07",
       "Adj Close": "9.88",
       "Volume": "3068900"
-    },
-    {
-      "Date": "2022-12-22",
-      "Close": "16.04",
-      "Adj Close": "9.86",
-      "Volume": "4758300"
-    },
-    {
-      "Date": "2022-12-21",
-      "Close": "16.25",
-      "Adj Close": "9.99",
-      "Volume": "2801200"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "FINX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2580,
+  "totalRows": 2582,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-18",
+      "Close": "21.88",
+      "Adj Close": "21.88",
+      "Volume": "102078"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "21.56",
+      "Adj Close": "21.56",
+      "Volume": "124900"
+    },
     {
       "Date": "2026-12-16",
       "Close": "20.88",
@@ -5997,18 +6009,6 @@
       "Close": "18.78",
       "Adj Close": "18.46",
       "Volume": "149700"
-    },
-    {
-      "Date": "2022-12-22",
-      "Close": "18.65",
-      "Adj Close": "18.33",
-      "Volume": "178100"
-    },
-    {
-      "Date": "2022-12-21",
-      "Close": "19.00",
-      "Adj Close": "18.67",
-      "Volume": "319700"
     }
   ]
 }

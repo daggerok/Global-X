@@ -2,7 +2,7 @@
   "ticker": "DTCR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1540,
+  "totalRows": 1542,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-18",
+      "Close": "25.06",
+      "Adj Close": "25.06",
+      "Volume": "428746"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "24.83",
+      "Adj Close": "24.83",
+      "Volume": "1111600"
+    },
     {
       "Date": "2026-12-16",
       "Close": "24.01",
@@ -5997,18 +6009,6 @@
       "Close": "12.72",
       "Adj Close": "11.91",
       "Volume": "14500"
-    },
-    {
-      "Date": "2022-12-22",
-      "Close": "12.67",
-      "Adj Close": "11.87",
-      "Volume": "13800"
-    },
-    {
-      "Date": "2022-12-21",
-      "Close": "12.79",
-      "Adj Close": "11.98",
-      "Volume": "36900"
     }
   ]
 }

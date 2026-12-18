@@ -2,7 +2,7 @@
   "ticker": "SDIV",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 3905,
+  "totalRows": 3906,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-22",
+      "Close": "24.34",
+      "Adj Close": "15.98",
+      "Volume": "241900"
+    },
     {
       "Date": "2022-12-21",
       "Close": "24.43",
@@ -6003,12 +6009,6 @@
       "Close": "53.97",
       "Adj Close": "24.58",
       "Volume": "63400"
-    },
-    {
-      "Date": "2019-01-04",
-      "Close": "53.40",
-      "Adj Close": "24.32",
-      "Volume": "94033"
     }
   ]
 }

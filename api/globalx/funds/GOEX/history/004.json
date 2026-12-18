@@ -2,7 +2,7 @@
   "ticker": "GOEX",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4054,
+  "totalRows": 4055,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2015-01-14",
+      "Close": "22.40",
+      "Adj Close": "12.39",
+      "Volume": "10950"
+    },
     {
       "Date": "2015-01-13",
       "Close": "23.08",
@@ -6003,12 +6009,6 @@
       "Close": "129.04",
       "Adj Close": "66.15",
       "Volume": "4650"
-    },
-    {
-      "Date": "2011-01-24",
-      "Close": "130.16",
-      "Adj Close": "66.73",
-      "Volume": "1888"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "EMBD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1644,
+  "totalRows": 1646,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-18",
+      "Close": "22.46",
+      "Adj Close": "22.46",
+      "Volume": "165140"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "22.47",
+      "Adj Close": "22.47",
+      "Volume": "127800"
+    },
     {
       "Date": "2026-12-16",
       "Close": "22.50",
@@ -5997,18 +6009,6 @@
       "Close": "21.57",
       "Adj Close": "17.23",
       "Volume": "19300"
-    },
-    {
-      "Date": "2022-12-22",
-      "Close": "21.65",
-      "Adj Close": "17.29",
-      "Volume": "19800"
-    },
-    {
-      "Date": "2022-12-21",
-      "Close": "21.72",
-      "Adj Close": "17.35",
-      "Volume": "9300"
     }
   ]
 }

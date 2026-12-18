@@ -2,7 +2,7 @@
   "ticker": "SIX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 30,
+  "totalRows": 32,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-18",
+      "Close": "23.24",
+      "Adj Close": "23.24",
+      "Volume": "131502"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "22.86",
+      "Adj Close": "22.86",
+      "Volume": "4548000"
+    },
     {
       "Date": "2026-12-16",
       "Close": "21.87",

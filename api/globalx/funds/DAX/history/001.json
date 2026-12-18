@@ -2,7 +2,7 @@
   "ticker": "DAX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 3055,
+  "totalRows": 3057,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-18",
+      "Close": "42.17",
+      "Adj Close": "42.17",
+      "Volume": "8018"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "41.85",
+      "Adj Close": "41.85",
+      "Volume": "31900"
+    },
     {
       "Date": "2026-12-16",
       "Close": "41.25",
@@ -5997,18 +6009,6 @@
       "Close": "25.60",
       "Adj Close": "23.45",
       "Volume": "1400"
-    },
-    {
-      "Date": "2022-12-22",
-      "Close": "25.66",
-      "Adj Close": "23.50",
-      "Volume": "10000"
-    },
-    {
-      "Date": "2022-12-21",
-      "Close": "25.93",
-      "Adj Close": "23.75",
-      "Volume": "45600"
     }
   ]
 }
