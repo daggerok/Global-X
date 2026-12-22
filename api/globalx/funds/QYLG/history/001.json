@@ -2,7 +2,7 @@
   "ticker": "QYLG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1569,
+  "totalRows": 1570,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-22",
+      "Close": "27.37",
+      "Adj Close": "27.37",
+      "Volume": "75868"
+    },
     {
       "Date": "2026-12-21",
       "Close": "27.68",
@@ -6003,12 +6009,6 @@
       "Close": "21.84",
       "Adj Close": "12.67",
       "Volume": "17700"
-    },
-    {
-      "Date": "2022-12-27",
-      "Close": "22.10",
-      "Adj Close": "12.82",
-      "Volume": "16600"
     }
   ]
 }
