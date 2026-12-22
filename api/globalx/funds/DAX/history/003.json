@@ -2,7 +2,7 @@
   "ticker": "DAX",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 3053,
+  "totalRows": 3058,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,36 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-07",
+      "Close": "24.14",
+      "Adj Close": "19.99",
+      "Volume": "3400"
+    },
+    {
+      "Date": "2019-01-04",
+      "Close": "24.19",
+      "Adj Close": "20.03",
+      "Volume": "2600"
+    },
+    {
+      "Date": "2019-01-03",
+      "Close": "23.25",
+      "Adj Close": "19.25",
+      "Volume": "7000"
+    },
+    {
+      "Date": "2019-01-02",
+      "Close": "23.55",
+      "Adj Close": "19.50",
+      "Volume": "3700"
+    },
+    {
+      "Date": "2018-12-31",
+      "Close": "23.62",
+      "Adj Close": "19.56",
+      "Volume": "5500"
+    },
     {
       "Date": "2018-12-28",
       "Close": "23.53",
@@ -5979,36 +6009,6 @@
       "Close": "26.12",
       "Adj Close": "19.96",
       "Volume": "1500"
-    },
-    {
-      "Date": "2015-01-15",
-      "Close": "25.75",
-      "Adj Close": "19.68",
-      "Volume": "400"
-    },
-    {
-      "Date": "2015-01-14",
-      "Close": "25.53",
-      "Adj Close": "19.51",
-      "Volume": "0"
-    },
-    {
-      "Date": "2015-01-13",
-      "Close": "25.53",
-      "Adj Close": "19.51",
-      "Volume": "1800"
-    },
-    {
-      "Date": "2015-01-12",
-      "Close": "25.45",
-      "Adj Close": "19.45",
-      "Volume": "1900"
-    },
-    {
-      "Date": "2015-01-09",
-      "Close": "25.58",
-      "Adj Close": "19.55",
-      "Volume": "0"
     }
   ]
 }

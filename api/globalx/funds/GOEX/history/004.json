@@ -2,7 +2,7 @@
   "ticker": "GOEX",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4051,
+  "totalRows": 4056,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,36 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2015-01-15",
+      "Close": "23.38",
+      "Adj Close": "12.93",
+      "Volume": "17700"
+    },
+    {
+      "Date": "2015-01-14",
+      "Close": "22.40",
+      "Adj Close": "12.39",
+      "Volume": "10950"
+    },
+    {
+      "Date": "2015-01-13",
+      "Close": "23.08",
+      "Adj Close": "12.76",
+      "Volume": "18750"
+    },
+    {
+      "Date": "2015-01-12",
+      "Close": "23.60",
+      "Adj Close": "13.05",
+      "Volume": "37900"
+    },
+    {
+      "Date": "2015-01-09",
+      "Close": "22.82",
+      "Adj Close": "12.62",
+      "Volume": "2400"
+    },
     {
       "Date": "2015-01-08",
       "Close": "21.82",
@@ -5979,36 +6009,6 @@
       "Close": "135.28",
       "Adj Close": "69.35",
       "Volume": "3200"
-    },
-    {
-      "Date": "2011-01-25",
-      "Close": "129.04",
-      "Adj Close": "66.15",
-      "Volume": "4650"
-    },
-    {
-      "Date": "2011-01-24",
-      "Close": "130.16",
-      "Adj Close": "66.73",
-      "Volume": "1888"
-    },
-    {
-      "Date": "2011-01-21",
-      "Close": "131.04",
-      "Adj Close": "67.18",
-      "Volume": "6950"
-    },
-    {
-      "Date": "2011-01-20",
-      "Close": "132.88",
-      "Adj Close": "68.12",
-      "Volume": "9350"
-    },
-    {
-      "Date": "2011-01-19",
-      "Close": "137.12",
-      "Adj Close": "70.30",
-      "Volume": "2950"
     }
   ]
 }
