@@ -2,7 +2,7 @@
   "ticker": "URA",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4055,
+  "totalRows": 4056,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2015-01-16",
+      "Close": "21.24",
+      "Adj Close": "14.96",
+      "Volume": "105800"
+    },
     {
       "Date": "2015-01-15",
       "Close": "20.80",
@@ -6003,12 +6009,6 @@
       "Close": "122.16",
       "Adj Close": "80.51",
       "Volume": "22917"
-    },
-    {
-      "Date": "2011-01-26",
-      "Close": "124.14",
-      "Adj Close": "81.82",
-      "Volume": "60283"
     }
   ]
 }

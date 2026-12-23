@@ -2,7 +2,7 @@
   "ticker": "PAVE",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2462,
+  "totalRows": 2463,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-27",
+      "Close": "26.93",
+      "Adj Close": "26.16",
+      "Volume": "405700"
+    },
     {
       "Date": "2022-12-23",
       "Close": "26.80",
@@ -6003,12 +6009,6 @@
       "Close": "14.29",
       "Adj Close": "13.59",
       "Volume": "26400"
-    },
-    {
-      "Date": "2019-01-08",
-      "Close": "14.12",
-      "Adj Close": "13.43",
-      "Volume": "48500"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "ONOF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1492,
+  "totalRows": 1493,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-23",
+      "Close": "38.81",
+      "Adj Close": "38.81",
+      "Volume": "3064"
+    },
     {
       "Date": "2026-12-21",
       "Close": "38.91",
@@ -6003,12 +6009,6 @@
       "Close": "27.25",
       "Adj Close": "25.82",
       "Volume": "34300"
-    },
-    {
-      "Date": "2022-12-27",
-      "Close": "27.30",
-      "Adj Close": "25.87",
-      "Volume": "3200"
     }
   ]
 }
