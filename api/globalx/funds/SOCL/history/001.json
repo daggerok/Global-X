@@ -2,7 +2,7 @@
   "ticker": "SOCL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 3797,
+  "totalRows": 3798,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-23",
+      "Close": "40.66",
+      "Adj Close": "40.66",
+      "Volume": "3300"
+    },
     {
       "Date": "2026-12-22",
       "Close": "40.58",
@@ -6003,12 +6009,6 @@
       "Close": "31.28",
       "Adj Close": "30.80",
       "Volume": "101600"
-    },
-    {
-      "Date": "2022-12-28",
-      "Close": "30.03",
-      "Adj Close": "29.57",
-      "Volume": "20600"
     }
   ]
 }

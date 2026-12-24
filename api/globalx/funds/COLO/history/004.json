@@ -2,7 +2,7 @@
   "ticker": "COLO",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4496,
+  "totalRows": 4497,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2015-01-20",
+      "Close": "47.88",
+      "Adj Close": "29.43",
+      "Volume": "50600"
+    },
     {
       "Date": "2015-01-16",
       "Close": "47.72",
@@ -6003,12 +6009,6 @@
       "Close": "83.08",
       "Adj Close": "46.02",
       "Volume": "29750"
-    },
-    {
-      "Date": "2011-01-27",
-      "Close": "84.04",
-      "Adj Close": "46.55",
-      "Volume": "21650"
     }
   ]
 }

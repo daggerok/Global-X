@@ -2,7 +2,7 @@
   "ticker": "CHIQ",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 4291,
+  "totalRows": 4292,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-09",
+      "Close": "13.65",
+      "Adj Close": "12.53",
+      "Volume": "44000"
+    },
     {
       "Date": "2019-01-08",
       "Close": "13.14",
@@ -6003,12 +6009,6 @@
       "Close": "12.76",
       "Adj Close": "10.64",
       "Volume": "24500"
-    },
-    {
-      "Date": "2015-01-20",
-      "Close": "12.44",
-      "Adj Close": "10.38",
-      "Volume": "56500"
     }
   ]
 }
