@@ -2,7 +2,7 @@
   "ticker": "EBIZ",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2025,
+  "totalRows": 2026,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-09",
+      "Close": "15.12",
+      "Adj Close": "14.70",
+      "Volume": "400"
+    },
     {
       "Date": "2019-01-08",
       "Close": "14.80",

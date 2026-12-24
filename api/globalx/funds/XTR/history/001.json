@@ -2,7 +2,7 @@
   "ticker": "XTR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1330,
+  "totalRows": 1332,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-24",
+      "Close": "27.75",
+      "Adj Close": "27.75",
+      "Volume": "471"
+    },
+    {
+      "Date": "2026-12-23",
+      "Close": "27.59",
+      "Adj Close": "27.59",
+      "Volume": "300"
+    },
     {
       "Date": "2026-12-22",
       "Close": "27.41",
@@ -5997,18 +6009,6 @@
       "Close": "22.63",
       "Adj Close": "15.71",
       "Volume": "1500"
-    },
-    {
-      "Date": "2022-12-29",
-      "Close": "22.71",
-      "Adj Close": "15.77",
-      "Volume": "100"
-    },
-    {
-      "Date": "2022-12-28",
-      "Close": "22.55",
-      "Adj Close": "15.55",
-      "Volume": "100"
     }
   ]
 }

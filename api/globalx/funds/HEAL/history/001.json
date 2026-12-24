@@ -2,7 +2,7 @@
   "ticker": "HEAL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1608,
+  "totalRows": 1610,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-24",
+      "Close": "29.78",
+      "Adj Close": "29.78",
+      "Volume": "2926"
+    },
+    {
+      "Date": "2026-12-23",
+      "Close": "29.51",
+      "Adj Close": "29.51",
+      "Volume": "5400"
+    },
     {
       "Date": "2026-12-22",
       "Close": "29.55",
@@ -5997,18 +6009,6 @@
       "Close": "34.74",
       "Adj Close": "34.63",
       "Volume": "8767"
-    },
-    {
-      "Date": "2022-12-29",
-      "Close": "35.06",
-      "Adj Close": "34.95",
-      "Volume": "10100"
-    },
-    {
-      "Date": "2022-12-28",
-      "Close": "34.23",
-      "Adj Close": "34.12",
-      "Volume": "14067"
     }
   ]
 }

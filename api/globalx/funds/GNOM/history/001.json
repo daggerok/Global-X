@@ -2,7 +2,7 @@
   "ticker": "GNOM",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1937,
+  "totalRows": 1939,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-24",
+      "Close": "63.37",
+      "Adj Close": "63.37",
+      "Volume": "17640"
+    },
+    {
+      "Date": "2026-12-23",
+      "Close": "63.01",
+      "Adj Close": "63.01",
+      "Volume": "30000"
+    },
     {
       "Date": "2026-12-22",
       "Close": "63.06",
@@ -5997,18 +6009,6 @@
       "Close": "50.60",
       "Adj Close": "49.86",
       "Volume": "14625"
-    },
-    {
-      "Date": "2022-12-29",
-      "Close": "50.68",
-      "Adj Close": "49.94",
-      "Volume": "28725"
-    },
-    {
-      "Date": "2022-12-28",
-      "Close": "48.44",
-      "Adj Close": "47.73",
-      "Volume": "16875"
     }
   ]
 }

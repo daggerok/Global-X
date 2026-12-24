@@ -2,7 +2,7 @@
   "ticker": "QDIV",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2121,
+  "totalRows": 2123,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-24",
+      "Close": "40.92",
+      "Adj Close": "40.92",
+      "Volume": "3162"
+    },
+    {
+      "Date": "2026-12-23",
+      "Close": "40.56",
+      "Adj Close": "40.56",
+      "Volume": "1300"
+    },
     {
       "Date": "2026-12-22",
       "Close": "40.40",
@@ -5997,18 +6009,6 @@
       "Close": "31.73",
       "Adj Close": "28.14",
       "Volume": "2600"
-    },
-    {
-      "Date": "2022-12-29",
-      "Close": "31.76",
-      "Adj Close": "28.17",
-      "Volume": "2600"
-    },
-    {
-      "Date": "2022-12-28",
-      "Close": "31.47",
-      "Adj Close": "27.82",
-      "Volume": "14600"
     }
   ]
 }

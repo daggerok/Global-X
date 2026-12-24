@@ -2,7 +2,7 @@
   "ticker": "ALTY",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2879,
+  "totalRows": 2881,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-29",
+      "Close": "11.09",
+      "Adj Close": "8.21",
+      "Volume": "15700"
+    },
+    {
+      "Date": "2022-12-28",
+      "Close": "11.01",
+      "Adj Close": "8.10",
+      "Volume": "20700"
+    },
     {
       "Date": "2022-12-27",
       "Close": "11.15",
@@ -5997,18 +6009,6 @@
       "Close": "14.09",
       "Adj Close": "7.53",
       "Volume": "3200"
-    },
-    {
-      "Date": "2019-01-10",
-      "Close": "14.08",
-      "Adj Close": "7.52",
-      "Volume": "900"
-    },
-    {
-      "Date": "2019-01-09",
-      "Close": "14.01",
-      "Adj Close": "7.49",
-      "Volume": "7100"
     }
   ]
 }
