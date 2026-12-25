@@ -382,6 +382,8 @@ export const GLOBALX_LINEUP_URL = 'https://www.globalxetfs.com/explore';
 export const GLOBALX_ETF_TRUST_CIK = '0001432353';
 export const GLOBALX_ETF_TRUST_FILE_NUMBER = '811-22209';
 
+export const GLOBALX_HOLDINGS_SOURCE_KIND = 'official Global X daily full-holdings CSV (assets.globalxetfs.com)';
+
 /** Canonical slug for a fund page. Every Global X fund page is the lowercase ticker. */
 export function globalxFundPageUrl(ticker: string): string {
     return `https://www.globalxetfs.com/funds/${ticker.toLowerCase()}/`;
@@ -916,7 +918,7 @@ export function challengeWarning(reason: string, rows: readonly Record<string, u
   const dates = rows.map((row) => toIsoDate(row.asOfDate)).filter(Boolean).sort();
   const newest = dates[dates.length - 1] ?? 'unknown';
   const atNewest = dates.filter((date) => date === newest).length;
-  return `WARNING globalxetfs.com answered the Vercel challenge (${reason}): SKIP_GLOBALX for this run, the published Global X holdings and figures are kept (newest holdings date ${newest}, ${atNewest} of ${rows.length} funds), Yahoo prices and history are refreshed; the next run tries the site again`;
+  return `WARNING globalxetfs.com answered the Vercel challenge (${reason}): SKIP_GLOBALX for this run, the published Global X figures are kept (newest NAV date ${newest}, ${atNewest} of ${rows.length} funds), holdings are read from the newer CSV files of assets.globalxetfs.com, Yahoo prices and history are refreshed; the next run tries the site again`;
 }
 
 /**
@@ -2093,7 +2095,7 @@ export function passesDataFilters(metrics: Record<string, any>, monthEnd: Record
 // Per-fund update
 // ---------------------------------------------------------------------------
 
-type RunStats = { updated: number; unchanged: number; skipped: number; failed: number; challenged: string[] };
+type RunStats = { updated: number; unchanged: number; skipped: number; failed: number; challenged: string[]; lineupChallenged: boolean; csvHoldings: number };
 
 // --- metrics contract (STANDARD.md section 9a) -----------------------------
 export const OFFICIAL_RETURNS_BASIS = 'official Global X fund page NAV Performance (monthly series)';
@@ -2276,25 +2278,110 @@ function publishedYahooDividends(meta: Record<string, any> | null): unknown[] {
   return distributions.rows.map((row: Record<string, unknown>) => [row['Ex-Date'], row.Dividend]);
 }
 
+/** The last `count` weekdays up to today in New York, newest first, as ISO dates. */
+export function recentWeekdays(now: Date = new Date(), count = 5): string[] {
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+  const day = new Date(`${today}T00:00:00Z`);
+  const days: string[] = [];
+  while (days.length < count) {
+    if (day.getUTCDay() !== 0 && day.getUTCDay() !== 6) days.push(day.toISOString().slice(0, 10));
+    day.setUTCDate(day.getUTCDate() - 1);
+  }
+  return days;
+}
+
+/**
+ * The newest dated holdings CSV that is newer than the published sheet, or null (the published sheet stays).
+ * assets.globalxetfs.com answers without the Vercel challenge (checked from a GitHub runner, 2026-12-25).
+ */
+async function newerHoldingsCsv(ticker: string, publishedAsOf: string, config: UpdaterConfig): Promise<(ParsedHoldings & { source: string }) | null> {
+  for (const day of recentWeekdays()) {
+    if (day <= publishedAsOf) break;
+    const source = `https://assets.globalxetfs.com/funds/holdings/${sanitizeTicker(ticker).toLowerCase()}_full-holdings_${day.replace(/-/g, '')}.csv`;
+    try {
+      // one retry only: a day without a file (weekend, holiday, not yet published) is the normal answer here
+      const csv = await fetchText(source, browserHeaders(), { ...config, maxRetries: Math.min(config.maxRetries, 1) }, `${ticker} holdings CSV ${day}`);
+      const parsed = parseGlobalXHoldingsCsv(csv);
+      const asOfDate = parsed.asOfDate || day;
+      return asOfDate > publishedAsOf ? { ...parsed, asOfDate, source } : null;
+    } catch (error) {
+      outputNote(`[ ${'holdings'.padEnd(9)} ] ${ticker}: no holdings CSV for ${day} (${errorMessage(error)})`);
+    }
+  }
+  return null;
+}
+
 /**
  * SKIP_GLOBALX keeps every published figure and only refreshes the Yahoo
- * history (a fund is never rewritten from an empty page).
+ * history (a fund is never rewritten from an empty page). When the run fell back
+ * to it because of the Vercel challenge (`readHoldings`), a newer holdings CSV
+ * replaces the published sheet; NAV and every fund page figure stay.
  */
-async function updateHistoryOnly(fund: LineupFund, previousEntry: CatalogEntry | undefined, config: UpdaterConfig, stats: RunStats): Promise<CatalogEntry> {
+async function updateHistoryOnly(fund: LineupFund, previousEntry: CatalogEntry | undefined, config: UpdaterConfig, stats: RunStats, readHoldings: boolean): Promise<CatalogEntry> {
   const ticker = fund.ticker;
   const previousMeta = await readPreviousMeta(ticker);
   if (!previousEntry || !previousMeta) throw new Error(`${ticker}: SKIP_GLOBALX needs previously published data`);
-  if (config.skipYahoo) { stats.unchanged += 1; return previousEntry; }
+
+  const publishedAsOf = calendarIso(previousMeta.holdings?.asOf) ?? calendarIso(previousMeta.holdings?.asOfDate) ?? '';
+  const sheet = readHoldings ? await newerHoldingsCsv(ticker, publishedAsOf, config) : null;
+  if (sheet) {
+    const published = await readPreviousHoldings(ticker, previousMeta);
+    const publishedWeights = published ? holdingsWeightCount(published.headers.length ? published.headers : [...HOLDINGS_HEADERS], published.rows) : null;
+    const problem = holdingsGuard(sheet.headers, sheet.rows, numberOrNull(previousMeta.holdings?.totalRows), HOLDINGS_GUARD_RELAX[ticker] ?? HOLDINGS_GUARD_RELAX['*'] ?? [], publishedWeights);
+    if (problem) throw new Error(`holdings guard: ${problem}; kept the previous complete data`);
+  }
+  const history = config.skipYahoo ? null : await refreshedHistory(ticker, previousMeta, config);
+  if (!sheet && !history) { stats.unchanged += 1; return previousEntry; }
+
+  const fundDir = path.join(API_ROOT, 'funds', ticker);
+  const meta: Record<string, any> = { ...previousMeta };
+  const entry: CatalogEntry = { ...previousEntry };
+  let changed = false;
+  let holdingsPageCount = 0;
+  if (sheet) {
+    const pages = splitPages(sheet.rows, config.holdingsPageSize);
+    holdingsPageCount = pages.length;
+    for (let index = 0; index < pages.length; index += 1) {
+      const envelope = { ticker, page: index + 1, pageSize: config.holdingsPageSize, totalRows: sheet.rows.length, headers: sheet.headers, rows: pages[index] };
+      if (await writeIfChanged(path.join(fundDir, 'holdings', pageFileName(index + 1)), stableStringify(envelope)) === 'written') changed = true;
+    }
+    meta.holdings = {
+      pages: pages.map((_, index) => `./holdings/${pageFileName(index + 1)}`),
+      pageSize: config.holdingsPageSize,
+      totalRows: sheet.totalRows,
+      asOfDate: formatGlobalXDate(sheet.asOfDate),
+      asOf: sheet.asOfDate,
+      source: sheet.source,
+      sourceKind: GLOBALX_HOLDINGS_SOURCE_KIND,
+    };
+    meta.source = { ...previousMeta.source, holdingsDownload: sheet.source, holdingsSource: GLOBALX_HOLDINGS_SOURCE_KIND };
+    delete meta.source.nportDoc;
+    entry.holdings = sheet.totalRows;
+    stats.csvHoldings += 1;
+  }
+  if (history) {
+    if (await writeHistoryPages(fundDir, ticker, history.rows, config, history.manifest)) changed = true;
+    meta.history = history.manifest;
+    entry.history = history.rows.length;
+  }
+  if (await writeIfChanged(path.join(fundDir, 'meta.json'), stableStringify(meta)) === 'written') changed = true;
+  if (sheet) await prunePages(path.join(fundDir, 'holdings'), holdingsPageCount);
+  if (history) await prunePages(path.join(fundDir, 'history'), history.manifest.pages.length);
+  if (changed) stats.updated += 1; else stats.unchanged += 1;
+  return entry;
+}
+
+/** The Yahoo history of a fund that keeps its Global X figures, or null when the published history stays. */
+async function refreshedHistory(ticker: string, previousMeta: Record<string, any>, config: UpdaterConfig) {
   const url = yahooChartUrl(ticker, config.historyRange);
   const json = await fetchWithRetry(url, yahooHeaders(), config, `${ticker} Yahoo chart`, (response) => response.json());
   const published = await readPreviousHistory(ticker, previousMeta);
   // A fresh chart never shrinks the published history; a chart that does not join it keeps the fund as published
   // A chart that still does not join keeps the published history and the fund is updated from the issuer (joinWindowedChart, 2026-12-09); here only Yahoo is read, so the fund stays as published and is not failed
   const chart = await windowedYahooChart(ticker, parseYahooChart(json), config.historyRange, published, publishedYahooDividends(previousMeta), yahooRefetch(ticker, url, config));
-  if (!chart) { stats.unchanged += 1; return previousEntry; }
+  if (!chart) return null;
   const rows = yahooHistoryRows(chart, published);
   if (!rows.length) throw new Error(`${ticker}: Yahoo returned no bars`);
-  const fundDir = path.join(API_ROOT, 'funds', ticker);
   const manifest = {
     ...previousMeta.history,
     pages: [] as string[],
@@ -2303,11 +2390,7 @@ async function updateHistoryOnly(fund: LineupFund, previousEntry: CatalogEntry |
     asOfDate: formatGlobalXDate(rows[0].Date),
     asOf: rows[0].Date,
   };
-  let changed = await writeHistoryPages(fundDir, ticker, rows, config, manifest);
-  if (await writeIfChanged(path.join(fundDir, 'meta.json'), stableStringify({ ...previousMeta, history: manifest })) === 'written') changed = true;
-  await prunePages(path.join(fundDir, 'history'), manifest.pages.length);
-  if (changed) stats.updated += 1; else stats.unchanged += 1;
-  return { ...previousEntry, history: rows.length };
+  return { rows, manifest };
 }
 
 async function updateFund(
@@ -2317,7 +2400,7 @@ async function updateFund(
   previousEntry?: CatalogEntry,
 ): Promise<CatalogEntry | null> {
   const ticker = fund.ticker;
-  if (config.skipGlobalX) return updateHistoryOnly(fund, previousEntry, config, stats);
+  if (config.skipGlobalX) return updateHistoryOnly(fund, previousEntry, config, stats, stats.lineupChallenged);
   const fundDir = path.join(API_ROOT, 'funds', ticker);
   let changed = false;
   const previousMeta = await readPreviousMeta(ticker);
@@ -2330,7 +2413,7 @@ async function updateFund(
       // the challenge mid-run: this fund like SKIP_GLOBALX (published figures kept, Yahoo refreshed) when it was published before
       if (!(error instanceof VercelChallengeError) || !previousEntry || !previousMeta) throw error;
       stats.challenged.push(ticker);
-      return updateHistoryOnly(fund, previousEntry, config, stats);
+      return updateHistoryOnly(fund, previousEntry, config, stats, true);
     }
     if (config.storeRawDownloads) {
       await writeIfChanged(path.join(API_ROOT, 'raw', `${ticker}-fund-page.html`), pageHtml);
@@ -2360,7 +2443,7 @@ async function updateFund(
     creationUnits: null as number | null,
     totalRows: 0,
     source: globalxProvenanceHoldingsUrl(ticker, pageHtml),
-    sourceKind: 'official Global X daily full-holdings CSV (assets.globalxetfs.com)',
+    sourceKind: GLOBALX_HOLDINGS_SOURCE_KIND,
   };
   let holdingsFresh = false; // false while holdings.rows is the previous run's sheet
   let nportDocument: string | null = null; // the N-PORT primary_doc.xml the sheet was read from, null for the issuer CSV
@@ -2936,7 +3019,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   const deadlineAt = startedAt + (options.deadlineMs ?? SOFT_DEADLINE_MS);
   outputPrintConfig('Global X', config);
   resetSecState();
-  const stats: RunStats = { updated: 0, unchanged: 0, skipped: 0, failed: 0, challenged: [] };
+  const stats: RunStats = { updated: 0, unchanged: 0, skipped: 0, failed: 0, challenged: [], lineupChallenged: false, csvHoldings: 0 };
 
   // The lineup table is the catalog: it lists every fund, its asset class, the
   // declared distribution frequency and the headline figures.
@@ -2961,6 +3044,7 @@ export async function main(env: Record<string, string | undefined> = process.env
       // nothing published yet: nothing to keep, the run fails as before
       if (!(error instanceof VercelChallengeError) || !Object.keys(previous).length) throw error;
       config.skipGlobalX = true;
+      stats.lineupChallenged = true;
       const warning = challengeWarning(error.message, Object.values(previous) as Record<string, unknown>[]);
       console.log(warning);
       if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `### Global X\n\n${warning}\n`, 'utf8');
@@ -3115,10 +3199,11 @@ export async function main(env: Record<string, string | undefined> = process.env
   }
 
   if (stats.challenged.length) {
-    const warning = `WARNING globalxetfs.com answered the Vercel challenge for ${stats.challenged.length} fund page(s) (${stats.challenged.sort().join(', ')}): their published Global X figures are kept, Yahoo history refreshed`;
+    const warning = `WARNING globalxetfs.com answered the Vercel challenge for ${stats.challenged.length} fund page(s) (${stats.challenged.sort().join(', ')}): their published Global X figures are kept, newer holdings CSV files and Yahoo history refreshed`;
     console.log(warning);
     if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `### Global X\n\n${warning}\n`, 'utf8');
   }
+  if (stats.csvHoldings) console.log(`[ ${'holdings'.padEnd(9)} ] ${stats.csvHoldings} fund(s): a newer holdings CSV from assets.globalxetfs.com replaced the published sheet`);
   console.log(output.summary(startedAt));
   console.log(outputCounts(counts.funds, counts.holdings, counts.history));
   if (attempted.length > 0 && stats.failed === attempted.length) {
