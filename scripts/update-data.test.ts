@@ -872,7 +872,7 @@ describe("pipeline 4", () => {
     // nothing published yet: nothing to keep, the challenge fails the run as before
     installMock(() => THREE, { challenge: "lineup" });
     await expect(run(fresh())).rejects.toThrow("HTTP 429, x-vercel-mitigated: challenge");
-    expect(challengeWarning("x", [])).toContain("newest holdings date unknown, 0 of 0 funds");
+    expect(challengeWarning("x", [])).toContain("newest NAV date unknown, 0 of 0 funds");
   });
 
   test("Vercel challenge on one fund page: that fund keeps its published figures and gets fresh Yahoo history, the others update, a warning", async () => {
@@ -916,7 +916,7 @@ describe("pipeline 5", () => {
       if (!url.endsWith(`_${stamp}.csv`)) return new Response("<Error/>", { status: 404 });
       const csv = HOLDINGS_CSV.replace("09/25/2026", `${m}/${d}/${y}`).replace("AAA CORP", "NEW CORP");
       // BBB: half a sheet, the guard rejects it
-      return new Response(url.includes("/bbb_") ? csv.replaceAll("50.00,", "5.00,") : csv);
+      return new Response(url.includes("/bbb_") ? csv.split("50.00,").join("5.00,") : csv);
     }) as unknown as typeof fetch;
     await run(dir, { SKIP_GLOBALX: "true" });
     expect(calls.filter((u) => u.includes("assets.globalxetfs.com"))).toEqual([]);
