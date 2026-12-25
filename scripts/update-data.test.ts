@@ -46,6 +46,7 @@ import {
   sanitizeTicker,
   setFetchTuningForTests,
   challengeWarning,
+  recentWeekdays,
   toIsoDate,
   withMetricsContract,
   writeIfChanged,
@@ -859,9 +860,9 @@ describe("pipeline 4", () => {
     installMock(() => THREE, { challenge: "lineup", calls, close: 12 });
     await run(dir, { MAX_RETRIES: "3" });
     expect(lines.filter((l) => l.startsWith("WARNING globalxetfs.com answered the Vercel challenge"))).toEqual([
-      "WARNING globalxetfs.com answered the Vercel challenge (Global X home page: HTTP 429, x-vercel-mitigated: challenge): SKIP_GLOBALX for this run, the published Global X holdings and figures are kept (newest holdings date 2026-09-25, 3 of 3 funds), Yahoo prices and history are refreshed; the next run tries the site again",
+      "WARNING globalxetfs.com answered the Vercel challenge (Global X home page: HTTP 429, x-vercel-mitigated: challenge): SKIP_GLOBALX for this run, the published Global X figures are kept (newest NAV date 2026-09-25, 3 of 3 funds), holdings are read from the newer CSV files of assets.globalxetfs.com, Yahoo prices and history are refreshed; the next run tries the site again",
     ]);
-    expect(calls.filter((u) => u.includes("globalxetfs.com"))).toEqual(["https://www.globalxetfs.com/explore"]);
+    expect(calls.filter((u) => u.includes("www.globalxetfs.com"))).toEqual(["https://www.globalxetfs.com/explore"]);
     expect(readFileSync(join(dir, "funds", "AAA", "holdings", "001.json"), "utf8")).toBe(holdings);
     expect(readFileSync(join(dir, "funds", "AAA", "history", "001.json"), "utf8")).not.toBe(history);
     expect(index(dir).funds.map((f: any) => f.ticker)).toEqual(["AAA", "BBB", "CCC"]);
@@ -881,7 +882,7 @@ describe("pipeline 4", () => {
     const lines: string[] = []; console.log = (...a: unknown[]) => { lines.push(a.join(" ")); };
     installMock(() => THREE, { challenge: ["BBB"], close: 12 });
     await run(dir);
-    expect(lines).toContain("WARNING globalxetfs.com answered the Vercel challenge for 1 fund page(s) (BBB): their published Global X figures are kept, Yahoo history refreshed");
+    expect(lines).toContain("WARNING globalxetfs.com answered the Vercel challenge for 1 fund page(s) (BBB): their published Global X figures are kept, newer holdings CSV files and Yahoo history refreshed");
     expect(readFileSync(join(dir, "funds", "BBB", "holdings", "001.json"), "utf8")).toBe(holdings);
     expect(index(dir).funds.find((f: any) => f.ticker === "BBB").dataFile).toBe("./funds/BBB/meta.json");
   });
@@ -895,6 +896,47 @@ describe("pipeline 4", () => {
 });
 
 describe("pipeline 5", () => {
+  test("Vercel challenge: a newer holdings CSV replaces the sheet through the guard, NAV stays, SKIP_GLOBALX by hand asks nothing", async () => {
+    const dir = fresh(); installMock(() => THREE); quiet();
+    await run(dir);
+    const read = (ticker: string, file: string) => readFileSync(join(dir, "funds", ticker, file), "utf8");
+    const before = JSON.parse(read("AAA", "meta.json"));
+    const rowBefore = index(dir).funds.find((f: any) => f.ticker === "AAA");
+    const bbb = read("BBB", "holdings/001.json");
+    const day = recentWeekdays()[1]; // today has no file yet
+    const [y, m, d] = day.split("-");
+    const stamp = day.replace(/-/g, "");
+    const calls: string[] = [];
+    installMock(() => THREE, { challenge: "lineup", calls, close: 12 });
+    const base = globalThis.fetch;
+    globalThis.fetch = (async (input: any, init?: RequestInit) => {
+      const url = String(input);
+      if (!url.includes("assets.globalxetfs.com")) return base(input, init);
+      calls.push(url);
+      if (!url.endsWith(`_${stamp}.csv`)) return new Response("<Error/>", { status: 404 });
+      const csv = HOLDINGS_CSV.replace("09/25/2026", `${m}/${d}/${y}`).replace("AAA CORP", "NEW CORP");
+      // BBB: half a sheet, the guard rejects it
+      return new Response(url.includes("/bbb_") ? csv.replaceAll("50.00,", "5.00,") : csv);
+    }) as unknown as typeof fetch;
+    await run(dir, { SKIP_GLOBALX: "true" });
+    expect(calls.filter((u) => u.includes("assets.globalxetfs.com"))).toEqual([]);
+    await run(dir);
+    const after = JSON.parse(read("AAA", "meta.json"));
+    expect(read("AAA", "holdings/001.json")).toContain("NEW CORP");
+    expect(after.holdings.asOf).toBe(day);
+    expect(after.source.holdingsDownload).toContain(`aaa_full-holdings_${stamp}.csv`);
+    expect(after.nav).toEqual(before.nav);
+    const row = index(dir).funds.find((f: any) => f.ticker === "AAA");
+    expect([row.navValue, row.asOfDate]).toEqual([rowBefore.navValue, rowBefore.asOfDate]);
+    expect(read("BBB", "holdings/001.json")).toBe(bbb);
+    // the same day again: nothing newer to ask for
+    calls.length = 0;
+    const second = read("AAA", "meta.json");
+    await run(dir);
+    expect(calls.some((u) => u.includes(`aaa_full-holdings_${stamp}`))).toBe(false);
+    expect(read("AAA", "meta.json")).toBe(second);
+  });
+
   test("a HISTORY_RANGE run after a full run keeps the older history and writes nothing, also with SKIP_GLOBALX (Q25)", async () => {
     const dir = fresh(); installMock(() => THREE); quiet();
     await run(dir);
