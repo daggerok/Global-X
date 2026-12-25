@@ -2,7 +2,7 @@
   "ticker": "ALTY",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2880,
+  "totalRows": 2881,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-10",
+      "Close": "14.08",
+      "Adj Close": "7.52",
+      "Volume": "900"
+    },
     {
       "Date": "2019-01-09",
       "Close": "14.01",

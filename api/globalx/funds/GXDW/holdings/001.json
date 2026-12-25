@@ -2,7 +2,7 @@
   "ticker": "GXDW",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 7,
+  "totalRows": 6,
   "headers": [
     "Name",
     "Ticker",
@@ -14,74 +14,58 @@
   ],
   "rows": [
     {
-      "Name": "CASH",
+      "Name": "Global X Cybersecurity ETF",
+      "Ticker": "BUG",
+      "Identifier": "BK1K4J5",
+      "Weight": "22.23%",
+      "Market Value": "1,115,351.52",
+      "Shares Held": "18,393",
+      "Asset Category": "Fund"
+    },
+    {
+      "Name": "Global X Data Center And Digital Infrastructure ETF",
+      "Ticker": "DTCR",
+      "Identifier": "BNC2MQ4",
+      "Weight": "20.05%",
+      "Market Value": "1,005,628.96",
+      "Shares Held": "40,033",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Global X Artificial Intelligence & Technology ETF",
+      "Ticker": "AIQ",
+      "Identifier": "BF5MLP7",
+      "Weight": "19.76%",
+      "Market Value": "991,219.1",
+      "Shares Held": "16,690",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Global X Cloud Computing ETF",
+      "Ticker": "CLOU",
+      "Identifier": "BJ0LV57",
+      "Weight": "19.46%",
+      "Market Value": "976,016.44",
+      "Shares Held": "36,122",
+      "Asset Category": "Fund"
+    },
+    {
+      "Name": "Global X Genomics & Biotechnology ETF",
+      "Ticker": "GNOM",
+      "Identifier": "BVY4K48",
+      "Weight": "18.47%",
+      "Market Value": "926,503.45",
+      "Shares Held": "14,704",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "U.S. Dollar",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "0.04%",
-      "Market Value": "1,780.56",
-      "Shares Held": "1,780.56",
-      "Asset Category": "Cash",
-      "Price": "1.0"
-    },
-    {
-      "Name": "OTHER PAYABLE & RECEIVABLES",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.01%",
-      "Market Value": "238.48",
-      "Shares Held": "238.48",
-      "Asset Category": "Cash",
-      "Price": "1.0"
-    },
-    {
-      "Name": "GLOBAL X CYBERSECURITY ETF",
-      "Ticker": "BUG",
-      "Identifier": "BK1K4J5",
-      "Weight": "21.39%",
-      "Market Value": "1,002,234.57",
-      "Shares Held": "18,393.00",
-      "Asset Category": "Fund",
-      "Price": "54.48999999999999"
-    },
-    {
-      "Name": "GLOBAL X DATA CENTER & DIGIT",
-      "Ticker": "DTCR",
-      "Identifier": "BNC2MQ4",
-      "Weight": "20.04%",
-      "Market Value": "938,773.85",
-      "Shares Held": "40,033.00",
-      "Asset Category": "Equity",
-      "Price": "23.45"
-    },
-    {
-      "Name": "GLOBAL X CLOUD COMPUTING ETF",
-      "Ticker": "CLOU",
-      "Identifier": "BJ0LV57",
-      "Weight": "19.92%",
-      "Market Value": "933,031.26",
-      "Shares Held": "36,122.00",
-      "Asset Category": "Fund",
-      "Price": "25.83"
-    },
-    {
-      "Name": "GLOBAL X ART INTEL & TECH",
-      "Ticker": "AIQ",
-      "Identifier": "BF5MLP7",
-      "Weight": "19.48%",
-      "Market Value": "912,776.10",
-      "Shares Held": "16,690.00",
-      "Asset Category": "Equity",
-      "Price": "54.69"
-    },
-    {
-      "Name": "GLOBAL X GENOMICS & BIOTECHN",
-      "Ticker": "GNOM",
-      "Identifier": "BVY4K48",
-      "Weight": "19.12%",
-      "Market Value": "895,835.32",
-      "Shares Held": "14,704.00",
-      "Asset Category": "Equity",
-      "Price": "60.92460010881393"
+      "Market Value": "1,835.06",
+      "Shares Held": "1,835.06",
+      "Asset Category": ""
     }
   ]
 }

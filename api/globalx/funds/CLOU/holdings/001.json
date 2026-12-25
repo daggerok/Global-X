@@ -2,7 +2,7 @@
   "ticker": "CLOU",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 41,
+  "totalRows": 40,
   "headers": [
     "Name",
     "Ticker",
@@ -14,414 +14,364 @@
   ],
   "rows": [
     {
-      "Name": "OTHER PAYABLE & RECEIVABLES",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.01%",
-      "Market Value": "36,552.30",
-      "Shares Held": "36,552.30",
-      "Asset Category": "Cash",
-      "Price": "1.0"
+      "Name": "Cloudflare Inc Class A",
+      "Ticker": "NET",
+      "Identifier": "BJXC5M2",
+      "Weight": "5.97%",
+      "Market Value": "21,999,968.28",
+      "Shares Held": "55,644",
+      "Asset Category": "Equity"
     },
     {
-      "Name": "PUBMATIC INC-CLASS A",
+      "Name": "Akamai Technologies, Inc.",
+      "Ticker": "AKAM",
+      "Identifier": "2507457",
+      "Weight": "5.58%",
+      "Market Value": "20,534,094.24",
+      "Shares Held": "174,788",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Anthropic, PBC Class A",
+      "Ticker": "ANT",
+      "Identifier": "C0G51M6",
+      "Weight": "5.55%",
+      "Market Value": "20,451,712.5",
+      "Shares Held": "133,750",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Zscaler, Inc.",
+      "Ticker": "ZS",
+      "Identifier": "BZ00V34",
+      "Weight": "5.20%",
+      "Market Value": "19,168,674.16",
+      "Shares Held": "66,734",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Shopify, Inc. Class A",
+      "Ticker": "SHOP",
+      "Identifier": "BXDZ9Z0",
+      "Weight": "4.59%",
+      "Market Value": "16,892,418.08",
+      "Shares Held": "94,646",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Qualys, Inc.",
+      "Ticker": "QLYS",
+      "Identifier": "B7XJTN8",
+      "Weight": "4.36%",
+      "Market Value": "16,074,356.75",
+      "Shares Held": "68,155",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "DigitalOcean Holdings, Inc.",
+      "Ticker": "DOCN",
+      "Identifier": "BNC23Q1",
+      "Weight": "4.29%",
+      "Market Value": "15,782,004.4",
+      "Shares Held": "192,440",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Datadog, Inc. Class A",
+      "Ticker": "DDOG",
+      "Identifier": "BKT9Y49",
+      "Weight": "4.13%",
+      "Market Value": "15,211,155.2",
+      "Shares Held": "77,926",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Snowflake, Inc.",
+      "Ticker": "SNOW",
+      "Identifier": "BN134B7",
+      "Weight": "4.02%",
+      "Market Value": "14,787,530.1",
+      "Shares Held": "50,478",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Box, Inc. Class A",
+      "Ticker": "BOX",
+      "Identifier": "BVB3BV2",
+      "Weight": "3.90%",
+      "Market Value": "14,364,795.72",
+      "Shares Held": "312,414",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Zoom Communications, Inc. Class A",
+      "Ticker": "ZM",
+      "Identifier": "BGSP7M9",
+      "Weight": "3.68%",
+      "Market Value": "13,545,795.83",
+      "Shares Held": "153,181",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Digital Realty Trust, Inc.",
+      "Ticker": "DLR",
+      "Identifier": "B03GQS4",
+      "Weight": "3.68%",
+      "Market Value": "13,535,035.2",
+      "Shares Held": "77,895",
+      "Asset Category": "Fund"
+    },
+    {
+      "Name": "Paycom Software, Inc.",
+      "Ticker": "PAYC",
+      "Identifier": "BL95MY0",
+      "Weight": "3.61%",
+      "Market Value": "13,303,024.28",
+      "Shares Held": "54,418",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Procore Technologies Inc",
+      "Ticker": "PCOR",
+      "Identifier": "BLH11J8",
+      "Weight": "3.59%",
+      "Market Value": "13,238,298.96",
+      "Shares Held": "179,966",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Dropbox, Inc. Class A",
+      "Ticker": "DBX",
+      "Identifier": "BG0T321",
+      "Weight": "3.23%",
+      "Market Value": "11,903,571.6",
+      "Shares Held": "332,502",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Twilio, Inc. Class A",
+      "Ticker": "TWLO",
+      "Identifier": "BD6P5Q0",
+      "Weight": "3.20%",
+      "Market Value": "11,800,458.6",
+      "Shares Held": "67,702",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Workday, Inc. Class A",
+      "Ticker": "WDAY",
+      "Identifier": "B8K6ZD1",
+      "Weight": "3.00%",
+      "Market Value": "11,063,476.9",
+      "Shares Held": "67,970",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "HubSpot, Inc.",
+      "Ticker": "HUBS",
+      "Identifier": "BR4T3B3",
+      "Weight": "2.83%",
+      "Market Value": "10,415,842.71",
+      "Shares Held": "66,381",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "ServiceNow, Inc.",
+      "Ticker": "NOW",
+      "Identifier": "B80NXX8",
+      "Weight": "2.82%",
+      "Market Value": "10,378,315.52",
+      "Shares Held": "132,919",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Salesforce, Inc.",
+      "Ticker": "CRM",
+      "Identifier": "2310525",
+      "Weight": "2.55%",
+      "Market Value": "9,408,561.2",
+      "Shares Held": "61,174",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Fastly, Inc. Class A",
+      "Ticker": "FSLY",
+      "Identifier": "BJN4MY9",
+      "Weight": "2.09%",
+      "Market Value": "7,683,012.96",
+      "Shares Held": "372,239",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Workiva Inc. Class A",
+      "Ticker": "WK",
+      "Identifier": "BSS6HY8",
+      "Weight": "1.98%",
+      "Market Value": "7,283,175.6",
+      "Shares Held": "118,812",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Amazon.com, Inc.",
+      "Ticker": "AMZN",
+      "Identifier": "2000019",
+      "Weight": "1.94%",
+      "Market Value": "7,143,859.8",
+      "Shares Held": "26,145",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Sinch AB",
+      "Ticker": "SINCH",
+      "Identifier": "",
+      "Weight": "1.76%",
+      "Market Value": "6,467,091.9",
+      "Shares Held": "1,561,059",
+      "Asset Category": ""
+    },
+    {
+      "Name": "Alphabet Inc. Class A",
+      "Ticker": "GOOGL",
+      "Identifier": "BYVY8G0",
+      "Weight": "1.74%",
+      "Market Value": "6,398,786.78",
+      "Shares Held": "22,109",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "SPS Commerce, Inc.",
+      "Ticker": "SPSC",
+      "Identifier": "B57VWJ3",
+      "Weight": "1.70%",
+      "Market Value": "6,245,079.15",
+      "Shares Held": "82,815",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Microsoft Corporation",
+      "Ticker": "MSFT",
+      "Identifier": "2588173",
+      "Weight": "1.59%",
+      "Market Value": "5,842,365.95",
+      "Shares Held": "12,695",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Freshworks, Inc. Class A",
+      "Ticker": "FRSH",
+      "Identifier": "BPF0BB7",
+      "Weight": "1.54%",
+      "Market Value": "5,681,013.3",
+      "Shares Held": "553,705",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Five9, Inc.",
+      "Ticker": "FIVN",
+      "Identifier": "BKY7X18",
+      "Weight": "1.29%",
+      "Market Value": "4,766,716.5",
+      "Shares Held": "174,605",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Wix.com Ltd.",
+      "Ticker": "WIX",
+      "Identifier": "BFZCHN7",
+      "Weight": "1.19%",
+      "Market Value": "4,394,846.4",
+      "Shares Held": "77,840",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "PubMatic, Inc. Class A",
       "Ticker": "PUBM",
       "Identifier": "BNHP503",
-      "Weight": "0.56%",
-      "Market Value": "1,962,419.40",
-      "Shares Held": "87,804.00",
-      "Asset Category": "Equity",
-      "Price": "22.35"
+      "Weight": "0.57%",
+      "Market Value": "2,095,241.8",
+      "Shares Held": "87,484",
+      "Asset Category": "Equity"
     },
     {
-      "Name": "C3.AI INC-A",
+      "Name": "C3.ai, Inc. Class A",
       "Ticker": "AI",
       "Identifier": "BMGNBJ2",
       "Weight": "0.48%",
-      "Market Value": "1,685,740.47",
-      "Shares Held": "368,871.00",
-      "Asset Category": "Equity",
-      "Price": "4.57"
+      "Market Value": "1,782,452.6",
+      "Shares Held": "367,516",
+      "Asset Category": "Equity"
     },
     {
-      "Name": "YEXT INC",
+      "Name": "Yext, Inc.",
       "Ticker": "YEXT",
       "Identifier": "BD8ZJW2",
-      "Weight": "0.46%",
-      "Market Value": "1,628,488.26",
-      "Shares Held": "232,974.00",
-      "Asset Category": "Equity",
-      "Price": "6.99"
+      "Weight": "0.43%",
+      "Market Value": "1,566,837",
+      "Shares Held": "232,124",
+      "Asset Category": "Equity"
     },
     {
-      "Name": "VNET GROUP INCORPORATION",
+      "Name": "VNET Group, Inc. Sponsored ADR",
       "Ticker": "VNET",
       "Identifier": "B3Q0VS9",
-      "Weight": "0.37%",
-      "Market Value": "1,314,027.12",
-      "Shares Held": "670,422.00",
-      "Asset Category": "Equity",
-      "Price": "1.96"
+      "Weight": "0.40%",
+      "Market Value": "1,456,178.96",
+      "Shares Held": "667,972",
+      "Asset Category": "Equity"
     },
     {
-      "Name": "ORACLE CORP",
+      "Name": "Oracle Corporation",
       "Ticker": "ORCL",
       "Identifier": "2661568",
-      "Weight": "0.35%",
-      "Market Value": "1,238,747.52",
-      "Shares Held": "11,436.00",
-      "Asset Category": "Equity",
-      "Price": "108.32"
+      "Weight": "0.36%",
+      "Market Value": "1,342,676.72",
+      "Shares Held": "11,396",
+      "Asset Category": "Equity"
     },
     {
-      "Name": "INTL BUSINESS MACHINES CORP",
+      "Name": "International Business Machines Corporation",
       "Ticker": "IBM",
       "Identifier": "2005973",
-      "Weight": "0.31%",
-      "Market Value": "1,105,062.40",
-      "Shares Held": "4,160.00",
-      "Asset Category": "Equity",
-      "Price": "265.64"
+      "Weight": "0.32%",
+      "Market Value": "1,160,931.6",
+      "Shares Held": "4,145",
+      "Asset Category": "Equity"
     },
     {
-      "Name": "ORACLE CORP JAPAN",
-      "Ticker": "4716 JP",
-      "Identifier": "6141680",
-      "Weight": "0.29%",
-      "Market Value": "1,020,463.93",
-      "Shares Held": "15,971.00",
-      "Asset Category": "Equity",
-      "Price": "63.89480495898817"
+      "Name": "Oracle Corporation Japan",
+      "Ticker": "4716",
+      "Identifier": "",
+      "Weight": "0.30%",
+      "Market Value": "1,089,229.18",
+      "Shares Held": "15,911",
+      "Asset Category": ""
     },
     {
-      "Name": "KINGSOFT CLOUD HOLDINGS-ADR",
+      "Name": "Kingsoft Cloud Holdings Ltd. Sponsored ADR",
       "Ticker": "KC",
       "Identifier": "BM8R675",
-      "Weight": "0.24%",
-      "Market Value": "860,540.40",
-      "Shares Held": "125,810.00",
-      "Asset Category": "Equity",
-      "Price": "6.84"
+      "Weight": "0.23%",
+      "Market Value": "863,661.5",
+      "Shares Held": "125,350",
+      "Asset Category": "Equity"
     },
     {
-      "Name": "ALIBABA GROUP HOLDING-SP ADR",
+      "Name": "Alibaba Group Holding Limited Sponsored ADR",
       "Ticker": "BABA",
       "Identifier": "BP41ZD1",
       "Weight": "0.22%",
-      "Market Value": "788,461.90",
-      "Shares Held": "9,511.00",
-      "Asset Category": "Equity",
-      "Price": "82.9"
+      "Market Value": "806,597.12",
+      "Shares Held": "9,476",
+      "Asset Category": "Equity"
     },
     {
-      "Name": "CLOUDFLARE INC - CLASS A",
-      "Ticker": "NET",
-      "Identifier": "BJXC5M2",
-      "Weight": "5.43%",
-      "Market Value": "19,186,365.46",
-      "Shares Held": "55,849.00",
-      "Asset Category": "Equity",
-      "Price": "343.54"
-    },
-    {
-      "Name": "AKAMAI TECHNOLOGIES INC",
-      "Ticker": "AKAM",
-      "Identifier": "2507457",
-      "Weight": "5.41%",
-      "Market Value": "19,109,916.69",
-      "Shares Held": "175,433.00",
-      "Asset Category": "Equity",
-      "Price": "108.93"
-    },
-    {
-      "Name": "ANTHROPIC PBC-CL A",
-      "Ticker": "ANT",
-      "Identifier": "C0G51M6",
-      "Weight": "4.91%",
-      "Market Value": "17,347,138.90",
-      "Shares Held": "134,245.00",
-      "Asset Category": "Equity",
-      "Price": "129.22"
-    },
-    {
-      "Name": "ZSCALER INC",
-      "Ticker": "ZS",
-      "Identifier": "BZ00V34",
-      "Weight": "4.90%",
-      "Market Value": "17,312,731.92",
-      "Shares Held": "66,979.00",
-      "Asset Category": "Equity",
-      "Price": "258.48"
-    },
-    {
-      "Name": "SHOPIFY INC - CLASS A",
-      "Ticker": "SHOP",
-      "Identifier": "BXDZ9Z0",
-      "Weight": "4.53%",
-      "Market Value": "16,008,725.92",
-      "Shares Held": "94,996.00",
-      "Asset Category": "Equity",
-      "Price": "168.52"
-    },
-    {
-      "Name": "QUALYS INC",
-      "Ticker": "QLYS",
-      "Identifier": "B7XJTN8",
-      "Weight": "4.49%",
-      "Market Value": "15,860,383.30",
-      "Shares Held": "68,405.00",
-      "Asset Category": "Equity",
-      "Price": "231.86"
-    },
-    {
-      "Name": "DATADOG INC - CLASS A",
-      "Ticker": "DDOG",
-      "Identifier": "BKT9Y49",
-      "Weight": "4.14%",
-      "Market Value": "14,627,803.33",
-      "Shares Held": "78,211.00",
-      "Asset Category": "Equity",
-      "Price": "187.03"
-    },
-    {
-      "Name": "DIGITALOCEAN HOLDINGS INC",
-      "Ticker": "DOCN",
-      "Identifier": "BNC23Q1",
-      "Weight": "4.05%",
-      "Market Value": "14,318,209.50",
-      "Shares Held": "193,150.00",
-      "Asset Category": "Equity",
-      "Price": "74.13"
-    },
-    {
-      "Name": "SNOWFLAKE INC",
-      "Ticker": "SNOW",
-      "Identifier": "BN134B7",
-      "Weight": "4.04%",
-      "Market Value": "14,283,419.59",
-      "Shares Held": "50,663.00",
-      "Asset Category": "Equity",
-      "Price": "281.93"
-    },
-    {
-      "Name": "BOX INC - CLASS A",
-      "Ticker": "BOX",
-      "Identifier": "BVB3BV2",
-      "Weight": "3.98%",
-      "Market Value": "14,053,938.48",
-      "Shares Held": "313,564.00",
-      "Asset Category": "Equity",
-      "Price": "44.82"
-    },
-    {
-      "Name": "ZOOM COMMUNICATIONS INC",
-      "Ticker": "ZM",
-      "Identifier": "BGSP7M9",
-      "Weight": "3.86%",
-      "Market Value": "13,640,345.12",
-      "Shares Held": "153,746.00",
-      "Asset Category": "Equity",
-      "Price": "88.72"
-    },
-    {
-      "Name": "PROCORE TECHNOLOGIES INC",
-      "Ticker": "PCOR",
-      "Identifier": "BLH11J8",
-      "Weight": "3.75%",
-      "Market Value": "13,261,928.02",
-      "Shares Held": "180,631.00",
-      "Asset Category": "Equity",
-      "Price": "73.42"
-    },
-    {
-      "Name": "PAYCOM SOFTWARE INC",
-      "Ticker": "PAYC",
-      "Identifier": "BL95MY0",
-      "Weight": "3.69%",
-      "Market Value": "13,021,477.38",
-      "Shares Held": "54,618.00",
-      "Asset Category": "Equity",
-      "Price": "238.41"
-    },
-    {
-      "Name": "DIGITAL REALTY TRUST INC",
-      "Ticker": "DLR",
-      "Identifier": "B03GQS4",
-      "Weight": "3.65%",
-      "Market Value": "12,883,282.20",
-      "Shares Held": "78,180.00",
-      "Asset Category": "Fund",
-      "Price": "164.79"
-    },
-    {
-      "Name": "DROPBOX INC-CLASS A",
-      "Ticker": "DBX",
-      "Identifier": "BG0T321",
-      "Weight": "3.41%",
-      "Market Value": "12,047,544.70",
-      "Shares Held": "333,727.00",
-      "Asset Category": "Equity",
-      "Price": "36.09999999999999"
-    },
-    {
-      "Name": "TWILIO INC - A",
-      "Ticker": "TWLO",
-      "Identifier": "BD6P5Q0",
-      "Weight": "3.40%",
-      "Market Value": "12,004,400.32",
-      "Shares Held": "67,952.00",
-      "Asset Category": "Equity",
-      "Price": "176.66"
-    },
-    {
-      "Name": "WORKDAY INC-CLASS A",
-      "Ticker": "WDAY",
-      "Identifier": "B8K6ZD1",
-      "Weight": "3.11%",
-      "Market Value": "10,998,428.40",
-      "Shares Held": "68,220.00",
-      "Asset Category": "Equity",
-      "Price": "161.22"
-    },
-    {
-      "Name": "HUBSPOT INC",
-      "Ticker": "HUBS",
-      "Identifier": "BR4T3B3",
-      "Weight": "3.07%",
-      "Market Value": "10,854,707.92",
-      "Shares Held": "66,626.00",
-      "Asset Category": "Equity",
-      "Price": "162.92"
-    },
-    {
-      "Name": "SERVICENOW INC",
-      "Ticker": "NOW",
-      "Identifier": "B80NXX8",
-      "Weight": "2.92%",
-      "Market Value": "10,308,513.43",
-      "Shares Held": "133,409.00",
-      "Asset Category": "Equity",
-      "Price": "77.27"
-    },
-    {
-      "Name": "SALESFORCE INC",
-      "Ticker": "CRM",
-      "Identifier": "2310525",
-      "Weight": "2.80%",
-      "Market Value": "9,891,378.90",
-      "Shares Held": "61,399.00",
-      "Asset Category": "Equity",
-      "Price": "161.1"
-    },
-    {
-      "Name": "WORKIVA INC",
-      "Ticker": "WK",
-      "Identifier": "BSS6HY8",
-      "Weight": "2.10%",
-      "Market Value": "7,422,244.48",
-      "Shares Held": "119,252.00",
-      "Asset Category": "Equity",
-      "Price": "62.24"
-    },
-    {
-      "Name": "FASTLY INC - CLASS A",
-      "Ticker": "FSLY",
-      "Identifier": "BJN4MY9",
-      "Weight": "1.99%",
-      "Market Value": "7,027,585.29",
-      "Shares Held": "373,609.00",
-      "Asset Category": "Equity",
-      "Price": "18.81"
-    },
-    {
-      "Name": "AMAZON.COM INC",
-      "Ticker": "AMZN",
-      "Identifier": "2000019",
-      "Weight": "1.86%",
-      "Market Value": "6,582,828.80",
-      "Shares Held": "26,240.00",
-      "Asset Category": "Equity",
-      "Price": "250.87"
-    },
-    {
-      "Name": "SINCH AB",
-      "Ticker": "SINCH SS",
-      "Identifier": "BKP8Q11",
-      "Weight": "1.82%",
-      "Market Value": "6,418,121.28",
-      "Shares Held": "1,566,809.00",
-      "Asset Category": "Equity",
-      "Price": "4.096301004142815"
-    },
-    {
-      "Name": "SPS COMMERCE INC",
-      "Ticker": "SPSC",
-      "Identifier": "B57VWJ3",
-      "Weight": "1.81%",
-      "Market Value": "6,400,240.00",
-      "Shares Held": "83,120.00",
-      "Asset Category": "Equity",
-      "Price": "77.0"
-    },
-    {
-      "Name": "FRESHWORKS INC-CL A",
-      "Ticker": "FRSH",
-      "Identifier": "BPF0BB7",
-      "Weight": "1.73%",
-      "Market Value": "6,124,309.90",
-      "Shares Held": "555,745.00",
-      "Asset Category": "Equity",
-      "Price": "11.02"
-    },
-    {
-      "Name": "ALPHABET INC-CL A",
-      "Ticker": "GOOGL",
-      "Identifier": "BYVY8G0",
-      "Weight": "1.65%",
-      "Market Value": "5,826,165.73",
-      "Shares Held": "22,189.00",
-      "Asset Category": "Equity",
-      "Price": "262.57"
-    },
-    {
-      "Name": "MICROSOFT CORP",
-      "Ticker": "MSFT",
-      "Identifier": "2588173",
-      "Weight": "1.52%",
-      "Market Value": "5,379,847.20",
-      "Shares Held": "12,740.00",
-      "Asset Category": "Equity",
-      "Price": "422.28"
-    },
-    {
-      "Name": "WIX.COM LTD",
-      "Ticker": "WIX",
-      "Identifier": "BFZCHN7",
-      "Weight": "1.32%",
-      "Market Value": "4,663,281.25",
-      "Shares Held": "78,125.00",
-      "Asset Category": "Equity",
-      "Price": "59.69"
-    },
-    {
-      "Name": "FIVE9 INC",
-      "Ticker": "FIVN",
-      "Identifier": "BKY7X18",
-      "Weight": "1.23%",
-      "Market Value": "4,335,685.00",
-      "Shares Held": "175,250.00",
-      "Asset Category": "Equity",
-      "Price": "24.74"
-    },
-    {
-      "Name": "CASH",
+      "Name": "U.S. Dollar",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "0.09%",
-      "Market Value": "310,549.80",
-      "Shares Held": "310,549.80",
-      "Asset Category": "Cash",
-      "Price": "1.0"
+      "Weight": "0.10%",
+      "Market Value": "350,923.32",
+      "Shares Held": "350,923.32",
+      "Asset Category": ""
     }
   ]
 }

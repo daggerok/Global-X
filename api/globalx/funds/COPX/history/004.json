@@ -2,7 +2,7 @@
   "ticker": "COPX",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4197,
+  "totalRows": 4198,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2015-01-21",
+      "Close": "19.41",
+      "Adj Close": "15.76",
+      "Volume": "15067"
+    },
     {
       "Date": "2015-01-20",
       "Close": "19.23",
@@ -6003,12 +6009,6 @@
       "Close": "57.24",
       "Adj Close": "40.75",
       "Volume": "24000"
-    },
-    {
-      "Date": "2011-01-28",
-      "Close": "56.61",
-      "Adj Close": "40.30",
-      "Volume": "32467"
     }
   ]
 }

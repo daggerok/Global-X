@@ -2,7 +2,7 @@
   "ticker": "AIQ",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2164,
+  "totalRows": 2165,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-29",
+      "Close": "20.12",
+      "Adj Close": "20.02",
+      "Volume": "15600"
+    },
     {
       "Date": "2022-12-28",
       "Close": "19.58",
@@ -6003,12 +6009,6 @@
       "Close": "13.79",
       "Adj Close": "13.47",
       "Volume": "22600"
-    },
-    {
-      "Date": "2019-01-10",
-      "Close": "13.77",
-      "Adj Close": "13.45",
-      "Volume": "11800"
     }
   ]
 }

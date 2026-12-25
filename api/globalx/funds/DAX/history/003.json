@@ -2,7 +2,7 @@
   "ticker": "DAX",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 3060,
+  "totalRows": 3061,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-10",
+      "Close": "24.57",
+      "Adj Close": "20.35",
+      "Volume": "11200"
+    },
     {
       "Date": "2019-01-09",
       "Close": "24.73",
@@ -6003,12 +6009,6 @@
       "Close": "26.32",
       "Adj Close": "20.12",
       "Volume": "93600"
-    },
-    {
-      "Date": "2015-01-21",
-      "Close": "26.09",
-      "Adj Close": "19.94",
-      "Volume": "600"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "EDGX",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 5,
+  "totalRows": 4,
   "headers": [
     "Name",
     "Ticker",
@@ -14,54 +14,40 @@
   ],
   "rows": [
     {
-      "Name": "4SPY 12/18/2026 C705.29",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-0.02%",
-      "Market Value": "-1,413.63",
-      "Shares Held": "-12.00",
-      "Asset Category": "Equity",
-      "Price": "117.8025"
-    },
-    {
-      "Name": "OTHER PAYABLE & RECEIVABLES",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-0.18%",
-      "Market Value": "-11,303.88",
-      "Shares Held": "-11,303.88",
-      "Asset Category": "Cash",
-      "Price": "1.0"
-    },
-    {
-      "Name": "CASH",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.66%",
-      "Market Value": "41,854.39",
-      "Shares Held": "41,854.39",
-      "Asset Category": "Cash",
-      "Price": "1.0"
-    },
-    {
-      "Name": "BNY MELLON US LRG CAP COR",
+      "Name": "BNY Mellon US Large Cap Core Equity ETF",
       "Ticker": "BKLC",
       "Identifier": "BKY6348",
-      "Weight": "83.00%",
-      "Market Value": "5,306,395.15",
-      "Shares Held": "120,463.00",
-      "Asset Category": "Equity",
-      "Price": "44.05"
+      "Weight": "83.13%",
+      "Market Value": "5,662,171.08",
+      "Shares Held": "120063",
+      "Asset Category": "Equity"
     },
     {
-      "Name": "STE STR SPDR PT S&P 500 ETF",
+      "Name": "State Street SPDR Portfolio S&P 500 ETF",
       "Ticker": "SPYM",
       "Identifier": "B0Q4NL7",
-      "Weight": "16.55%",
-      "Market Value": "1,057,825.00",
-      "Shares Held": "13,100.00",
-      "Asset Category": "Fund",
-      "Price": "80.75"
+      "Weight": "16.62%",
+      "Market Value": "1,132,102",
+      "Shares Held": "13100",
+      "Asset Category": "Fund"
+    },
+    {
+      "Name": "U.S. Dollar",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.48%",
+      "Market Value": "32,870.41",
+      "Shares Held": "32870.41",
+      "Asset Category": ""
+    },
+    {
+      "Name": "OPTIONS",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.23%",
+      "Market Value": "-15,822.02",
+      "Shares Held": "-15822.02",
+      "Asset Category": ""
     }
   ]
 }

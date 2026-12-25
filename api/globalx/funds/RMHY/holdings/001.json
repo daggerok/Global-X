@@ -2,7 +2,7 @@
   "ticker": "RMHY",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 3,
+  "totalRows": 2,
   "headers": [
     "Name",
     "Ticker",
@@ -14,34 +14,22 @@
   ],
   "rows": [
     {
-      "Name": "CASH",
+      "Name": "Xtrackers USD High Yield Corporate Bond ETF",
+      "Ticker": "HYLB",
+      "Identifier": "BZCGC26",
+      "Weight": "99.96%",
+      "Market Value": "53,671,322.88",
+      "Shares Held": "1,547,616",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "U.S. Dollar",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "0.04%",
       "Market Value": "22,465.46",
       "Shares Held": "22,465.46",
-      "Asset Category": "Cash",
-      "Price": "1.0"
-    },
-    {
-      "Name": "OTHER PAYABLE & RECEIVABLES",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-0.01%",
-      "Market Value": "-5,989.95",
-      "Shares Held": "-5,989.95",
-      "Asset Category": "Cash",
-      "Price": "1.0"
-    },
-    {
-      "Name": "XTRACKERS USD HIGH YIELD COR",
-      "Ticker": "HYLB",
-      "Identifier": "BZCGC26",
-      "Weight": "99.97%",
-      "Market Value": "53,624,894.40",
-      "Shares Held": "1,547,616.00",
-      "Asset Category": "Equity",
-      "Price": "34.65"
+      "Asset Category": ""
     }
   ]
 }

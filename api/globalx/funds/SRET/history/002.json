@@ -2,7 +2,7 @@
   "ticker": "SRET",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2962,
+  "totalRows": 2963,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-29",
+      "Close": "21.93",
+      "Adj Close": "15.82",
+      "Volume": "44900"
+    },
     {
       "Date": "2022-12-28",
       "Close": "21.64",
@@ -6003,12 +6009,6 @@
       "Close": "43.50",
       "Adj Close": "23.07",
       "Volume": "33100"
-    },
-    {
-      "Date": "2019-01-10",
-      "Close": "43.32",
-      "Adj Close": "22.97",
-      "Volume": "20233"
     }
   ]
 }

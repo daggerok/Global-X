@@ -2,7 +2,7 @@
   "ticker": "RYLG",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 5,
+  "totalRows": 3,
   "headers": [
     "Name",
     "Ticker",
@@ -14,54 +14,31 @@
   ],
   "rows": [
     {
-      "Name": "MRUT US 12/18/26 C263",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-0.00%",
-      "Market Value": "-203.00",
-      "Shares Held": "-2.00",
-      "Asset Category": "Equity",
-      "Price": "101.5"
-    },
-    {
-      "Name": "OTHER PAYABLE & RECEIVABLES",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-0.01%",
-      "Market Value": "-775.63",
-      "Shares Held": "-775.63",
-      "Asset Category": "Cash",
-      "Price": "1.0"
-    },
-    {
-      "Name": "RUT US 12/18/26 C2635",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-0.12%",
-      "Market Value": "-8,385.00",
-      "Shares Held": "-13.00",
-      "Asset Category": "Equity",
-      "Price": "645.0"
-    },
-    {
-      "Name": "GLOBAL X RUSSELL 2000 ETF",
+      "Name": "Global X Russell 2000 ETF",
       "Ticker": "RSSL",
       "Identifier": "BR3T756",
-      "Weight": "100.01%",
-      "Market Value": "6,808,614.11",
-      "Shares Held": "67,633.00",
-      "Asset Category": "Fund",
-      "Price": "100.67"
+      "Weight": "100.08%",
+      "Market Value": "7095031.75",
+      "Shares Held": "67733",
+      "Asset Category": "Fund"
     },
     {
-      "Name": "CASH",
+      "Name": "U.S. Dollar",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "0.13%",
-      "Market Value": "8,652.29",
-      "Shares Held": "8,652.29",
-      "Asset Category": "Cash",
-      "Price": "1.0"
+      "Weight": "0.58%",
+      "Market Value": "41028.87",
+      "Shares Held": "41028.87",
+      "Asset Category": ""
+    },
+    {
+      "Name": "OPTIONS",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.66%",
+      "Market Value": "-46597",
+      "Shares Held": "-46597",
+      "Asset Category": ""
     }
   ]
 }

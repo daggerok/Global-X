@@ -11,29 +11,29 @@
   "terGross": "0.50%",
   "terGrossValue": 0.5,
   "nav": {
-    "display": "$34.23",
-    "value": 34.23,
-    "asOfDate": "Dec 15 2026",
+    "display": "$36.41",
+    "value": 36.4063,
+    "asOfDate": "Dec 23 2026",
     "dailyChangeText": "$0.15 (0.44%)",
     "kind": "official (fund page Fund Details)"
   },
   "navValue": 34.23,
   "aum": {
-    "display": "$33.21M",
-    "value": 33207256.96,
-    "asOfDate": "Dec 15 2026",
+    "display": "$35.21 M",
+    "value": 35214783,
+    "asOfDate": "Dec 23 2026",
     "source": "Global X ETF lineup \"Net Assets\""
   },
   "aumValue": 33207256.96,
-  "asOfDate": "Dec 15 2026",
+  "asOfDate": "Dec 23 2026",
   "inceptionDate": "Apr 14 2026",
   "inceptionDateFundPage": "Apr 14 2026",
   "exchange": "Nasdaq",
-  "closePrice": "$34.25",
+  "closePrice": "$36.17",
   "closePriceValue": 34.25,
   "premiumDiscount": {
-    "display": "0.05%",
-    "value": 0.0477,
+    "display": "0.28%",
+    "value": 0.28,
     "derivedValue": 0.06,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
@@ -125,7 +125,29 @@
     "secYieldText": "0.05%",
     "dividendYieldBasis": null,
     "returnsBasis": "official Global X fund page NAV Performance (monthly series)",
-    "performanceAsOf": "2026-11-30"
+    "performanceAsOf": "2026-11-30",
+    "week52Low": 31.0795,
+    "week52High": 78.57,
+    "range52w": 10.72,
+    "range52wClose": 36.1688,
+    "range52wAsOf": "2026-12-24",
+    "range52wSince": "2026-04-15",
+    "range52wBasis": "Close",
+    "pctFrom52wHigh": -53.97,
+    "athPrice": 78.57,
+    "athDate": "2026-05-28",
+    "athBasis": "daily closes since 2026-04-15",
+    "pctFromAth": -53.97,
+    "sigmaFromMean60d": -0.17,
+    "high60d": 44.47,
+    "low60d": 31.0795,
+    "relStrength3mSpy": -13.26,
+    "stressReturnSpy": -22.98,
+    "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
+    "relStrength3mQqq": -8.74,
+    "stressReturnQqq": -30.11,
+    "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
+    "benchmarkAsOf": "2026-12-24"
   },
   "distributionFrequency": "06 - Semi-annually",
   "providerCategory": "Equity / Thematic",
@@ -134,21 +156,20 @@
       "./holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 34,
-    "asOfDate": "Dec 15 2026",
-    "asOf": "2026-12-15",
-    "source": "https://assets.globalxetfs.com/funds/holdings/orbx_full-holdings_20261215.csv",
-    "sourceKind": "official Global X daily full-holdings CSV (assets.globalxetfs.com)"
+    "totalRows": 32,
+    "asOfDate": "Dec 23 2026",
+    "asOf": "2026-12-23",
+    "source": "TradingView"
   },
   "history": {
     "pages": [
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 176,
-    "asOfDate": "Dec 23 2026",
-    "asOf": "2026-12-23",
-    "source": "https://query1.finance.yahoo.com/v8/finance/chart/ORBX",
+    "totalRows": 177,
+    "asOfDate": "Dec 24 2026",
+    "asOf": "2026-12-24",
+    "source": "TradingView",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
   "navKind": "official (fund page Fund Details)",
@@ -186,9 +207,9 @@
     "managementFeeValue": 0.5
   },
   "marketPrice": {
-    "display": "$34.25",
-    "value": 34.25,
-    "asOfDate": "Dec 15 2026",
+    "display": "$36.17",
+    "value": 36.1688,
+    "asOfDate": "Dec 24 2026",
     "dailyChangeText": "$0.29 (0.85%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },

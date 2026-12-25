@@ -11,29 +11,29 @@
   "terGross": "0.07%",
   "terGrossValue": 0.07,
   "nav": {
-    "display": "$48.26",
-    "value": 48.26,
-    "asOfDate": "Dec 15 2026",
+    "display": "$47.99",
+    "value": 47.9919,
+    "asOfDate": "Dec 23 2026",
     "dailyChangeText": "$0.05 (0.10%)",
     "kind": "official (fund page Fund Details)"
   },
   "navValue": 48.26,
   "aum": {
-    "display": "$965.24K",
-    "value": 965243.97,
-    "asOfDate": "Dec 15 2026",
+    "display": "$0.96 M",
+    "value": 959894,
+    "asOfDate": "Dec 23 2026",
     "source": "Global X ETF lineup \"Net Assets\""
   },
   "aumValue": 965243.97,
-  "asOfDate": "Dec 15 2026",
+  "asOfDate": "Dec 23 2026",
   "inceptionDate": "Jan 06 2026",
   "inceptionDateFundPage": "Jan 06 2026",
   "exchange": "NYSE Arca",
-  "closePrice": "$48.33",
+  "closePrice": "$48.06",
   "closePriceValue": 48.33,
   "premiumDiscount": {
-    "display": "0.14%",
-    "value": 0.1359,
+    "display": "0.08%",
+    "value": 0.08,
     "derivedValue": 0.15,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
@@ -203,7 +203,29 @@
     "secYieldText": "4.87%",
     "dividendYieldBasis": "official-distribution-rate",
     "returnsBasis": "official Global X fund page NAV Performance (monthly series)",
-    "performanceAsOf": "2026-11-30"
+    "performanceAsOf": "2026-11-30",
+    "week52Low": 47.5842,
+    "week52High": 50.5439,
+    "range52w": 16.19,
+    "range52wClose": 48.0635,
+    "range52wAsOf": "2026-12-24",
+    "range52wSince": "2026-01-08",
+    "range52wBasis": "Close",
+    "pctFrom52wHigh": -4.91,
+    "athPrice": 50.5439,
+    "athDate": "2026-02-24",
+    "athBasis": "daily closes since 2026-01-08",
+    "pctFromAth": -4.91,
+    "sigmaFromMean60d": 0.22,
+    "high60d": 48.3895,
+    "low60d": 47.5842,
+    "relStrength3mSpy": 4.47,
+    "stressReturnSpy": 2.09,
+    "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
+    "relStrength3mQqq": 8.99,
+    "stressReturnQqq": 1.63,
+    "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
+    "benchmarkAsOf": "2026-12-24"
   },
   "distributionFrequency": "01 - Monthly",
   "providerCategory": "Fixed Income / Core",
@@ -212,21 +234,20 @@
       "./holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 6,
-    "asOfDate": "Dec 15 2026",
-    "asOf": "2026-12-15",
-    "source": "https://assets.globalxetfs.com/funds/holdings/zcba_full-holdings_20261215.csv",
-    "sourceKind": "official Global X daily full-holdings CSV (assets.globalxetfs.com)"
+    "totalRows": 5,
+    "asOfDate": "Dec 23 2026",
+    "asOf": "2026-12-23",
+    "source": "TradingView"
   },
   "history": {
     "pages": [
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 242,
-    "asOfDate": "Dec 23 2026",
-    "asOf": "2026-12-23",
-    "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZCBA",
+    "totalRows": 243,
+    "asOfDate": "Dec 24 2026",
+    "asOf": "2026-12-24",
+    "source": "TradingView",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
   "navKind": "official (fund page Fund Details)",
@@ -264,9 +285,9 @@
     "managementFeeValue": 0.07
   },
   "marketPrice": {
-    "display": "$48.33",
-    "value": 48.33,
-    "asOfDate": "Dec 15 2026",
+    "display": "$48.06",
+    "value": 48.0635,
+    "asOfDate": "Dec 24 2026",
     "dailyChangeText": "$0.06 (0.12%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },

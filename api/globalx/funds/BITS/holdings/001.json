@@ -2,7 +2,7 @@
   "ticker": "BITS",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 3,
+  "totalRows": 4,
   "headers": [
     "Name",
     "Ticker",
@@ -14,34 +14,40 @@
   ],
   "rows": [
     {
-      "Name": "CME BITCOIN FUT DEC26",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "50.18%",
-      "Market Value": "6,585,175.00",
-      "Shares Held": "29.00",
-      "Asset Category": "Future",
-      "Price": "227075.0"
-    },
-    {
-      "Name": "GLOBAL X BLOCKCHAIN ETF",
+      "Name": "Global X Blockchain ETF",
       "Ticker": "BKCH",
       "Identifier": "BMBX2Y9",
-      "Weight": "49.72%",
-      "Market Value": "6,524,851.68",
-      "Shares Held": "199,610.00",
-      "Asset Category": "Fund",
-      "Price": "32.688"
+      "Weight": "51.42%",
+      "Market Value": "7,290,711.32",
+      "Shares Held": "199110",
+      "Asset Category": "Fund"
     },
     {
-      "Name": "GLOBAL X 1-3 MONTH T-BILL",
+      "Name": "Global X 1-3 Month T-Bill ETF",
       "Ticker": "CLIP",
       "Identifier": "BS096K4",
-      "Weight": "39.09%",
-      "Market Value": "5,130,240.00",
-      "Shares Held": "51,200.00",
-      "Asset Category": "Treasury",
-      "Price": "100.2"
+      "Weight": "29.85%",
+      "Market Value": "4,232,238",
+      "Shares Held": "42200",
+      "Asset Category": "Treasury"
+    },
+    {
+      "Name": "MUTUAL FUND (OTHER)",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "15.76%",
+      "Market Value": "2,234,525.72",
+      "Shares Held": "2234525.72",
+      "Asset Category": ""
+    },
+    {
+      "Name": "U.S. Dollar",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "2.98%",
+      "Market Value": "422,115.71",
+      "Shares Held": "422115.71",
+      "Asset Category": ""
     }
   ]
 }
