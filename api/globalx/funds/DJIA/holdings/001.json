@@ -2,7 +2,7 @@
   "ticker": "DJIA",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 32,
+  "totalRows": 33,
   "headers": [
     "Name",
     "Ticker",
@@ -14,292 +14,334 @@
   ],
   "rows": [
     {
-      "Name": "Goldman Sachs Group, Inc.",
+      "Name": "CASH",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.02%",
+      "Market Value": "38,132.36",
+      "Shares Held": "38,132.36",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "DJX US 01/15/27 C500",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-1.41%",
+      "Market Value": "-2,761,930.00",
+      "Shares Held": "-3,974.00",
+      "Asset Category": "Equity",
+      "Price": "695.0"
+    },
+    {
+      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.07%",
+      "Market Value": "143,439.01",
+      "Shares Held": "143,439.01",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "GOLDMAN SACHS GROUP INC",
       "Ticker": "GS",
       "Identifier": "2407966",
-      "Weight": "9.74%",
+      "Weight": "9.80%",
       "Market Value": "19,266,339.42",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "815.6100000000001"
     },
     {
-      "Name": "Caterpillar Inc.",
+      "Name": "CATERPILLAR INC",
       "Ticker": "CAT",
       "Identifier": "2180201",
-      "Weight": "7.01%",
-      "Market Value": "13,851,940.8",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Weight": "7.05%",
+      "Market Value": "13,851,940.80",
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "586.4"
     },
     {
-      "Name": "Amgen Inc.",
+      "Name": "AMGEN INC",
       "Ticker": "AMGN",
       "Identifier": "2023607",
-      "Weight": "5.66%",
+      "Weight": "5.70%",
       "Market Value": "11,193,993.36",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "473.88"
     },
     {
-      "Name": "Microsoft Corporation",
+      "Name": "MICROSOFT CORP",
       "Ticker": "MSFT",
       "Identifier": "2588173",
-      "Weight": "5.50%",
+      "Weight": "5.53%",
       "Market Value": "10,871,080.62",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "460.21"
     },
     {
-      "Name": "Visa Inc. Class A",
+      "Name": "VISA INC-CLASS A SHARES",
       "Ticker": "V",
       "Identifier": "B2PZN04",
-      "Weight": "5.27%",
+      "Weight": "5.30%",
       "Market Value": "10,411,632.72",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "440.76"
     },
     {
-      "Name": "Travelers Companies, Inc.",
+      "Name": "TRAVELERS COS INC/THE",
       "Ticker": "TRV",
       "Identifier": "2769503",
-      "Weight": "4.58%",
-      "Market Value": "9,050,769.3",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Weight": "4.61%",
+      "Market Value": "9,050,769.30",
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "383.15"
     },
     {
-      "Name": "UnitedHealth Group Incorporated",
+      "Name": "UNITEDHEALTH GROUP INC",
       "Ticker": "UNH",
       "Identifier": "2917766",
-      "Weight": "4.14%",
+      "Weight": "4.16%",
       "Market Value": "8,180,534.82",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "346.31"
     },
     {
-      "Name": "Sherwin-Williams Company",
+      "Name": "SHERWIN-WILLIAMS CO/THE",
       "Ticker": "SHW",
       "Identifier": "2804211",
-      "Weight": "4.11%",
+      "Weight": "4.14%",
       "Market Value": "8,132,818.38",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "344.29"
     },
     {
-      "Name": "Apple Inc.",
+      "Name": "APPLE INC",
       "Ticker": "AAPL",
       "Identifier": "2046251",
-      "Weight": "4.09%",
+      "Weight": "4.12%",
       "Market Value": "8,088,881.46",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "342.43"
     },
     {
-      "Name": "Home Depot, Inc.",
+      "Name": "HOME DEPOT INC",
       "Ticker": "HD",
       "Identifier": "2434209",
-      "Weight": "3.96%",
+      "Weight": "3.98%",
       "Market Value": "7,828,567.02",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "331.41"
     },
     {
-      "Name": "JPMorgan Chase & Co.",
+      "Name": "JPMORGAN CHASE & CO",
       "Ticker": "JPM",
       "Identifier": "2190385",
-      "Weight": "3.69%",
+      "Weight": "3.71%",
       "Market Value": "7,298,961.78",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "308.99"
     },
     {
-      "Name": "American Express Company",
+      "Name": "AMERICAN EXPRESS CO",
       "Ticker": "AXP",
       "Identifier": "2026082",
-      "Weight": "3.61%",
+      "Weight": "3.64%",
       "Market Value": "7,146,599.88",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "302.54"
     },
     {
-      "Name": "Alphabet Inc. Class A",
+      "Name": "ALPHABET INC-CL A",
       "Ticker": "GOOGL",
       "Identifier": "BYVY8G0",
-      "Weight": "3.46%",
+      "Weight": "3.48%",
       "Market Value": "6,836,679.24",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "289.42"
     },
     {
-      "Name": "McDonald's Corporation",
+      "Name": "MCDONALD'S CORP",
       "Ticker": "MCD",
       "Identifier": "2550707",
-      "Weight": "3.40%",
+      "Weight": "3.42%",
       "Market Value": "6,728,490.48",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "284.84"
     },
     {
-      "Name": "International Business Machines Corporation",
+      "Name": "INTL BUSINESS MACHINES CORP",
       "Ticker": "IBM",
       "Identifier": "2005973",
-      "Weight": "3.35%",
+      "Weight": "3.37%",
       "Market Value": "6,616,049.76",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "280.08"
     },
     {
-      "Name": "Amazon.com, Inc.",
+      "Name": "AMAZON.COM INC",
       "Ticker": "AMZN",
       "Identifier": "2000019",
-      "Weight": "3.26%",
+      "Weight": "3.28%",
       "Market Value": "6,454,475.28",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "273.24"
     },
     {
-      "Name": "Johnson & Johnson",
+      "Name": "JOHNSON & JOHNSON",
       "Ticker": "JNJ",
       "Identifier": "2475833",
-      "Weight": "3.06%",
+      "Weight": "3.08%",
       "Market Value": "6,051,247.74",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "256.17"
     },
     {
-      "Name": "Honeywell International Inc.",
+      "Name": "HONEYWELL INTERNATIONAL INC",
       "Ticker": "HON",
       "Identifier": "BN7RHC5",
-      "Weight": "2.77%",
+      "Weight": "2.79%",
       "Market Value": "5,476,052.04",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "231.82"
     },
     {
-      "Name": "Chevron Corporation",
+      "Name": "CHEVRON CORP",
       "Ticker": "CVX",
       "Identifier": "2838555",
-      "Weight": "2.49%",
-      "Market Value": "4,925,187",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Weight": "2.51%",
+      "Market Value": "4,925,187.00",
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "208.5"
     },
     {
-      "Name": "3M Company",
+      "Name": "3M CO",
       "Ticker": "MMM",
       "Identifier": "2595708",
-      "Weight": "2.22%",
+      "Weight": "2.23%",
       "Market Value": "4,381,408.56",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "185.48"
     },
     {
-      "Name": "Procter & Gamble Company",
+      "Name": "PROCTER & GAMBLE CO/THE",
       "Ticker": "PG",
       "Identifier": "2704407",
-      "Weight": "2.09%",
+      "Weight": "2.10%",
       "Market Value": "4,136,920.86",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "175.13"
     },
     {
-      "Name": "Boeing Company",
+      "Name": "BOEING CO/THE",
       "Ticker": "BA",
       "Identifier": "2108601",
-      "Weight": "1.93%",
+      "Weight": "1.94%",
       "Market Value": "3,807,630.18",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "161.19"
     },
     {
-      "Name": "Salesforce, Inc.",
+      "Name": "SALESFORCE INC",
       "Ticker": "CRM",
       "Identifier": "2310525",
-      "Weight": "1.84%",
-      "Market Value": "3,633,063.6",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Weight": "1.85%",
+      "Market Value": "3,633,063.60",
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "153.8"
     },
     {
-      "Name": "NVIDIA Corporation",
+      "Name": "NVIDIA CORP",
       "Ticker": "NVDA",
       "Identifier": "2379504",
-      "Weight": "1.68%",
+      "Weight": "1.69%",
       "Market Value": "3,326,213.82",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "140.81"
     },
     {
-      "Name": "Merck & Co., Inc.",
+      "Name": "MERCK & CO. INC.",
       "Ticker": "MRK",
       "Identifier": "2778844",
-      "Weight": "1.65%",
+      "Weight": "1.66%",
       "Market Value": "3,257,001.36",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "137.88"
     },
     {
-      "Name": "Walt Disney Company",
+      "Name": "WALT DISNEY CO/THE",
       "Ticker": "DIS",
       "Identifier": "2270726",
-      "Weight": "1.61%",
+      "Weight": "1.62%",
       "Market Value": "3,187,552.68",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "134.94"
     },
     {
-      "Name": "Cisco Systems, Inc.",
+      "Name": "CISCO SYSTEMS INC",
       "Ticker": "CSCO",
       "Identifier": "2198163",
       "Weight": "1.57%",
       "Market Value": "3,096,607.98",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "131.09"
     },
     {
-      "Name": "Walmart Inc.",
+      "Name": "WALMART INC",
       "Ticker": "WMT",
       "Identifier": "2936921",
-      "Weight": "1.47%",
-      "Market Value": "2,913,773.7",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Weight": "1.48%",
+      "Market Value": "2,913,773.70",
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "123.35"
     },
     {
-      "Name": "Coca-Cola Company",
+      "Name": "COCA-COLA CO/THE",
       "Ticker": "KO",
       "Identifier": "2206657",
       "Weight": "1.12%",
       "Market Value": "2,210,782.98",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "93.59"
     },
     {
-      "Name": "U.S. Dollar",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.69%",
-      "Market Value": "1,359,332.36",
-      "Shares Held": "1,359,332.36",
-      "Asset Category": ""
-    },
-    {
-      "Name": "NIKE, Inc. Class B",
+      "Name": "NIKE INC -CL B",
       "Ticker": "NKE",
       "Identifier": "2640147",
-      "Weight": "0.39%",
+      "Weight": "0.40%",
       "Market Value": "779,762.22",
-      "Shares Held": "23,622",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "OPTIONS",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-1.40%",
-      "Market Value": "-2,761,930",
-      "Shares Held": "-2,761,930",
-      "Asset Category": ""
+      "Shares Held": "23,622.00",
+      "Asset Category": "Equity",
+      "Price": "33.01"
     }
   ]
 }

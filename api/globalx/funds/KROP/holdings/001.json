@@ -2,7 +2,7 @@
   "ticker": "KROP",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 31,
+  "totalRows": 35,
   "headers": [
     "Name",
     "Ticker",
@@ -14,283 +14,354 @@
   ],
   "rows": [
     {
-      "Name": "Kubota Corporation",
-      "Ticker": "6326",
+      "Name": "CASH",
+      "Ticker": "-",
       "Identifier": "",
-      "Weight": "12.52%",
-      "Market Value": "1613856.01",
-      "Shares Held": "104,676",
-      "Asset Category": ""
+      "Weight": "0.06%",
+      "Market Value": "8,256.55",
+      "Shares Held": "8,256.55",
+      "Asset Category": "Cash",
+      "Price": "1.0"
     },
     {
-      "Name": "Deere & Company",
+      "Name": "PHILLIPINE PESO",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.01%",
+      "Market Value": "1,225.23",
+      "Shares Held": "78,702.97",
+      "Asset Category": "Equity",
+      "Price": "0.01556777336357192"
+    },
+    {
+      "Name": "CHINESE YUAN RENMINBI",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.00%",
+      "Market Value": "386.20",
+      "Shares Held": "2,592.00",
+      "Asset Category": "Equity",
+      "Price": "0.1489969135802469"
+    },
+    {
+      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.00%",
+      "Market Value": "-9.09",
+      "Shares Held": "-9.09",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "CANADIAN DOLLAR",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.01%",
+      "Market Value": "-989.07",
+      "Shares Held": "-1,423.82",
+      "Asset Category": "Equity",
+      "Price": "0.6946594372884214"
+    },
+    {
+      "Name": "KUBOTA CORP",
+      "Ticker": "6326 JP",
+      "Identifier": "6497509",
+      "Weight": "12.53%",
+      "Market Value": "1,613,856.01",
+      "Shares Held": "104,676.00",
+      "Asset Category": "Equity",
+      "Price": "15.41763164431197"
+    },
+    {
+      "Name": "DEERE & CO",
       "Ticker": "DE",
       "Identifier": "2261203",
-      "Weight": "12.26%",
-      "Market Value": "1580524.16",
-      "Shares Held": "2,477",
-      "Asset Category": "Equity"
+      "Weight": "12.27%",
+      "Market Value": "1,580,524.16",
+      "Shares Held": "2,477.00",
+      "Asset Category": "Equity",
+      "Price": "638.0799999999999"
     },
     {
-      "Name": "Nutrien Ltd.",
+      "Name": "NUTRIEN LTD",
       "Ticker": "NTR",
       "Identifier": "BDH3SB9",
       "Weight": "12.18%",
-      "Market Value": "1569228.54",
-      "Shares Held": "23,502",
-      "Asset Category": "Equity"
+      "Market Value": "1,569,228.54",
+      "Shares Held": "23,502.00",
+      "Asset Category": "Equity",
+      "Price": "66.77"
     },
     {
-      "Name": "Vylor Inc",
+      "Name": "VYLOR INC",
       "Ticker": "VYLR",
       "Identifier": "C0C06F3",
       "Weight": "11.81%",
-      "Market Value": "1521399.72",
-      "Shares Held": "22,566",
-      "Asset Category": "Equity"
+      "Market Value": "1,521,399.72",
+      "Shares Held": "22,566.00",
+      "Asset Category": "Equity",
+      "Price": "67.42"
     },
     {
-      "Name": "CNH Industrial NV",
+      "Name": "CNH INDUSTRIAL NV",
       "Ticker": "CNH",
       "Identifier": "BDX85Z1",
       "Weight": "4.96%",
-      "Market Value": "639215.13",
-      "Shares Held": "52,959",
-      "Asset Category": "Equity"
+      "Market Value": "639,215.13",
+      "Shares Held": "52,959.00",
+      "Asset Category": "Equity",
+      "Price": "12.07"
     },
     {
-      "Name": "Hebei Yangyuan Zhihui Beverage Co., Ltd. Class A",
-      "Ticker": "603156",
-      "Identifier": "",
+      "Name": "HEBEI YANGYUAN ZHIHUI BEVE-A",
+      "Ticker": "603156 C1",
+      "Identifier": "BHWLWH0",
       "Weight": "4.93%",
-      "Market Value": "635433.96",
-      "Shares Held": "133,900",
-      "Asset Category": ""
+      "Market Value": "635,433.96",
+      "Shares Held": "133,900.00",
+      "Asset Category": "Equity",
+      "Price": "4.745585959671396"
     },
     {
-      "Name": "Yuan Longping High-Tech Agriculture Co., Ltd. Class A",
-      "Ticker": "000998",
-      "Identifier": "",
+      "Name": "YUAN LONGPING HIGH-TECH AG-A",
+      "Ticker": "000998 C2",
+      "Identifier": "BD5CK34",
       "Weight": "4.68%",
-      "Market Value": "602622.96",
-      "Shares Held": "517,200",
-      "Asset Category": ""
+      "Market Value": "602,622.96",
+      "Shares Held": "517,200.00",
+      "Asset Category": "Equity",
+      "Price": "1.165164269141531"
     },
     {
-      "Name": "AGCO Corporation",
+      "Name": "AGCO CORP",
       "Ticker": "AGCO",
       "Identifier": "2010278",
       "Weight": "4.28%",
-      "Market Value": "551917.8",
-      "Shares Held": "5,580",
-      "Asset Category": "Equity"
+      "Market Value": "551,917.80",
+      "Shares Held": "5,580.00",
+      "Asset Category": "Equity",
+      "Price": "98.91000000000001"
     },
     {
-      "Name": "Corteva Inc",
+      "Name": "CORTEVA INC",
       "Ticker": "CTVA",
       "Identifier": "BK73B42",
       "Weight": "4.00%",
-      "Market Value": "514933.12",
-      "Shares Held": "67,136",
-      "Asset Category": "Equity"
+      "Market Value": "514,933.12",
+      "Shares Held": "67,136.00",
+      "Asset Category": "Equity",
+      "Price": "7.67"
     },
     {
-      "Name": "Bayer AG",
-      "Ticker": "BAYN",
-      "Identifier": "",
+      "Name": "BAYER AG-REG",
+      "Ticker": "BAYN GR",
+      "Identifier": "5069211",
       "Weight": "3.98%",
-      "Market Value": "512911.77",
-      "Shares Held": "8,609",
-      "Asset Category": ""
+      "Market Value": "512,911.77",
+      "Shares Held": "8,609.00",
+      "Asset Category": "Equity",
+      "Price": "59.57855383900569"
     },
     {
-      "Name": "Danone SA",
-      "Ticker": "BN",
-      "Identifier": "",
+      "Name": "DANONE",
+      "Ticker": "BN FP",
+      "Identifier": "B1Y9TB3",
       "Weight": "3.83%",
-      "Market Value": "493208",
-      "Shares Held": "6,945",
-      "Asset Category": ""
+      "Market Value": "493,208.00",
+      "Shares Held": "6,945.00",
+      "Asset Category": "Equity",
+      "Price": "71.01627069834413"
     },
     {
-      "Name": "Archer-Daniels-Midland Company",
+      "Name": "ARCHER-DANIELS-MIDLAND CO",
       "Ticker": "ADM",
       "Identifier": "2047317",
       "Weight": "3.64%",
-      "Market Value": "469204.8",
-      "Shares Held": "7,648",
-      "Asset Category": "Equity"
+      "Market Value": "469,204.80",
+      "Shares Held": "7,648.00",
+      "Asset Category": "Equity",
+      "Price": "61.35"
     },
     {
-      "Name": "Lindsay Corporation",
+      "Name": "LINDSAY CORP",
       "Ticker": "LNN",
       "Identifier": "2516613",
       "Weight": "3.61%",
-      "Market Value": "465051.6",
-      "Shares Held": "4,940",
-      "Asset Category": "Equity"
+      "Market Value": "465,051.60",
+      "Shares Held": "4,940.00",
+      "Asset Category": "Equity",
+      "Price": "94.14"
     },
     {
-      "Name": "Nufarm Limited",
-      "Ticker": "NUF",
-      "Identifier": "",
+      "Name": "NUFARM LTD",
+      "Ticker": "NUF AU",
+      "Identifier": "6335331",
       "Weight": "2.52%",
-      "Market Value": "324829.92",
-      "Shares Held": "164,152",
-      "Asset Category": ""
+      "Market Value": "324,829.92",
+      "Shares Held": "164,152.00",
+      "Asset Category": "Equity",
+      "Price": "1.978836200594571"
     },
     {
-      "Name": "Cheng De Lolo Co., Ltd. Class A",
-      "Ticker": "000848",
-      "Identifier": "",
+      "Name": "CHENG DE LOLO CO LTD-A",
+      "Ticker": "000848 C2",
+      "Identifier": "BD5C9D7",
       "Weight": "2.10%",
-      "Market Value": "270733.87",
-      "Shares Held": "224,880",
-      "Asset Category": ""
+      "Market Value": "270,733.87",
+      "Shares Held": "224,880.00",
+      "Asset Category": "Equity",
+      "Price": "1.203903726431875"
     },
     {
-      "Name": "FMC Corporation",
+      "Name": "FMC CORP",
       "Ticker": "FMC",
       "Identifier": "2328603",
       "Weight": "1.81%",
-      "Market Value": "233149.14",
-      "Shares Held": "70,866",
-      "Asset Category": "Equity"
+      "Market Value": "233,149.14",
+      "Shares Held": "70,866.00",
+      "Asset Category": "Equity",
+      "Price": "3.29"
     },
     {
-      "Name": "Titan Machinery Inc.",
+      "Name": "TITAN MACHINERY INC",
       "Ticker": "TITN",
       "Identifier": "B29H3T5",
       "Weight": "1.63%",
-      "Market Value": "210108.78",
-      "Shares Held": "10,386",
-      "Asset Category": "Equity"
+      "Market Value": "210,108.78",
+      "Shares Held": "10,386.00",
+      "Asset Category": "Equity",
+      "Price": "20.23"
     },
     {
-      "Name": "Oatly Group AB Sponsored ADR",
+      "Name": "OATLY GROUP AB",
       "Ticker": "OTLY",
       "Identifier": "BPNZBT2",
       "Weight": "1.31%",
-      "Market Value": "168959.84",
-      "Shares Held": "14,992",
-      "Asset Category": "Equity"
+      "Market Value": "168,959.84",
+      "Shares Held": "14,992.00",
+      "Asset Category": "Equity",
+      "Price": "11.27"
     },
     {
-      "Name": "Beyond Meat, Inc.",
+      "Name": "BEYOND MEAT INC",
       "Ticker": "BYND",
       "Identifier": "BXCH076",
       "Weight": "0.54%",
-      "Market Value": "70009.84",
-      "Shares Held": "10,888",
-      "Asset Category": "Equity"
+      "Market Value": "70,009.84",
+      "Shares Held": "10,888.00",
+      "Asset Category": "Equity",
+      "Price": "6.43"
     },
     {
-      "Name": "Monde Nissin Corp.",
-      "Ticker": "MONDE",
-      "Identifier": "",
+      "Name": "MONDE NISSIN CORP",
+      "Ticker": "MONDE PM",
+      "Identifier": "BMDTTT9",
       "Weight": "0.34%",
-      "Market Value": "44389.83",
-      "Shares Held": "418,705",
-      "Asset Category": ""
+      "Market Value": "44,389.83",
+      "Shares Held": "418,705.00",
+      "Asset Category": "Equity",
+      "Price": "0.1060169570461303"
     },
     {
-      "Name": "Farm Fresh Bhd.",
-      "Ticker": "FFB",
-      "Identifier": "",
+      "Name": "FARM FRESH BHD",
+      "Ticker": "FFB MK",
+      "Identifier": "BNDMT28",
       "Weight": "0.33%",
-      "Market Value": "42781.77",
-      "Shares Held": "89,200",
-      "Asset Category": ""
+      "Market Value": "42,781.77",
+      "Shares Held": "89,200.00",
+      "Asset Category": "Equity",
+      "Price": "0.4796162556053811"
     },
     {
-      "Name": "Saudia Dairy & Foodstuff Co.",
-      "Ticker": "2270",
-      "Identifier": "",
+      "Name": "SAUDIA DAIRY & FOODSTUFF CO",
+      "Ticker": "SADAFCO AB",
+      "Identifier": "B133P41",
       "Weight": "0.33%",
-      "Market Value": "41975.34",
-      "Shares Held": "835",
-      "Asset Category": ""
+      "Market Value": "41,975.34",
+      "Shares Held": "835.00",
+      "Asset Category": "Equity",
+      "Price": "50.26986826347305"
     },
     {
-      "Name": "Maple Leaf Foods Inc.",
-      "Ticker": "MFI",
-      "Identifier": "",
+      "Name": "MAPLE LEAF FOODS INC",
+      "Ticker": "MFI CN",
+      "Identifier": "2555865",
       "Weight": "0.32%",
-      "Market Value": "41047.16",
-      "Shares Held": "2,056",
-      "Asset Category": ""
+      "Market Value": "41,047.16",
+      "Shares Held": "2,056.00",
+      "Asset Category": "Equity",
+      "Price": "19.9645719844358"
     },
     {
-      "Name": "PT Mayora Indah Tbk",
-      "Ticker": "MYOR",
-      "Identifier": "",
+      "Name": "MAYORA INDAH PT",
+      "Ticker": "MYOR IJ",
+      "Identifier": "6543877",
       "Weight": "0.31%",
-      "Market Value": "40123.61",
-      "Shares Held": "494,500",
-      "Asset Category": ""
+      "Market Value": "40,123.61",
+      "Shares Held": "494,500.00",
+      "Asset Category": "Equity",
+      "Price": "0.08113975733063701"
     },
     {
-      "Name": "Sigma Foods, S.A.B. de C.V.",
-      "Ticker": "SIGMAF/A",
-      "Identifier": "",
+      "Name": "SIGMA FOODS SAB DE CV",
+      "Ticker": "SIGMAFA MM",
+      "Identifier": "2043423",
       "Weight": "0.31%",
-      "Market Value": "39954.36",
-      "Shares Held": "36,600",
-      "Asset Category": ""
+      "Market Value": "39,954.36",
+      "Shares Held": "36,600.00",
+      "Asset Category": "Equity",
+      "Price": "1.091649180327869"
     },
     {
-      "Name": "Sprouts Farmers Market, Inc.",
+      "Name": "SPROUTS FARMERS MARKET INC",
       "Ticker": "SFM",
       "Identifier": "BCGCR79",
       "Weight": "0.31%",
-      "Market Value": "39413.88",
-      "Shares Held": "807",
-      "Asset Category": "Equity"
+      "Market Value": "39,413.88",
+      "Shares Held": "807.00",
+      "Asset Category": "Equity",
+      "Price": "48.84"
     },
     {
-      "Name": "Bell Food Group Ltd.",
-      "Ticker": "BELL",
-      "Identifier": "",
+      "Name": "BELL FOOD GROUP AG - REG",
+      "Ticker": "BELL SW",
+      "Identifier": "BD6T1P3",
       "Weight": "0.30%",
-      "Market Value": "39068.36",
-      "Shares Held": "129",
-      "Asset Category": ""
+      "Market Value": "39,068.36",
+      "Shares Held": "129.00",
+      "Asset Category": "Equity",
+      "Price": "302.855503875969"
     },
     {
-      "Name": "V V Food & Beverage Co., Ltd. Class A",
-      "Ticker": "600300",
-      "Identifier": "",
+      "Name": "V V FOOD & BEVERAGE CO-A",
+      "Ticker": "600300 C1",
+      "Identifier": "BP3RDH0",
       "Weight": "0.30%",
-      "Market Value": "38835.28",
-      "Shares Held": "84,900",
-      "Asset Category": ""
+      "Market Value": "38,835.28",
+      "Shares Held": "84,900.00",
+      "Asset Category": "Equity",
+      "Price": "0.4574237926972909"
     },
     {
-      "Name": "Scotts Miracle-Gro Company Class A",
+      "Name": "SCOTTS MIRACLE-GRO CO",
       "Ticker": "SMG",
       "Identifier": "2781518",
       "Weight": "0.25%",
-      "Market Value": "32524.7",
-      "Shares Held": "635",
-      "Asset Category": "Equity"
+      "Market Value": "32,524.70",
+      "Shares Held": "635.00",
+      "Asset Category": "Equity",
+      "Price": "51.22"
     },
     {
-      "Name": "GrowGeneration Corp.",
+      "Name": "GROWGENERATION CORP",
       "Ticker": "GRWG",
       "Identifier": "BZ159N4",
       "Weight": "0.22%",
-      "Market Value": "28768.67",
-      "Shares Held": "33,201",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "U.S. Dollar",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.08%",
-      "Market Value": "10824.13",
-      "Shares Held": "10,824.13",
-      "Asset Category": ""
+      "Market Value": "28,768.67",
+      "Shares Held": "33,201.00",
+      "Asset Category": "Equity",
+      "Price": "0.8665001054185114"
     }
   ]
 }

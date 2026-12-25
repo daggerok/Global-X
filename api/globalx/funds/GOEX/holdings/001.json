@@ -2,7 +2,7 @@
   "ticker": "GOEX",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 50,
+  "totalRows": 55,
   "headers": [
     "Name",
     "Ticker",
@@ -14,454 +14,554 @@
   ],
   "rows": [
     {
-      "Name": "Genesis Minerals Limited",
-      "Ticker": "GMD",
+      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Ticker": "-",
       "Identifier": "",
-      "Weight": "5.29%",
-      "Market Value": "5,348,912",
-      "Shares Held": "1,083,355",
-      "Asset Category": ""
+      "Weight": "0.12%",
+      "Market Value": "118,548.50",
+      "Shares Held": "118,548.50",
+      "Asset Category": "Cash",
+      "Price": "1.0"
     },
     {
-      "Name": "Hecla Mining Company",
+      "Name": "CASH",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.02%",
+      "Market Value": "15,842.56",
+      "Shares Held": "15,842.56",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "FIREFINCH LTD",
+      "Ticker": "FFX AU",
+      "Identifier": "BKPJ9T3",
+      "Weight": "0.00%",
+      "Market Value": "0.00",
+      "Shares Held": "825,148.00",
+      "Asset Category": "Equity",
+      "Price": "0.0"
+    },
+    {
+      "Name": "SOUTH AFRICAN RAND",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.00%",
+      "Market Value": "0.00",
+      "Shares Held": "0.02",
+      "Asset Category": "Equity",
+      "Price": "0.0"
+    },
+    {
+      "Name": "VICTORIA GOLD CORP",
+      "Ticker": "VGCX CN",
+      "Identifier": "BKMJWS6",
+      "Weight": "0.00%",
+      "Market Value": "0.00",
+      "Shares Held": "43,114.00",
+      "Asset Category": "Equity",
+      "Price": "0.0"
+    },
+    {
+      "Name": "CANADIAN DOLLAR",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.01%",
+      "Market Value": "-6,692.97",
+      "Shares Held": "-9,634.87",
+      "Asset Category": "Equity",
+      "Price": "0.6946611630463099"
+    },
+    {
+      "Name": "GENESIS MINERALS LTD",
+      "Ticker": "GMD AU",
+      "Identifier": "B23G0X1",
+      "Weight": "5.29%",
+      "Market Value": "5,348,912.00",
+      "Shares Held": "1,083,355.00",
+      "Asset Category": "Equity",
+      "Price": "4.937358483599559"
+    },
+    {
+      "Name": "HECLA MINING CO",
       "Ticker": "HL",
       "Identifier": "2418601",
       "Weight": "4.39%",
-      "Market Value": "4,441,887.7",
-      "Shares Held": "378,355",
-      "Asset Category": "Equity"
+      "Market Value": "4,441,887.70",
+      "Shares Held": "378,355.00",
+      "Asset Category": "Equity",
+      "Price": "11.74"
     },
     {
-      "Name": "G Mining Ventures Corp",
-      "Ticker": "GMIN",
-      "Identifier": "",
+      "Name": "G MINING VENTURE CORP",
+      "Ticker": "GMIN CN",
+      "Identifier": "BSWW128",
       "Weight": "4.24%",
       "Market Value": "4,289,573.26",
-      "Shares Held": "136,707",
-      "Asset Category": ""
+      "Shares Held": "136,707.00",
+      "Asset Category": "Equity",
+      "Price": "31.3778611190356"
     },
     {
-      "Name": "Lundin Gold Inc.",
-      "Ticker": "LUG",
-      "Identifier": "",
+      "Name": "LUNDIN GOLD INC",
+      "Ticker": "LUG CN",
+      "Identifier": "BTKSSY6",
       "Weight": "4.00%",
       "Market Value": "4,047,924.54",
-      "Shares Held": "59,601",
-      "Asset Category": ""
+      "Shares Held": "59,601.00",
+      "Asset Category": "Equity",
+      "Price": "67.91705743192229"
     },
     {
-      "Name": "Alamos Gold Inc.",
-      "Ticker": "AGI",
-      "Identifier": "",
+      "Name": "ALAMOS GOLD INC-CLASS A",
+      "Ticker": "AGI CN",
+      "Identifier": "BZ3DNP6",
       "Weight": "3.95%",
       "Market Value": "3,996,750.11",
-      "Shares Held": "143,946",
-      "Asset Category": ""
+      "Shares Held": "143,946.00",
+      "Asset Category": "Equity",
+      "Price": "27.76562120517416"
     },
     {
-      "Name": "DPM Metals Inc.",
-      "Ticker": "DPM",
-      "Identifier": "",
+      "Name": "DPM METALS INC",
+      "Ticker": "DPM CN",
+      "Identifier": "BPCR7W4",
       "Weight": "3.89%",
-      "Market Value": "3,935,875",
-      "Shares Held": "127,209",
-      "Asset Category": ""
+      "Market Value": "3,935,875.00",
+      "Shares Held": "127,209.00",
+      "Asset Category": "Equity",
+      "Price": "30.940224355195"
     },
     {
-      "Name": "Equinox Gold Corp.",
-      "Ticker": "EQX",
-      "Identifier": "",
+      "Name": "EQUINOX GOLD CORP",
+      "Ticker": "EQX CN",
+      "Identifier": "BKLNP13",
       "Weight": "3.80%",
       "Market Value": "3,846,917.41",
-      "Shares Held": "415,753",
-      "Asset Category": ""
+      "Shares Held": "415,753.00",
+      "Asset Category": "Equity",
+      "Price": "9.252891524535"
     },
     {
-      "Name": "Coeur Mining, Inc.",
+      "Name": "COEUR MINING INC",
       "Ticker": "CDE",
       "Identifier": "2208136",
-      "Weight": "3.68%",
-      "Market Value": "3,727,007.1",
-      "Shares Held": "299,358",
-      "Asset Category": "Equity"
+      "Weight": "3.69%",
+      "Market Value": "3,727,007.10",
+      "Shares Held": "299,358.00",
+      "Asset Category": "Equity",
+      "Price": "12.45"
     },
     {
-      "Name": "Eldorado Gold Corporation",
-      "Ticker": "ELD",
-      "Identifier": "",
+      "Name": "ELDORADO GOLD CORP",
+      "Ticker": "ELD CN",
+      "Identifier": "BHZJ5Y9",
       "Weight": "3.67%",
       "Market Value": "3,709,642.81",
-      "Shares Held": "128,773",
-      "Asset Category": ""
+      "Shares Held": "128,773.00",
+      "Asset Category": "Equity",
+      "Price": "28.80761347487439"
     },
     {
-      "Name": "Perseus Mining Limited",
-      "Ticker": "PRU",
-      "Identifier": "",
+      "Name": "PERSEUS MINING LTD",
+      "Ticker": "PRU AU",
+      "Identifier": "B02FBC1",
       "Weight": "3.21%",
       "Market Value": "3,247,432.12",
-      "Shares Held": "794,492",
-      "Asset Category": ""
+      "Shares Held": "794,492.00",
+      "Asset Category": "Equity",
+      "Price": "4.087432120147214"
     },
     {
-      "Name": "OceanaGold Corporation",
-      "Ticker": "OGC",
-      "Identifier": "",
+      "Name": "OCEANAGOLD CORP",
+      "Ticker": "OGC CN",
+      "Identifier": "BQXQY26",
       "Weight": "3.20%",
       "Market Value": "3,236,201.29",
-      "Shares Held": "133,143",
-      "Asset Category": ""
+      "Shares Held": "133,143.00",
+      "Asset Category": "Equity",
+      "Price": "24.30620678518585"
     },
     {
-      "Name": "SSR Mining Inc",
-      "Ticker": "SSRM",
-      "Identifier": "",
+      "Name": "SSR MINING INC",
+      "Ticker": "SSRM CN",
+      "Identifier": "BF7MPL9",
       "Weight": "2.90%",
       "Market Value": "2,929,082.82",
-      "Shares Held": "120,853",
-      "Asset Category": ""
+      "Shares Held": "120,853.00",
+      "Asset Category": "Equity",
+      "Price": "24.23674066841535"
     },
     {
-      "Name": "Ramelius Resources Limited",
-      "Ticker": "RMS",
-      "Identifier": "",
+      "Name": "RAMELIUS RESOURCES LTD",
+      "Ticker": "RMS AU",
+      "Identifier": "6586872",
       "Weight": "2.72%",
-      "Market Value": "2,753,488.6",
-      "Shares Held": "1,105,203",
-      "Asset Category": ""
+      "Market Value": "2,753,488.60",
+      "Shares Held": "1,105,203.00",
+      "Asset Category": "Equity",
+      "Price": "2.491387193121988"
     },
     {
-      "Name": "Discovery Mining Ltd.",
-      "Ticker": "DSV",
-      "Identifier": "",
+      "Name": "DISCOVERY MINING LTD",
+      "Ticker": "DSV CN",
+      "Identifier": "BSBFLD9",
       "Weight": "2.57%",
       "Market Value": "2,600,140.56",
-      "Shares Held": "387,879",
-      "Asset Category": ""
+      "Shares Held": "387,879.00",
+      "Asset Category": "Equity",
+      "Price": "6.703483715282343"
     },
     {
-      "Name": "Torex Resources Inc.",
-      "Ticker": "TXR",
-      "Identifier": "",
+      "Name": "TOREX RESOURCES INC",
+      "Ticker": "TXR CN",
+      "Identifier": "C0N63X7",
       "Weight": "2.56%",
-      "Market Value": "2,593,044.7",
-      "Shares Held": "55,301",
-      "Asset Category": ""
+      "Market Value": "2,593,044.70",
+      "Shares Held": "55,301.00",
+      "Asset Category": "Equity",
+      "Price": "46.88965299000019"
     },
     {
-      "Name": "Capricorn Metals Ltd",
-      "Ticker": "CMM",
-      "Identifier": "",
+      "Name": "CAPRICORN METALS LTD",
+      "Ticker": "CMM AU",
+      "Identifier": "BDD98W2",
       "Weight": "2.47%",
       "Market Value": "2,495,476.65",
-      "Shares Held": "249,436",
-      "Asset Category": ""
+      "Shares Held": "249,436.00",
+      "Asset Category": "Equity",
+      "Price": "10.00447669943392"
     },
     {
-      "Name": "K92 Mining, Inc.",
-      "Ticker": "KNT",
-      "Identifier": "",
+      "Name": "K92 MINING",
+      "Ticker": "KNT CN",
+      "Identifier": "BYZ2CB3",
       "Weight": "2.28%",
-      "Market Value": "2,308,493.8",
-      "Shares Held": "142,933",
-      "Asset Category": ""
+      "Market Value": "2,308,493.80",
+      "Shares Held": "142,933.00",
+      "Asset Category": "Equity",
+      "Price": "16.15088048246381"
     },
     {
-      "Name": "Centerra Gold Inc.",
-      "Ticker": "CG",
-      "Identifier": "",
+      "Name": "CENTERRA GOLD INC",
+      "Ticker": "CG CN",
+      "Identifier": "B01NXQ4",
       "Weight": "2.21%",
       "Market Value": "2,236,049.35",
-      "Shares Held": "116,374",
-      "Asset Category": ""
+      "Shares Held": "116,374.00",
+      "Asset Category": "Equity",
+      "Price": "19.2143378246"
     },
     {
-      "Name": "Greatland Resources Limited",
-      "Ticker": "GGP",
-      "Identifier": "",
+      "Name": "GREATLAND RESOURCES LTD",
+      "Ticker": "GGP LN",
+      "Identifier": "BPSMGV5",
       "Weight": "2.17%",
       "Market Value": "2,197,753.73",
-      "Shares Held": "306,740",
-      "Asset Category": ""
+      "Shares Held": "306,740.00",
+      "Asset Category": "Equity",
+      "Price": "7.164874910347526"
     },
     {
-      "Name": "Westgold Resources Ltd",
-      "Ticker": "WGX",
-      "Identifier": "",
+      "Name": "WESTGOLD RESOURCES LTD",
+      "Ticker": "WGX AU",
+      "Identifier": "BYVQ673",
       "Weight": "2.14%",
-      "Market Value": "2,161,548.5",
-      "Shares Held": "561,824",
-      "Asset Category": ""
+      "Market Value": "2,161,548.50",
+      "Shares Held": "561,824.00",
+      "Asset Category": "Equity",
+      "Price": "3.847376580566156"
     },
     {
-      "Name": "Artemis Gold Inc",
-      "Ticker": "ARTG",
-      "Identifier": "",
+      "Name": "ARTEMIS GOLD INC",
+      "Ticker": "ARTG CN",
+      "Identifier": "BKLTQ63",
       "Weight": "2.14%",
       "Market Value": "2,160,460.02",
-      "Shares Held": "90,226",
-      "Asset Category": ""
+      "Shares Held": "90,226.00",
+      "Asset Category": "Equity",
+      "Price": "23.94498282091637"
     },
     {
-      "Name": "Regis Resources Limited",
-      "Ticker": "RRL",
-      "Identifier": "",
+      "Name": "REGIS RESOURCES LTD",
+      "Ticker": "RRL AU",
+      "Identifier": "6476542",
       "Weight": "1.91%",
       "Market Value": "1,933,725.27",
-      "Shares Held": "449,543",
-      "Asset Category": ""
+      "Shares Held": "449,543.00",
+      "Asset Category": "Equity",
+      "Price": "4.301535715159618"
     },
     {
-      "Name": "Montage Gold Corp.",
-      "Ticker": "MAU",
-      "Identifier": "",
+      "Name": "MONTAGE GOLD CORP",
+      "Ticker": "MAU CN",
+      "Identifier": "BMYMV13",
       "Weight": "1.87%",
       "Market Value": "1,891,689.93",
-      "Shares Held": "166,352",
-      "Asset Category": ""
+      "Shares Held": "166,352.00",
+      "Asset Category": "Equity",
+      "Price": "11.37160917812831"
     },
     {
-      "Name": "Skeena Resources Limited",
-      "Ticker": "SKE",
-      "Identifier": "",
+      "Name": "SKEENA RESOURCES LTD",
+      "Ticker": "SKE CN",
+      "Identifier": "BMDM761",
       "Weight": "1.60%",
-      "Market Value": "1,623,427.2",
-      "Shares Held": "56,151",
-      "Asset Category": ""
+      "Market Value": "1,623,427.20",
+      "Shares Held": "56,151.00",
+      "Asset Category": "Equity",
+      "Price": "28.9118127905113"
     },
     {
-      "Name": "Aris Mining Corp",
-      "Ticker": "ARIS",
-      "Identifier": "",
+      "Name": "ARIS MINING CORP",
+      "Ticker": "ARIS CN",
+      "Identifier": "BQKRCQ2",
       "Weight": "1.59%",
-      "Market Value": "1,605,175.2",
-      "Shares Held": "119,603",
-      "Asset Category": ""
+      "Market Value": "1,605,175.20",
+      "Shares Held": "119,603.00",
+      "Asset Category": "Equity",
+      "Price": "13.42086068075215"
     },
     {
-      "Name": "West African Resources Ltd",
-      "Ticker": "WAF",
-      "Identifier": "",
+      "Name": "WEST AFRICAN RESOURCES LTD",
+      "Ticker": "WAF AU",
+      "Identifier": "B4KBBN0",
       "Weight": "1.57%",
-      "Market Value": "1,585,029.9",
-      "Shares Held": "597,316",
-      "Asset Category": ""
+      "Market Value": "1,585,029.90",
+      "Shares Held": "597,316.00",
+      "Asset Category": "Equity",
+      "Price": "2.653586878637103"
     },
     {
-      "Name": "Seabridge Gold Inc",
-      "Ticker": "SEA",
-      "Identifier": "",
+      "Name": "SEABRIDGE GOLD INC",
+      "Ticker": "SA",
+      "Identifier": "BW5VLQ4",
       "Weight": "1.54%",
-      "Market Value": "1,554,823.4",
-      "Shares Held": "63,076",
-      "Asset Category": ""
+      "Market Value": "1,554,823.40",
+      "Shares Held": "63,076.00",
+      "Asset Category": "Equity",
+      "Price": "24.65"
     },
     {
-      "Name": "Pan African Resources PLC",
-      "Ticker": "PAF",
-      "Identifier": "",
+      "Name": "PAN AFRICAN RESOURCES PLC",
+      "Ticker": "PAF LN",
+      "Identifier": "0430049",
       "Weight": "1.51%",
-      "Market Value": "1,529,645.85",
-      "Shares Held": "1,255,509",
-      "Asset Category": ""
+      "Market Value": "1,529,645.84",
+      "Shares Held": "1,255,509.00",
+      "Asset Category": "Equity",
+      "Price": "1.218347172342054"
     },
     {
-      "Name": "Endeavour Silver Corp.",
-      "Ticker": "EDR",
-      "Identifier": "",
+      "Name": "ENDEAVOUR SILVER CORP",
+      "Ticker": "EDR CN",
+      "Identifier": "2980003",
       "Weight": "1.48%",
       "Market Value": "1,494,241.49",
-      "Shares Held": "176,749",
-      "Asset Category": ""
+      "Shares Held": "176,749.00",
+      "Asset Category": "Equity",
+      "Price": "8.454030800740032"
     },
     {
-      "Name": "Wesdome Gold Mines Ltd.",
-      "Ticker": "WDO",
-      "Identifier": "",
-      "Weight": "1.47%",
+      "Name": "WESDOME GOLD MINES LTD",
+      "Ticker": "WDO CN",
+      "Identifier": "B0Y90N5",
+      "Weight": "1.48%",
       "Market Value": "1,491,798.98",
-      "Shares Held": "87,941",
-      "Asset Category": ""
+      "Shares Held": "87,941.00",
+      "Asset Category": "Equity",
+      "Price": "16.96363448220966"
     },
     {
-      "Name": "Fortuna Mining Corp.",
-      "Ticker": "FVI",
-      "Identifier": "",
+      "Name": "FORTUNA MINING CORP",
+      "Ticker": "FVI CN",
+      "Identifier": "BPLQGB4",
       "Weight": "1.43%",
       "Market Value": "1,450,942.59",
-      "Shares Held": "175,080",
-      "Asset Category": ""
+      "Shares Held": "175,080.00",
+      "Asset Category": "Equity",
+      "Price": "8.287312028786841"
     },
     {
-      "Name": "Emerald Resources NL",
-      "Ticker": "EMR",
-      "Identifier": "",
+      "Name": "EMERALD RESOURCES NL",
+      "Ticker": "EMR AU",
+      "Identifier": "6107381",
       "Weight": "1.43%",
       "Market Value": "1,447,975.57",
-      "Shares Held": "313,893",
-      "Asset Category": ""
+      "Shares Held": "313,893.00",
+      "Asset Category": "Equity",
+      "Price": "4.612959097526865"
     },
     {
-      "Name": "PDI Gold Limited",
-      "Ticker": "PDI",
-      "Identifier": "",
+      "Name": "PDI GOLD LTD",
+      "Ticker": "PDI AU",
+      "Identifier": "B3N05H9",
       "Weight": "1.39%",
       "Market Value": "1,408,863.69",
-      "Shares Held": "438,686",
-      "Asset Category": ""
+      "Shares Held": "438,686.00",
+      "Asset Category": "Equity",
+      "Price": "3.211553799300638"
     },
     {
-      "Name": "Allied Gold Corporation",
-      "Ticker": "AAUC",
-      "Identifier": "",
+      "Name": "ALLIED GOLD CORP",
+      "Ticker": "AAUC CN",
+      "Identifier": "BS5YX69",
       "Weight": "1.32%",
-      "Market Value": "1,333,847.6",
-      "Shares Held": "62,403",
-      "Asset Category": ""
+      "Market Value": "1,333,847.60",
+      "Shares Held": "62,403.00",
+      "Asset Category": "Equity",
+      "Price": "21.37473518901335"
     },
     {
-      "Name": "Aura Minerals Inc",
+      "Name": "AURA MINERALS INC",
       "Ticker": "AUGO",
       "Identifier": "BJ1JSK4",
       "Weight": "1.25%",
       "Market Value": "1,263,917.68",
-      "Shares Held": "18,856",
-      "Asset Category": "Equity"
+      "Shares Held": "18,856.00",
+      "Asset Category": "Equity",
+      "Price": "67.03"
     },
     {
-      "Name": "Perpetua Resources Corp.",
-      "Ticker": "PPTA",
-      "Identifier": "",
+      "Name": "PERPETUA RESOURCES CORP",
+      "Ticker": "PPTA CN",
+      "Identifier": "BNNNK40",
       "Weight": "1.16%",
       "Market Value": "1,172,680.42",
-      "Shares Held": "69,585",
-      "Asset Category": ""
+      "Shares Held": "69,585.00",
+      "Asset Category": "Equity",
+      "Price": "16.85248861105123"
     },
     {
-      "Name": "Wanguo Gold Group Limited",
-      "Ticker": "3939",
-      "Identifier": "",
+      "Name": "WANGUO GOLD GROUP LTD",
+      "Ticker": "3939 HK",
+      "Identifier": "BV106D0",
       "Weight": "1.16%",
       "Market Value": "1,168,536.06",
-      "Shares Held": "727,300",
-      "Asset Category": ""
+      "Shares Held": "727,300.00",
+      "Asset Category": "Equity",
+      "Price": "1.606676832118796"
     },
     {
-      "Name": "NovaGold Corporation",
+      "Name": "NOVAGOLD CORP",
       "Ticker": "NG",
       "Identifier": "BVK3XG2",
       "Weight": "1.01%",
-      "Market Value": "1,018,716.3",
-      "Shares Held": "201,726",
-      "Asset Category": "Equity"
+      "Market Value": "1,018,716.30",
+      "Shares Held": "201,726.00",
+      "Asset Category": "Equity",
+      "Price": "5.05"
     },
     {
-      "Name": "Resolute Mining Limited",
-      "Ticker": "RSG",
-      "Identifier": "",
-      "Weight": "0.98%",
+      "Name": "RESOLUTE MINING LTD",
+      "Ticker": "RSG AU",
+      "Identifier": "6410636",
+      "Weight": "0.97%",
       "Market Value": "986,698.39",
-      "Shares Held": "1,241,476",
-      "Asset Category": ""
+      "Shares Held": "1,241,476.00",
+      "Asset Category": "Equity",
+      "Price": "0.7947784653106463"
     },
     {
-      "Name": "Hochschild Mining plc",
-      "Ticker": "HOC",
-      "Identifier": "",
+      "Name": "HOCHSCHILD MINING PLC",
+      "Ticker": "HOC LN",
+      "Identifier": "B1FW502",
       "Weight": "0.95%",
-      "Market Value": "963,330.44",
-      "Shares Held": "185,184",
-      "Asset Category": ""
+      "Market Value": "963,330.43",
+      "Shares Held": "185,184.00",
+      "Asset Category": "Equity",
+      "Price": "5.202017614912736"
     },
     {
-      "Name": "Bellevue Gold Limited",
-      "Ticker": "BGL",
-      "Identifier": "",
+      "Name": "BELLEVUE GOLD LTD",
+      "Ticker": "BGL AU",
+      "Identifier": "BFZ31P0",
       "Weight": "0.84%",
-      "Market Value": "849,281.3",
-      "Shares Held": "861,188",
-      "Asset Category": ""
+      "Market Value": "849,281.30",
+      "Shares Held": "861,188.00",
+      "Asset Category": "Equity",
+      "Price": "0.9861740990352862"
     },
     {
-      "Name": "Ora Banda Mining Ltd.",
-      "Ticker": "OBM",
-      "Identifier": "",
+      "Name": "ORA BANDA MINING LTD",
+      "Ticker": "OBM AU",
+      "Identifier": "BKDX544",
       "Weight": "0.78%",
       "Market Value": "791,494.25",
-      "Shares Held": "862,147",
-      "Asset Category": ""
+      "Shares Held": "862,147.00",
+      "Asset Category": "Equity",
+      "Price": "0.918050228093353"
     },
     {
-      "Name": "PT Merdeka Copper Gold Tbk",
-      "Ticker": "MDKA",
-      "Identifier": "",
+      "Name": "MERDEKA COPPER GOLD TBK PT",
+      "Ticker": "MDKA IJ",
+      "Identifier": "BZ0W5W7",
       "Weight": "0.78%",
       "Market Value": "790,544.73",
-      "Shares Held": "7,981,253",
-      "Asset Category": ""
+      "Shares Held": "7,981,253.00",
+      "Asset Category": "Equity",
+      "Price": "0.09905020301950082"
     },
     {
-      "Name": "Southern Cross Gold Consolidated Ltd.",
-      "Ticker": "SXGC",
-      "Identifier": "",
+      "Name": "SOUTHERN CROSS GOLD CONSOLID",
+      "Ticker": "SXGC CN",
+      "Identifier": "BTFK8C5",
       "Weight": "0.72%",
       "Market Value": "727,952.82",
-      "Shares Held": "128,896",
-      "Asset Category": ""
+      "Shares Held": "128,896.00",
+      "Asset Category": "Equity",
+      "Price": "5.647598218718967"
     },
     {
-      "Name": "PT ANTAM (Persero) Tbk",
-      "Ticker": "ANTM",
-      "Identifier": "",
+      "Name": "ANTAM PERSERO TBK PT",
+      "Ticker": "ANTM IJ",
+      "Identifier": "6053859",
       "Weight": "0.68%",
       "Market Value": "690,759.89",
-      "Shares Held": "5,030,534",
-      "Asset Category": ""
+      "Shares Held": "5,030,534.00",
+      "Asset Category": "Equity",
+      "Price": "0.1373134323314384"
     },
     {
-      "Name": "PT Bumi Resources Minerals Tbk Class A",
-      "Ticker": "BRMS",
-      "Identifier": "",
+      "Name": "BUMI RESOURCES MINERALS TBK",
+      "Ticker": "BRMS IJ",
+      "Identifier": "B3R5893",
       "Weight": "0.63%",
       "Market Value": "638,928.63",
-      "Shares Held": "50,742,500",
-      "Asset Category": ""
+      "Shares Held": "50,742,500.00",
+      "Asset Category": "Equity",
+      "Price": "0.01259158752525004"
     },
     {
-      "Name": "DRDGOLD Ltd.",
-      "Ticker": "DRD",
-      "Identifier": "",
+      "Name": "DRDGOLD LTD",
+      "Ticker": "DRD SJ",
+      "Identifier": "6267780",
       "Weight": "0.57%",
       "Market Value": "576,852.53",
-      "Shares Held": "258,962",
-      "Asset Category": ""
+      "Shares Held": "258,962.00",
+      "Asset Category": "Equity",
+      "Price": "2.227556668545964"
     },
     {
-      "Name": "Catalyst Metals Limited",
-      "Ticker": "CYL",
-      "Identifier": "",
+      "Name": "CATALYST METALS LTD",
+      "Ticker": "CYL AU",
+      "Identifier": "B17P5V0",
       "Weight": "0.45%",
       "Market Value": "451,273.36",
-      "Shares Held": "145,513",
-      "Asset Category": ""
+      "Shares Held": "145,513.00",
+      "Asset Category": "Equity",
+      "Price": "3.101258031928419"
     },
     {
-      "Name": "McEwen Inc.",
+      "Name": "MCEWEN INC",
       "Ticker": "MUX",
       "Identifier": "BQGD8H7",
       "Weight": "0.32%",
-      "Market Value": "320,142.6",
-      "Shares Held": "30,665",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "U.S. Dollar",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.12%",
-      "Market Value": "123,096.76",
-      "Shares Held": "123,096.76",
-      "Asset Category": ""
+      "Market Value": "320,142.60",
+      "Shares Held": "30,665.00",
+      "Asset Category": "Equity",
+      "Price": "10.44"
     }
   ]
 }

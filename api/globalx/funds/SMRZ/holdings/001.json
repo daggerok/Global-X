@@ -2,7 +2,7 @@
   "ticker": "SMRZ",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 14,
+  "totalRows": 20,
   "headers": [
     "Name",
     "Ticker",
@@ -14,130 +14,204 @@
   ],
   "rows": [
     {
-      "Name": "Terrestrial Energy Inc.",
-      "Ticker": "IMSR",
-      "Identifier": "BVK6BG7",
-      "Weight": "20.80%",
-      "Market Value": "592,537.8",
-      "Shares Held": "207,908",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "X-Energy, Inc. Class A",
-      "Ticker": "XE",
-      "Identifier": "BW0TQY6",
-      "Weight": "17.69%",
-      "Market Value": "503,823.32",
-      "Shares Held": "50,332",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "U.S. Dollar",
+      "Name": "OTHER PAYABLE & RECEIVABLES",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "17.65%",
+      "Weight": "-0.14%",
+      "Market Value": "-3,993.16",
+      "Shares Held": "-3,993.16",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "TRS SMR 5/19/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-7.81%",
+      "Market Value": "-222,150.00",
+      "Shares Held": "-222,150.00",
+      "Asset Category": "Equity",
+      "Price": "1.0"
+    },
+    {
+      "Name": "TRS XE 5/22/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-8.16%",
+      "Market Value": "-232,135.00",
+      "Shares Held": "-232,135.00",
+      "Asset Category": "Equity",
+      "Price": "1.0"
+    },
+    {
+      "Name": "TRS OKLO 5/22/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-8.93%",
+      "Market Value": "-254,060.00",
+      "Shares Held": "-254,060.00",
+      "Asset Category": "Equity",
+      "Price": "1.0"
+    },
+    {
+      "Name": "TERRESTRIAL ENERGY INC",
+      "Ticker": "IMSR",
+      "Identifier": "BVK6BG7",
+      "Weight": "20.83%",
+      "Market Value": "592,537.80",
+      "Shares Held": "207,908.00",
+      "Asset Category": "Equity",
+      "Price": "2.85"
+    },
+    {
+      "Name": "CASH",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "17.67%",
       "Market Value": "502,681.39",
       "Shares Held": "502,681.39",
-      "Asset Category": ""
+      "Asset Category": "Cash",
+      "Price": "1.0"
     },
     {
-      "Name": "Oklo Inc. Class A",
-      "Ticker": "OKLO",
-      "Identifier": "BMD78K7",
-      "Weight": "16.37%",
-      "Market Value": "466,370.56",
-      "Shares Held": "22,772",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Nano Nuclear Energy Inc.",
+      "Name": "NANO NUCLEAR ENERGY INC",
       "Ticker": "NNE",
       "Identifier": "BPDH477",
-      "Weight": "13.16%",
+      "Weight": "13.18%",
       "Market Value": "374,852.32",
-      "Shares Held": "48,556",
-      "Asset Category": "Equity"
+      "Shares Held": "48,556.00",
+      "Asset Category": "Equity",
+      "Price": "7.72"
     },
     {
-      "Name": "NuScale Power Corporation Class A",
+      "Name": "TRS XE 5/22/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "9.32%",
+      "Market Value": "265,265.00",
+      "Shares Held": "26,500.00",
+      "Asset Category": "Equity",
+      "Price": "10.01"
+    },
+    {
+      "Name": "TRS OKLO 5/22/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "9.14%",
+      "Market Value": "260,096.00",
+      "Shares Held": "12,700.00",
+      "Asset Category": "Equity",
+      "Price": "20.48"
+    },
+    {
+      "Name": "X-ENERGY INC",
+      "Ticker": "XE",
+      "Identifier": "BW0TQY6",
+      "Weight": "8.39%",
+      "Market Value": "238,558.32",
+      "Shares Held": "23,832.00",
+      "Asset Category": "Equity",
+      "Price": "10.01"
+    },
+    {
+      "Name": "OKLO INC",
+      "Ticker": "OKLO",
+      "Identifier": "BMD78K7",
+      "Weight": "7.25%",
+      "Market Value": "206,274.56",
+      "Shares Held": "10,072.00",
+      "Asset Category": "Equity",
+      "Price": "20.48"
+    },
+    {
+      "Name": "B 03/04/27",
+      "Ticker": "-",
+      "Identifier": "BNGH511",
+      "Weight": "6.97%",
+      "Market Value": "198,335.56",
+      "Shares Held": "200,000.00",
+      "Asset Category": "Equity",
+      "Price": "0.9916777999999999"
+    },
+    {
+      "Name": "TRS SMR 5/19/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "6.54%",
+      "Market Value": "185,900.00",
+      "Shares Held": "65,000.00",
+      "Asset Category": "Equity",
+      "Price": "2.86"
+    },
+    {
+      "Name": "NUSCALE POWER CORP",
       "Ticker": "SMR",
       "Identifier": "BNXK803",
-      "Weight": "12.50%",
-      "Market Value": "356,184.4",
-      "Shares Held": "124,540",
-      "Asset Category": "Equity"
+      "Weight": "5.99%",
+      "Market Value": "170,284.40",
+      "Shares Held": "59,540.00",
+      "Asset Category": "Equity",
+      "Price": "2.86"
     },
     {
-      "Name": "United States Treasury Bills 0.0% 04-MAR-2027",
-      "Ticker": "US912797WD51",
-      "Identifier": "",
-      "Weight": "6.96%",
-      "Market Value": "198,335.56",
-      "Shares Held": "200,000",
-      "Asset Category": ""
-    },
-    {
-      "Name": "GE Vernova Inc.",
+      "Name": "GE VERNOVA INC",
       "Ticker": "GEV",
       "Identifier": "BP6H4Y1",
       "Weight": "5.81%",
       "Market Value": "165,398.31",
-      "Shares Held": "203",
-      "Asset Category": "Equity"
+      "Shares Held": "203.00",
+      "Asset Category": "Equity",
+      "Price": "814.77"
     },
     {
-      "Name": "Doosan Enerbility Co., Ltd.",
-      "Ticker": "034020",
-      "Identifier": "",
+      "Name": "DOOSAN ENERBILITY CO LTD",
+      "Ticker": "034020 KS",
+      "Identifier": "6294670",
       "Weight": "4.15%",
       "Market Value": "118,097.56",
-      "Shares Held": "2,829",
-      "Asset Category": ""
+      "Shares Held": "2,829.00",
+      "Asset Category": "Equity",
+      "Price": "41.74533757511488"
     },
     {
-      "Name": "BWX Technologies, Inc.",
+      "Name": "BWX TECHNOLOGIES INC",
       "Ticker": "BWXT",
       "Identifier": "BZ0W624",
       "Weight": "3.46%",
-      "Market Value": "98,486.1",
-      "Shares Held": "697",
-      "Asset Category": "Equity"
+      "Market Value": "98,486.10",
+      "Shares Held": "697.00",
+      "Asset Category": "Equity",
+      "Price": "141.3"
     },
     {
-      "Name": "KEPCO Engineering & Construction Co., Inc.",
-      "Ticker": "052690",
-      "Identifier": "",
+      "Name": "KEPCO ENGINEERING & CONSTRUC",
+      "Ticker": "052690 KS",
+      "Identifier": "B4LW1M1",
       "Weight": "2.72%",
       "Market Value": "77,408.85",
-      "Shares Held": "1,234",
-      "Asset Category": ""
+      "Shares Held": "1,234.00",
+      "Asset Category": "Equity",
+      "Price": "62.73002431118315"
     },
     {
-      "Name": "Centrus Energy Corp. Class A",
+      "Name": "CENTRUS ENERGY CORP-CLASS A",
       "Ticker": "LEU",
       "Identifier": "BQXKDH6",
       "Weight": "1.87%",
-      "Market Value": "53,258.3",
-      "Shares Held": "670",
-      "Asset Category": "Equity"
+      "Market Value": "53,258.30",
+      "Shares Held": "670.00",
+      "Asset Category": "Equity",
+      "Price": "79.49000000000001"
     },
     {
-      "Name": "Standard Nuclear, Inc. Class A",
+      "Name": "STANDARD NUCLEAR INC-A",
       "Ticker": "STDN",
       "Identifier": "BRCDPZ5",
-      "Weight": "1.74%",
+      "Weight": "1.75%",
       "Market Value": "49,702.84",
-      "Shares Held": "6,364",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "DERIVATIVE SECURITIES (OTHER)",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-24.86%",
-      "Market Value": "-708,345",
-      "Shares Held": "-708,345",
-      "Asset Category": ""
+      "Shares Held": "6,364.00",
+      "Asset Category": "Equity",
+      "Price": "7.81"
     }
   ]
 }

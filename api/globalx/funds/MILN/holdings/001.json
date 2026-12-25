@@ -2,7 +2,7 @@
   "ticker": "MILN",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 81,
+  "totalRows": 82,
   "headers": [
     "Name",
     "Ticker",
@@ -14,733 +14,824 @@
   ],
   "rows": [
     {
-      "Name": "Airbnb, Inc. Class A",
-      "Ticker": "ABNB",
-      "Identifier": "BMGYYH4",
-      "Weight": "4.13%",
-      "Market Value": "3,662,085.6",
-      "Shares Held": "19,946",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Walt Disney Company",
-      "Ticker": "DIS",
-      "Identifier": "2270726",
-      "Weight": "3.93%",
-      "Market Value": "3,483,611.04",
-      "Shares Held": "25,816",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Apple Inc.",
-      "Ticker": "AAPL",
-      "Identifier": "2046251",
-      "Weight": "3.81%",
-      "Market Value": "3,379,099.24",
-      "Shares Held": "9,868",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Spotify Technology SA",
-      "Ticker": "SPOT",
-      "Identifier": "BFZ1K46",
-      "Weight": "3.66%",
-      "Market Value": "3,244,458.3",
-      "Shares Held": "5,295",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Carvana Co. Class A",
-      "Ticker": "CVNA",
-      "Identifier": "BYQHPG3",
-      "Weight": "3.62%",
-      "Market Value": "3,210,787.49",
-      "Shares Held": "39,401",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Amazon.com, Inc.",
-      "Ticker": "AMZN",
-      "Identifier": "2000019",
-      "Weight": "3.39%",
-      "Market Value": "3,005,913.24",
-      "Shares Held": "11,001",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Meta Platforms Inc Class A",
-      "Ticker": "META",
-      "Identifier": "B7TL820",
-      "Weight": "3.37%",
-      "Market Value": "2,990,981.12",
-      "Shares Held": "4,096",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "DoorDash, Inc. Class A",
-      "Ticker": "DASH",
-      "Identifier": "BN13P03",
-      "Weight": "3.28%",
-      "Market Value": "2,909,232.72",
-      "Shares Held": "16,668",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Starbucks Corporation",
-      "Ticker": "SBUX",
-      "Identifier": "2842255",
-      "Weight": "3.16%",
-      "Market Value": "2,801,637.4",
-      "Shares Held": "26,581",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Chipotle Mexican Grill, Inc.",
-      "Ticker": "CMG",
-      "Identifier": "B0X7DZ3",
-      "Weight": "3.14%",
-      "Market Value": "2,786,889.6",
-      "Shares Held": "75,240",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Vivmark Residential",
-      "Ticker": "VMRK",
-      "Identifier": "2319157",
-      "Weight": "3.07%",
-      "Market Value": "2,722,397.76",
-      "Shares Held": "40,296",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "PayPal Holdings, Inc.",
-      "Ticker": "PYPL",
-      "Identifier": "BYW36M8",
-      "Weight": "3.04%",
-      "Market Value": "2,699,189.22",
-      "Shares Held": "47,841",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Costco Wholesale Corporation",
-      "Ticker": "COST",
-      "Identifier": "2701271",
-      "Weight": "2.94%",
-      "Market Value": "2,611,192.15",
-      "Shares Held": "2,495",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Home Depot, Inc.",
-      "Ticker": "HD",
-      "Identifier": "2434209",
-      "Weight": "2.83%",
-      "Market Value": "2,514,076.26",
-      "Shares Held": "7,586",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Alphabet Inc. Class A",
-      "Ticker": "GOOGL",
-      "Identifier": "BYVY8G0",
-      "Weight": "2.64%",
-      "Market Value": "2,343,723.16",
-      "Shares Held": "8,098",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Sea Limited Sponsored ADR Class A",
-      "Ticker": "SE",
-      "Identifier": "BYWD7L4",
-      "Weight": "2.59%",
-      "Market Value": "2,297,728.12",
-      "Shares Held": "30,146",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "eBay Inc.",
-      "Ticker": "EBAY",
-      "Identifier": "2293819",
-      "Weight": "2.58%",
-      "Market Value": "2,288,522.3",
-      "Shares Held": "23,281",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Lowe's Companies, Inc.",
-      "Ticker": "LOW",
-      "Identifier": "2536763",
-      "Weight": "2.56%",
-      "Market Value": "2,267,565.3",
-      "Shares Held": "10,395",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Booking Holdings Inc.",
-      "Ticker": "BKNG",
-      "Identifier": "BDRXDB4",
-      "Weight": "2.49%",
-      "Market Value": "2,206,148.58",
-      "Shares Held": "14,589",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Uber Technologies, Inc.",
-      "Ticker": "UBER",
-      "Identifier": "BK6N347",
-      "Weight": "2.48%",
-      "Market Value": "2,196,267.5",
-      "Shares Held": "35,875",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "TJX Companies Inc",
-      "Ticker": "TJX",
-      "Identifier": "2989301",
-      "Weight": "2.45%",
-      "Market Value": "2,169,687.04",
-      "Shares Held": "15,616",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Block, Inc. Class A",
-      "Ticker": "XYZ",
-      "Identifier": "BYNZGK1",
-      "Weight": "2.33%",
-      "Market Value": "2,069,600.44",
-      "Shares Held": "28,013",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Intuit Inc.",
-      "Ticker": "INTU",
-      "Identifier": "2459020",
-      "Weight": "2.24%",
-      "Market Value": "1,987,596",
-      "Shares Held": "7,124",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "NIKE, Inc. Class B",
-      "Ticker": "NKE",
-      "Identifier": "2640147",
-      "Weight": "2.18%",
-      "Market Value": "1,932,768.51",
-      "Shares Held": "58,551",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SharkNinja, Inc.",
-      "Ticker": "SN",
-      "Identifier": "BRS7681",
-      "Weight": "2.02%",
-      "Market Value": "1,795,804.4",
-      "Shares Held": "7,340",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Netflix, Inc.",
-      "Ticker": "NFLX",
-      "Identifier": "2857817",
-      "Weight": "1.84%",
-      "Market Value": "1,634,613.75",
-      "Shares Held": "25,245",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Expedia Group, Inc.",
-      "Ticker": "EXPE",
-      "Identifier": "B748CK2",
-      "Weight": "1.60%",
-      "Market Value": "1,417,359.48",
-      "Shares Held": "6,081",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Fiserv, Inc.",
-      "Ticker": "FISV",
-      "Identifier": "2342034",
-      "Weight": "1.58%",
-      "Market Value": "1,405,517.04",
-      "Shares Held": "27,788",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Williams-Sonoma, Inc.",
-      "Ticker": "WSM",
-      "Identifier": "2967589",
-      "Weight": "1.24%",
-      "Market Value": "1,097,165.28",
-      "Shares Held": "6,184",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SoFi Technologies Inc",
-      "Ticker": "SOFI",
-      "Identifier": "BM8J4C2",
-      "Weight": "0.99%",
-      "Market Value": "881,695.74",
-      "Shares Held": "66,268",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Invitation Homes, Inc.",
-      "Ticker": "INVH",
-      "Identifier": "BD81GW9",
-      "Weight": "0.99%",
-      "Market Value": "875,651.25",
-      "Shares Held": "31,555",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Maplebear Inc.",
-      "Ticker": "CART",
-      "Identifier": "BN4L6W3",
-      "Weight": "0.79%",
-      "Market Value": "700,383.73",
-      "Shares Held": "12,469",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "UDR, Inc.",
-      "Ticker": "UDR",
-      "Identifier": "2727910",
-      "Weight": "0.73%",
-      "Market Value": "645,717.82",
-      "Shares Held": "17,006",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Sweetgreen, Inc. Class A",
-      "Ticker": "SG",
-      "Identifier": "BMQ89L5",
-      "Weight": "0.65%",
-      "Market Value": "575,849.34",
-      "Shares Held": "45,921",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Wayfair, Inc. Class A",
-      "Ticker": "W",
-      "Identifier": "BQXZP64",
-      "Weight": "0.62%",
-      "Market Value": "550,165.68",
-      "Shares Held": "5,652",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "lululemon athletica inc.",
-      "Ticker": "LULU",
-      "Identifier": "B23FN39",
-      "Weight": "0.62%",
-      "Market Value": "548,188.74",
-      "Shares Held": "5,742",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Camden Property Trust",
-      "Ticker": "CPT",
-      "Identifier": "2166320",
-      "Weight": "0.60%",
-      "Market Value": "535,662.46",
-      "Shares Held": "5,347",
-      "Asset Category": "Fund"
-    },
-    {
-      "Name": "Life Time Group Holdings, Inc.",
-      "Ticker": "LTH",
-      "Identifier": "BPH0546",
-      "Weight": "0.57%",
-      "Market Value": "501,542.76",
-      "Shares Held": "11,498",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Cars.com Inc.",
-      "Ticker": "CARS",
-      "Identifier": "BYXHTC0",
-      "Weight": "0.54%",
-      "Market Value": "481,848",
-      "Shares Held": "28,344",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Celsius Holdings, Inc.",
-      "Ticker": "CELH",
-      "Identifier": "B19HX21",
-      "Weight": "0.53%",
-      "Market Value": "470,060.8",
-      "Shares Held": "13,354",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Abercrombie & Fitch Co. Class A",
-      "Ticker": "ANF",
-      "Identifier": "2004185",
-      "Weight": "0.53%",
-      "Market Value": "469,190.7",
-      "Shares Held": "2,490",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "CarMax, Inc.",
-      "Ticker": "KMX",
-      "Identifier": "2983563",
-      "Weight": "0.50%",
-      "Market Value": "440,399.26",
-      "Shares Held": "7,367",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Snap, Inc. Class A",
-      "Ticker": "SNAP",
-      "Identifier": "BD8DJ71",
-      "Weight": "0.49%",
-      "Market Value": "433,915.92",
-      "Shares Held": "74,556",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Dick's Sporting Goods, Inc.",
-      "Ticker": "DKS",
-      "Identifier": "2969637",
-      "Weight": "0.49%",
-      "Market Value": "432,360.18",
-      "Shares Held": "3,402",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Victoria's Secret & Company",
-      "Ticker": "VSXY",
-      "Identifier": "BNNTGH3",
-      "Weight": "0.44%",
-      "Market Value": "389,040.96",
-      "Shares Held": "5,016",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Grindr Inc.",
-      "Ticker": "GRND",
-      "Identifier": "BP4XXM2",
-      "Weight": "0.43%",
-      "Market Value": "383,990.56",
-      "Shares Held": "21,488",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Gap, Inc.",
-      "Ticker": "GAP",
-      "Identifier": "2360326",
-      "Weight": "0.42%",
-      "Market Value": "372,873.6",
-      "Shares Held": "19,360",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Etsy, Inc.",
-      "Ticker": "ETSY",
-      "Identifier": "BWTN5N1",
-      "Weight": "0.42%",
-      "Market Value": "372,124.41",
-      "Shares Held": "5,001",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "V.F. Corporation",
-      "Ticker": "VFC",
-      "Identifier": "2928683",
-      "Weight": "0.40%",
-      "Market Value": "358,232.22",
-      "Shares Held": "20,331",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Lyft, Inc. Class A",
-      "Ticker": "LYFT",
-      "Identifier": "BJT1RW7",
-      "Weight": "0.36%",
-      "Market Value": "322,701.6",
-      "Shares Held": "20,686",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "AutoNation, Inc.",
-      "Ticker": "AN",
-      "Identifier": "2732635",
-      "Weight": "0.36%",
-      "Market Value": "317,215.36",
-      "Shares Held": "1,804",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Peloton Interactive, Inc. Class A",
-      "Ticker": "PTON",
-      "Identifier": "BJ7WJS2",
-      "Weight": "0.35%",
-      "Market Value": "313,067.52",
-      "Shares Held": "54,352",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Urban Outfitters, Inc.",
-      "Ticker": "URBN",
-      "Identifier": "2933438",
-      "Weight": "0.34%",
-      "Market Value": "304,287.68",
-      "Shares Held": "4,448",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Columbia Sportswear Company",
-      "Ticker": "COLM",
-      "Identifier": "2229126",
-      "Weight": "0.33%",
-      "Market Value": "289,387.28",
-      "Shares Held": "4,382",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Natural Grocers by Vitamin Cottage, Inc.",
-      "Ticker": "NGVC",
-      "Identifier": "B82C9Z7",
-      "Weight": "0.31%",
-      "Market Value": "271,493.04",
-      "Shares Held": "9,624",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Graham Holdings Co. Class B",
-      "Ticker": "GHC",
-      "Identifier": "BGM1B98",
-      "Weight": "0.30%",
-      "Market Value": "266,269.5",
-      "Shares Held": "237",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Independence Realty Trust, Inc.",
-      "Ticker": "IRT",
-      "Identifier": "BCRYTK1",
-      "Weight": "0.30%",
-      "Market Value": "265,119.78",
-      "Shares Held": "16,801",
-      "Asset Category": "Fund"
-    },
-    {
-      "Name": "Happen, Inc.",
-      "Ticker": "HAPN",
-      "Identifier": "BK95GR4",
-      "Weight": "0.29%",
-      "Market Value": "259,838.25",
-      "Shares Held": "17,265",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Avis Budget Group, Inc.",
-      "Ticker": "CAR",
-      "Identifier": "B1CL8J2",
-      "Weight": "0.29%",
-      "Market Value": "259,120.35",
-      "Shares Held": "1,835",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Laureate Education, Inc.",
-      "Ticker": "LAUR",
-      "Identifier": "BYMYT66",
-      "Weight": "0.29%",
-      "Market Value": "259,036.12",
-      "Shares Held": "7,714",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Centerspace",
-      "Ticker": "CSR",
-      "Identifier": "BN47P80",
-      "Weight": "0.28%",
-      "Market Value": "247,541.25",
-      "Shares Held": "4,125",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Omada Health, Inc.",
-      "Ticker": "OMDA",
-      "Identifier": "BTNLPC9",
-      "Weight": "0.28%",
-      "Market Value": "246,424.38",
-      "Shares Held": "21,503",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "CarGurus, Inc. Class A",
-      "Ticker": "CARG",
-      "Identifier": "BF5D6S8",
-      "Weight": "0.27%",
-      "Market Value": "243,092.94",
-      "Shares Held": "7,489",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Sprouts Farmers Market, Inc.",
-      "Ticker": "SFM",
-      "Identifier": "BCGCR79",
-      "Weight": "0.27%",
-      "Market Value": "239,609.04",
-      "Shares Held": "4,906",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Carter's Incorporated",
-      "Ticker": "CRI",
-      "Identifier": "2980939",
-      "Weight": "0.26%",
-      "Market Value": "234,286.92",
-      "Shares Held": "7,002",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Stride, Inc.",
-      "Ticker": "LRN",
-      "Identifier": "BLD5321",
-      "Weight": "0.26%",
-      "Market Value": "234,181.14",
-      "Shares Held": "2,851",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Planet Fitness, Inc. Class A",
-      "Ticker": "PLNT",
-      "Identifier": "BYSFJV8",
-      "Weight": "0.26%",
-      "Market Value": "228,983.4",
-      "Shares Held": "4,140",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Nelnet, Inc. Class A",
-      "Ticker": "NNI",
-      "Identifier": "2196190",
-      "Weight": "0.25%",
-      "Market Value": "219,740.04",
-      "Shares Held": "1,924",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Perdoceo Education Corporation",
-      "Ticker": "PRDO",
-      "Identifier": "BKRQQR9",
-      "Weight": "0.23%",
-      "Market Value": "201,156.15",
-      "Shares Held": "7,197",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Universal Technical Institute, Inc.",
-      "Ticker": "UTI",
-      "Identifier": "2002543",
-      "Weight": "0.22%",
-      "Market Value": "192,608.13",
-      "Shares Held": "7,293",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SLM Corp",
-      "Ticker": "SLM",
-      "Identifier": "2101967",
-      "Weight": "0.21%",
-      "Market Value": "182,868.3",
-      "Shares Held": "12,015",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Coursera Inc",
-      "Ticker": "COUR",
-      "Identifier": "BNSNZL7",
-      "Weight": "0.21%",
-      "Market Value": "182,635.88",
-      "Shares Held": "46,004",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Yelp Inc.",
-      "Ticker": "YELP",
-      "Identifier": "B7KCD72",
-      "Weight": "0.20%",
-      "Market Value": "178,932",
-      "Shares Held": "10,075",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Capri Holdings Limited",
-      "Ticker": "CPRI",
-      "Identifier": "BJ1N1M9",
-      "Weight": "0.20%",
-      "Market Value": "178,866.24",
-      "Shares Held": "12,999",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Under Armour, Inc. Class A",
-      "Ticker": "UAA",
-      "Identifier": "B0PZN11",
-      "Weight": "0.20%",
-      "Market Value": "176,674.1",
-      "Shares Held": "41,087",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Hims & Hers Health, Inc. Class A",
-      "Ticker": "HIMS",
-      "Identifier": "BN46048",
-      "Weight": "0.20%",
-      "Market Value": "174,384.91",
-      "Shares Held": "13,043",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Zillow Group, Inc. Class A",
-      "Ticker": "ZG",
-      "Identifier": "BVYJBR3",
-      "Weight": "0.19%",
-      "Market Value": "172,547.58",
-      "Shares Held": "6,339",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Grand Canyon Education, Inc.",
-      "Ticker": "LOPE",
-      "Identifier": "B3F1XM1",
-      "Weight": "0.19%",
-      "Market Value": "171,246.96",
-      "Shares Held": "1,532",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "TripAdvisor, Inc.",
-      "Ticker": "TRIP",
-      "Identifier": "B6ZC3N6",
-      "Weight": "0.18%",
-      "Market Value": "163,007.94",
-      "Shares Held": "22,422",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Strategic Education, Inc.",
-      "Ticker": "STRA",
-      "Identifier": "BGGJFV8",
-      "Weight": "0.18%",
-      "Market Value": "158,445.09",
-      "Shares Held": "3,127",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "U.S. Dollar",
+      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.05%",
+      "Market Value": "47,474.89",
+      "Shares Held": "47,474.89",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "CASH",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "-0.01%",
       "Market Value": "-11,728.29",
       "Shares Held": "-11,728.29",
-      "Asset Category": ""
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "AIRBNB INC-CLASS A",
+      "Ticker": "ABNB",
+      "Identifier": "BMGYYH4",
+      "Weight": "4.13%",
+      "Market Value": "3,662,085.60",
+      "Shares Held": "19,946.00",
+      "Asset Category": "Equity",
+      "Price": "183.6"
+    },
+    {
+      "Name": "WALT DISNEY CO/THE",
+      "Ticker": "DIS",
+      "Identifier": "2270726",
+      "Weight": "3.93%",
+      "Market Value": "3,483,611.04",
+      "Shares Held": "25,816.00",
+      "Asset Category": "Equity",
+      "Price": "134.94"
+    },
+    {
+      "Name": "APPLE INC",
+      "Ticker": "AAPL",
+      "Identifier": "2046251",
+      "Weight": "3.81%",
+      "Market Value": "3,379,099.24",
+      "Shares Held": "9,868.00",
+      "Asset Category": "Equity",
+      "Price": "342.43"
+    },
+    {
+      "Name": "SPOTIFY TECHNOLOGY SA",
+      "Ticker": "SPOT",
+      "Identifier": "BFZ1K46",
+      "Weight": "3.66%",
+      "Market Value": "3,244,458.30",
+      "Shares Held": "5,295.00",
+      "Asset Category": "Equity",
+      "Price": "612.74"
+    },
+    {
+      "Name": "CARVANA CO",
+      "Ticker": "CVNA",
+      "Identifier": "BYQHPG3",
+      "Weight": "3.62%",
+      "Market Value": "3,210,787.49",
+      "Shares Held": "39,401.00",
+      "Asset Category": "Equity",
+      "Price": "81.49000000000001"
+    },
+    {
+      "Name": "AMAZON.COM INC",
+      "Ticker": "AMZN",
+      "Identifier": "2000019",
+      "Weight": "3.39%",
+      "Market Value": "3,005,913.24",
+      "Shares Held": "11,001.00",
+      "Asset Category": "Equity",
+      "Price": "273.24"
+    },
+    {
+      "Name": "META PLATFORMS INC",
+      "Ticker": "META",
+      "Identifier": "B7TL820",
+      "Weight": "3.37%",
+      "Market Value": "2,990,981.12",
+      "Shares Held": "4,096.00",
+      "Asset Category": "Equity",
+      "Price": "730.22"
+    },
+    {
+      "Name": "DOORDASH INC - A",
+      "Ticker": "DASH",
+      "Identifier": "BN13P03",
+      "Weight": "3.28%",
+      "Market Value": "2,909,232.72",
+      "Shares Held": "16,668.00",
+      "Asset Category": "Equity",
+      "Price": "174.54"
+    },
+    {
+      "Name": "STARBUCKS CORP",
+      "Ticker": "SBUX",
+      "Identifier": "2842255",
+      "Weight": "3.16%",
+      "Market Value": "2,801,637.40",
+      "Shares Held": "26,581.00",
+      "Asset Category": "Equity",
+      "Price": "105.4"
+    },
+    {
+      "Name": "CHIPOTLE MEXICAN GRILL INC",
+      "Ticker": "CMG",
+      "Identifier": "B0X7DZ3",
+      "Weight": "3.14%",
+      "Market Value": "2,786,889.60",
+      "Shares Held": "75,240.00",
+      "Asset Category": "Equity",
+      "Price": "37.04"
+    },
+    {
+      "Name": "VIVMARK RESIDENTIAL",
+      "Ticker": "VMRK",
+      "Identifier": "2319157",
+      "Weight": "3.07%",
+      "Market Value": "2,722,397.76",
+      "Shares Held": "40,296.00",
+      "Asset Category": "Equity",
+      "Price": "67.55999999999999"
+    },
+    {
+      "Name": "PAYPAL HOLDINGS INC",
+      "Ticker": "PYPL",
+      "Identifier": "BYW36M8",
+      "Weight": "3.04%",
+      "Market Value": "2,699,189.22",
+      "Shares Held": "47,841.00",
+      "Asset Category": "Equity",
+      "Price": "56.42"
+    },
+    {
+      "Name": "COSTCO WHOLESALE CORP",
+      "Ticker": "COST",
+      "Identifier": "2701271",
+      "Weight": "2.94%",
+      "Market Value": "2,611,192.15",
+      "Shares Held": "2,495.00",
+      "Asset Category": "Equity",
+      "Price": "1046.57"
+    },
+    {
+      "Name": "HOME DEPOT INC",
+      "Ticker": "HD",
+      "Identifier": "2434209",
+      "Weight": "2.83%",
+      "Market Value": "2,514,076.26",
+      "Shares Held": "7,586.00",
+      "Asset Category": "Equity",
+      "Price": "331.41"
+    },
+    {
+      "Name": "ALPHABET INC-CL A",
+      "Ticker": "GOOGL",
+      "Identifier": "BYVY8G0",
+      "Weight": "2.64%",
+      "Market Value": "2,343,723.16",
+      "Shares Held": "8,098.00",
+      "Asset Category": "Equity",
+      "Price": "289.42"
+    },
+    {
+      "Name": "SEA LTD-ADR",
+      "Ticker": "SE",
+      "Identifier": "BYWD7L4",
+      "Weight": "2.59%",
+      "Market Value": "2,297,728.12",
+      "Shares Held": "30,146.00",
+      "Asset Category": "Equity",
+      "Price": "76.22"
+    },
+    {
+      "Name": "EBAY INC",
+      "Ticker": "EBAY",
+      "Identifier": "2293819",
+      "Weight": "2.58%",
+      "Market Value": "2,288,522.30",
+      "Shares Held": "23,281.00",
+      "Asset Category": "Equity",
+      "Price": "98.3"
+    },
+    {
+      "Name": "LOWE'S COS INC",
+      "Ticker": "LOW",
+      "Identifier": "2536763",
+      "Weight": "2.56%",
+      "Market Value": "2,267,565.30",
+      "Shares Held": "10,395.00",
+      "Asset Category": "Equity",
+      "Price": "218.14"
+    },
+    {
+      "Name": "BOOKING HOLDINGS INC",
+      "Ticker": "BKNG",
+      "Identifier": "BDRXDB4",
+      "Weight": "2.49%",
+      "Market Value": "2,206,148.58",
+      "Shares Held": "14,589.00",
+      "Asset Category": "Equity",
+      "Price": "151.22"
+    },
+    {
+      "Name": "UBER TECHNOLOGIES INC",
+      "Ticker": "UBER",
+      "Identifier": "BK6N347",
+      "Weight": "2.48%",
+      "Market Value": "2,196,267.50",
+      "Shares Held": "35,875.00",
+      "Asset Category": "Equity",
+      "Price": "61.22"
+    },
+    {
+      "Name": "TJX COMPANIES INC",
+      "Ticker": "TJX",
+      "Identifier": "2989301",
+      "Weight": "2.44%",
+      "Market Value": "2,169,687.04",
+      "Shares Held": "15,616.00",
+      "Asset Category": "Equity",
+      "Price": "138.94"
+    },
+    {
+      "Name": "BLOCK INC",
+      "Ticker": "XYZ",
+      "Identifier": "BYNZGK1",
+      "Weight": "2.33%",
+      "Market Value": "2,069,600.44",
+      "Shares Held": "28,013.00",
+      "Asset Category": "Equity",
+      "Price": "73.88"
+    },
+    {
+      "Name": "INTUIT INC",
+      "Ticker": "INTU",
+      "Identifier": "2459020",
+      "Weight": "2.24%",
+      "Market Value": "1,987,596.00",
+      "Shares Held": "7,124.00",
+      "Asset Category": "Equity",
+      "Price": "279.0"
+    },
+    {
+      "Name": "NIKE INC -CL B",
+      "Ticker": "NKE",
+      "Identifier": "2640147",
+      "Weight": "2.18%",
+      "Market Value": "1,932,768.51",
+      "Shares Held": "58,551.00",
+      "Asset Category": "Equity",
+      "Price": "33.01"
+    },
+    {
+      "Name": "SHARKNINJA INC",
+      "Ticker": "SN",
+      "Identifier": "BRS7681",
+      "Weight": "2.02%",
+      "Market Value": "1,795,804.40",
+      "Shares Held": "7,340.00",
+      "Asset Category": "Equity",
+      "Price": "244.66"
+    },
+    {
+      "Name": "NETFLIX INC",
+      "Ticker": "NFLX",
+      "Identifier": "2857817",
+      "Weight": "1.84%",
+      "Market Value": "1,634,613.75",
+      "Shares Held": "25,245.00",
+      "Asset Category": "Equity",
+      "Price": "64.75"
+    },
+    {
+      "Name": "EXPEDIA GROUP INC",
+      "Ticker": "EXPE",
+      "Identifier": "B748CK2",
+      "Weight": "1.60%",
+      "Market Value": "1,417,359.48",
+      "Shares Held": "6,081.00",
+      "Asset Category": "Equity",
+      "Price": "233.08"
+    },
+    {
+      "Name": "FISERV INC",
+      "Ticker": "FISV",
+      "Identifier": "2342034",
+      "Weight": "1.58%",
+      "Market Value": "1,405,517.04",
+      "Shares Held": "27,788.00",
+      "Asset Category": "Equity",
+      "Price": "50.58"
+    },
+    {
+      "Name": "WILLIAMS-SONOMA INC",
+      "Ticker": "WSM",
+      "Identifier": "2967589",
+      "Weight": "1.24%",
+      "Market Value": "1,097,165.28",
+      "Shares Held": "6,184.00",
+      "Asset Category": "Equity",
+      "Price": "177.42"
+    },
+    {
+      "Name": "SOFI TECHNOLOGIES INC",
+      "Ticker": "SOFI",
+      "Identifier": "BM8J4C2",
+      "Weight": "0.99%",
+      "Market Value": "881,695.74",
+      "Shares Held": "66,268.00",
+      "Asset Category": "Equity",
+      "Price": "13.305"
+    },
+    {
+      "Name": "INVITATION HOMES INC",
+      "Ticker": "INVH",
+      "Identifier": "BD81GW9",
+      "Weight": "0.99%",
+      "Market Value": "875,651.25",
+      "Shares Held": "31,555.00",
+      "Asset Category": "Equity",
+      "Price": "27.75"
+    },
+    {
+      "Name": "MAPLEBEAR INC",
+      "Ticker": "CART",
+      "Identifier": "BN4L6W3",
+      "Weight": "0.79%",
+      "Market Value": "700,383.73",
+      "Shares Held": "12,469.00",
+      "Asset Category": "Equity",
+      "Price": "56.17"
+    },
+    {
+      "Name": "UDR INC",
+      "Ticker": "UDR",
+      "Identifier": "2727910",
+      "Weight": "0.73%",
+      "Market Value": "645,717.82",
+      "Shares Held": "17,006.00",
+      "Asset Category": "Equity",
+      "Price": "37.97"
+    },
+    {
+      "Name": "SWEETGREEN INC - CLASS A",
+      "Ticker": "SG",
+      "Identifier": "BMQ89L5",
+      "Weight": "0.65%",
+      "Market Value": "575,849.34",
+      "Shares Held": "45,921.00",
+      "Asset Category": "Equity",
+      "Price": "12.54"
+    },
+    {
+      "Name": "WAYFAIR INC- CLASS A",
+      "Ticker": "W",
+      "Identifier": "BQXZP64",
+      "Weight": "0.62%",
+      "Market Value": "550,165.68",
+      "Shares Held": "5,652.00",
+      "Asset Category": "Equity",
+      "Price": "97.34"
+    },
+    {
+      "Name": "LULULEMON ATHLETICA INC",
+      "Ticker": "LULU",
+      "Identifier": "B23FN39",
+      "Weight": "0.62%",
+      "Market Value": "548,188.74",
+      "Shares Held": "5,742.00",
+      "Asset Category": "Equity",
+      "Price": "95.47"
+    },
+    {
+      "Name": "CAMDEN PROPERTY TRUST",
+      "Ticker": "CPT",
+      "Identifier": "2166320",
+      "Weight": "0.60%",
+      "Market Value": "535,662.46",
+      "Shares Held": "5,347.00",
+      "Asset Category": "Fund",
+      "Price": "100.18"
+    },
+    {
+      "Name": "LIFE TIME GROUP HOLDINGS INC",
+      "Ticker": "LTH",
+      "Identifier": "BPH0546",
+      "Weight": "0.56%",
+      "Market Value": "501,542.76",
+      "Shares Held": "11,498.00",
+      "Asset Category": "Equity",
+      "Price": "43.62"
+    },
+    {
+      "Name": "CARS.COM INC",
+      "Ticker": "CARS",
+      "Identifier": "BYXHTC0",
+      "Weight": "0.54%",
+      "Market Value": "481,848.00",
+      "Shares Held": "28,344.00",
+      "Asset Category": "Equity",
+      "Price": "17.0"
+    },
+    {
+      "Name": "CELSIUS HOLDINGS INC",
+      "Ticker": "CELH",
+      "Identifier": "B19HX21",
+      "Weight": "0.53%",
+      "Market Value": "470,060.80",
+      "Shares Held": "13,354.00",
+      "Asset Category": "Equity",
+      "Price": "35.2"
+    },
+    {
+      "Name": "ABERCROMBIE & FITCH CO-CL A",
+      "Ticker": "ANF",
+      "Identifier": "2004185",
+      "Weight": "0.53%",
+      "Market Value": "469,190.70",
+      "Shares Held": "2,490.00",
+      "Asset Category": "Equity",
+      "Price": "188.43"
+    },
+    {
+      "Name": "CARMAX INC",
+      "Ticker": "KMX",
+      "Identifier": "2983563",
+      "Weight": "0.50%",
+      "Market Value": "440,399.26",
+      "Shares Held": "7,367.00",
+      "Asset Category": "Equity",
+      "Price": "59.78"
+    },
+    {
+      "Name": "SNAP INC - A",
+      "Ticker": "SNAP",
+      "Identifier": "BD8DJ71",
+      "Weight": "0.49%",
+      "Market Value": "433,915.92",
+      "Shares Held": "74,556.00",
+      "Asset Category": "Equity",
+      "Price": "5.819999999999999"
+    },
+    {
+      "Name": "DICK'S SPORTING GOODS INC",
+      "Ticker": "DKS",
+      "Identifier": "2969637",
+      "Weight": "0.49%",
+      "Market Value": "432,360.18",
+      "Shares Held": "3,402.00",
+      "Asset Category": "Equity",
+      "Price": "127.09"
+    },
+    {
+      "Name": "VICTORIA'S SECRET & CO",
+      "Ticker": "VSXY",
+      "Identifier": "BNNTGH3",
+      "Weight": "0.44%",
+      "Market Value": "389,040.96",
+      "Shares Held": "5,016.00",
+      "Asset Category": "Equity",
+      "Price": "77.56"
+    },
+    {
+      "Name": "GRINDR INC",
+      "Ticker": "GRND",
+      "Identifier": "BP4XXM2",
+      "Weight": "0.43%",
+      "Market Value": "383,990.56",
+      "Shares Held": "21,488.00",
+      "Asset Category": "Equity",
+      "Price": "17.87"
+    },
+    {
+      "Name": "GAP INC/THE",
+      "Ticker": "GAP",
+      "Identifier": "2360326",
+      "Weight": "0.42%",
+      "Market Value": "372,873.60",
+      "Shares Held": "19,360.00",
+      "Asset Category": "Equity",
+      "Price": "19.26"
+    },
+    {
+      "Name": "ETSY INC",
+      "Ticker": "ETSY",
+      "Identifier": "BWTN5N1",
+      "Weight": "0.42%",
+      "Market Value": "372,124.41",
+      "Shares Held": "5,001.00",
+      "Asset Category": "Equity",
+      "Price": "74.41"
+    },
+    {
+      "Name": "VF CORP",
+      "Ticker": "VFC",
+      "Identifier": "2928683",
+      "Weight": "0.40%",
+      "Market Value": "358,232.22",
+      "Shares Held": "20,331.00",
+      "Asset Category": "Equity",
+      "Price": "17.62"
+    },
+    {
+      "Name": "LYFT INC-A",
+      "Ticker": "LYFT",
+      "Identifier": "BJT1RW7",
+      "Weight": "0.36%",
+      "Market Value": "322,701.60",
+      "Shares Held": "20,686.00",
+      "Asset Category": "Equity",
+      "Price": "15.6"
+    },
+    {
+      "Name": "AUTONATION INC",
+      "Ticker": "AN",
+      "Identifier": "2732635",
+      "Weight": "0.36%",
+      "Market Value": "317,215.36",
+      "Shares Held": "1,804.00",
+      "Asset Category": "Equity",
+      "Price": "175.84"
+    },
+    {
+      "Name": "PELOTON INTERACTIVE INC-A",
+      "Ticker": "PTON",
+      "Identifier": "BJ7WJS2",
+      "Weight": "0.35%",
+      "Market Value": "313,067.52",
+      "Shares Held": "54,352.00",
+      "Asset Category": "Equity",
+      "Price": "5.760000000000001"
+    },
+    {
+      "Name": "URBAN OUTFITTERS INC",
+      "Ticker": "URBN",
+      "Identifier": "2933438",
+      "Weight": "0.34%",
+      "Market Value": "304,287.68",
+      "Shares Held": "4,448.00",
+      "Asset Category": "Equity",
+      "Price": "68.41"
+    },
+    {
+      "Name": "COLUMBIA SPORTSWEAR CO",
+      "Ticker": "COLM",
+      "Identifier": "2229126",
+      "Weight": "0.33%",
+      "Market Value": "289,387.28",
+      "Shares Held": "4,382.00",
+      "Asset Category": "Equity",
+      "Price": "66.04"
+    },
+    {
+      "Name": "NATURAL GROCERS BY VITAMIN C",
+      "Ticker": "NGVC",
+      "Identifier": "B82C9Z7",
+      "Weight": "0.31%",
+      "Market Value": "271,493.04",
+      "Shares Held": "9,624.00",
+      "Asset Category": "Equity",
+      "Price": "28.21"
+    },
+    {
+      "Name": "GRAHAM HOLDINGS CO-CLASS B",
+      "Ticker": "GHC",
+      "Identifier": "BGM1B98",
+      "Weight": "0.30%",
+      "Market Value": "266,269.50",
+      "Shares Held": "237.00",
+      "Asset Category": "Equity",
+      "Price": "1123.5"
+    },
+    {
+      "Name": "INDEPENDENCE REALTY TRUST IN",
+      "Ticker": "IRT",
+      "Identifier": "BCRYTK1",
+      "Weight": "0.30%",
+      "Market Value": "265,119.78",
+      "Shares Held": "16,801.00",
+      "Asset Category": "Fund",
+      "Price": "15.78"
+    },
+    {
+      "Name": "HAPPEN INC",
+      "Ticker": "HAPN",
+      "Identifier": "BK95GR4",
+      "Weight": "0.29%",
+      "Market Value": "259,838.25",
+      "Shares Held": "17,265.00",
+      "Asset Category": "Equity",
+      "Price": "15.05"
+    },
+    {
+      "Name": "AVIS BUDGET GROUP INC",
+      "Ticker": "CAR",
+      "Identifier": "B1CL8J2",
+      "Weight": "0.29%",
+      "Market Value": "259,120.35",
+      "Shares Held": "1,835.00",
+      "Asset Category": "Equity",
+      "Price": "141.21"
+    },
+    {
+      "Name": "LAUREATE EDUCATION INC",
+      "Ticker": "LAUR",
+      "Identifier": "BYMYT66",
+      "Weight": "0.29%",
+      "Market Value": "259,036.12",
+      "Shares Held": "7,714.00",
+      "Asset Category": "Equity",
+      "Price": "33.58"
+    },
+    {
+      "Name": "CENTERSPACE",
+      "Ticker": "CSR",
+      "Identifier": "BN47P80",
+      "Weight": "0.28%",
+      "Market Value": "247,541.25",
+      "Shares Held": "4,125.00",
+      "Asset Category": "Equity",
+      "Price": "60.01"
+    },
+    {
+      "Name": "OMADA HEALTH INC",
+      "Ticker": "OMDA",
+      "Identifier": "BTNLPC9",
+      "Weight": "0.28%",
+      "Market Value": "246,424.38",
+      "Shares Held": "21,503.00",
+      "Asset Category": "Equity",
+      "Price": "11.46"
+    },
+    {
+      "Name": "CARGURUS INC",
+      "Ticker": "CARG",
+      "Identifier": "BF5D6S8",
+      "Weight": "0.27%",
+      "Market Value": "243,092.94",
+      "Shares Held": "7,489.00",
+      "Asset Category": "Equity",
+      "Price": "32.46"
+    },
+    {
+      "Name": "SPROUTS FARMERS MARKET INC",
+      "Ticker": "SFM",
+      "Identifier": "BCGCR79",
+      "Weight": "0.27%",
+      "Market Value": "239,609.04",
+      "Shares Held": "4,906.00",
+      "Asset Category": "Equity",
+      "Price": "48.84"
+    },
+    {
+      "Name": "CARTER'S INC",
+      "Ticker": "CRI",
+      "Identifier": "2980939",
+      "Weight": "0.26%",
+      "Market Value": "234,286.92",
+      "Shares Held": "7,002.00",
+      "Asset Category": "Equity",
+      "Price": "33.46"
+    },
+    {
+      "Name": "STRIDE INC",
+      "Ticker": "LRN",
+      "Identifier": "BLD5321",
+      "Weight": "0.26%",
+      "Market Value": "234,181.14",
+      "Shares Held": "2,851.00",
+      "Asset Category": "Equity",
+      "Price": "82.14"
+    },
+    {
+      "Name": "PLANET FITNESS INC - CL A",
+      "Ticker": "PLNT",
+      "Identifier": "BYSFJV8",
+      "Weight": "0.26%",
+      "Market Value": "228,983.40",
+      "Shares Held": "4,140.00",
+      "Asset Category": "Equity",
+      "Price": "55.31"
+    },
+    {
+      "Name": "NELNET INC-CL A",
+      "Ticker": "NNI",
+      "Identifier": "2196190",
+      "Weight": "0.25%",
+      "Market Value": "219,740.04",
+      "Shares Held": "1,924.00",
+      "Asset Category": "Equity",
+      "Price": "114.21"
+    },
+    {
+      "Name": "PERDOCEO EDUCATION CORP",
+      "Ticker": "PRDO",
+      "Identifier": "BKRQQR9",
+      "Weight": "0.23%",
+      "Market Value": "201,156.15",
+      "Shares Held": "7,197.00",
+      "Asset Category": "Equity",
+      "Price": "27.95"
+    },
+    {
+      "Name": "UNIVERSAL TECHNICAL INSTITUT",
+      "Ticker": "UTI",
+      "Identifier": "2002543",
+      "Weight": "0.22%",
+      "Market Value": "192,608.13",
+      "Shares Held": "7,293.00",
+      "Asset Category": "Equity",
+      "Price": "26.41"
+    },
+    {
+      "Name": "SLM CORP",
+      "Ticker": "SLM",
+      "Identifier": "2101967",
+      "Weight": "0.21%",
+      "Market Value": "182,868.30",
+      "Shares Held": "12,015.00",
+      "Asset Category": "Equity",
+      "Price": "15.22"
+    },
+    {
+      "Name": "COURSERA INC",
+      "Ticker": "COUR",
+      "Identifier": "BNSNZL7",
+      "Weight": "0.21%",
+      "Market Value": "182,635.88",
+      "Shares Held": "46,004.00",
+      "Asset Category": "Equity",
+      "Price": "3.97"
+    },
+    {
+      "Name": "YELP INC",
+      "Ticker": "YELP",
+      "Identifier": "B7KCD72",
+      "Weight": "0.20%",
+      "Market Value": "178,932.00",
+      "Shares Held": "10,075.00",
+      "Asset Category": "Equity",
+      "Price": "17.76"
+    },
+    {
+      "Name": "CAPRI HOLDINGS LTD",
+      "Ticker": "CPRI",
+      "Identifier": "BJ1N1M9",
+      "Weight": "0.20%",
+      "Market Value": "178,866.24",
+      "Shares Held": "12,999.00",
+      "Asset Category": "Equity",
+      "Price": "13.76"
+    },
+    {
+      "Name": "UNDER ARMOUR INC-CLASS A",
+      "Ticker": "UAA",
+      "Identifier": "B0PZN11",
+      "Weight": "0.20%",
+      "Market Value": "176,674.10",
+      "Shares Held": "41,087.00",
+      "Asset Category": "Equity",
+      "Price": "4.3"
+    },
+    {
+      "Name": "HIMS & HERS HEALTH INC",
+      "Ticker": "HIMS",
+      "Identifier": "BN46048",
+      "Weight": "0.20%",
+      "Market Value": "174,384.91",
+      "Shares Held": "13,043.00",
+      "Asset Category": "Equity",
+      "Price": "13.37"
+    },
+    {
+      "Name": "ZILLOW GROUP INC - A",
+      "Ticker": "ZG",
+      "Identifier": "BVYJBR3",
+      "Weight": "0.19%",
+      "Market Value": "172,547.58",
+      "Shares Held": "6,339.00",
+      "Asset Category": "Equity",
+      "Price": "27.22"
+    },
+    {
+      "Name": "GRAND CANYON EDUCATION INC",
+      "Ticker": "LOPE",
+      "Identifier": "B3F1XM1",
+      "Weight": "0.19%",
+      "Market Value": "171,246.96",
+      "Shares Held": "1,532.00",
+      "Asset Category": "Equity",
+      "Price": "111.78"
+    },
+    {
+      "Name": "TRIPADVISOR INC",
+      "Ticker": "TRIP",
+      "Identifier": "B6ZC3N6",
+      "Weight": "0.18%",
+      "Market Value": "163,007.94",
+      "Shares Held": "22,422.00",
+      "Asset Category": "Equity",
+      "Price": "7.27"
+    },
+    {
+      "Name": "STRATEGIC EDUCATION INC",
+      "Ticker": "STRA",
+      "Identifier": "BGGJFV8",
+      "Weight": "0.18%",
+      "Market Value": "158,445.09",
+      "Shares Held": "3,127.00",
+      "Asset Category": "Equity",
+      "Price": "50.67"
     }
   ]
 }

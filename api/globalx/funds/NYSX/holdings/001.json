@@ -2,7 +2,7 @@
   "ticker": "NYSX",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 102,
+  "totalRows": 103,
   "headers": [
     "Name",
     "Ticker",
@@ -14,922 +14,1034 @@
   ],
   "rows": [
     {
-      "Name": "Apple Inc.",
-      "Ticker": "AAPL",
-      "Identifier": "2046251",
-      "Weight": "11.93%",
-      "Market Value": "2,907,230.7",
-      "Shares Held": "8490",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Microsoft Corporation",
-      "Ticker": "MSFT",
-      "Identifier": "2588173",
-      "Weight": "8.08%",
-      "Market Value": "1,968,778.38",
-      "Shares Held": "4278",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "NVIDIA Corporation",
-      "Ticker": "NVDA",
-      "Identifier": "2379504",
-      "Weight": "7.84%",
-      "Market Value": "1,909,806.03",
-      "Shares Held": "13563",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Amazon.com, Inc.",
-      "Ticker": "AMZN",
-      "Identifier": "2000019",
-      "Weight": "6.46%",
-      "Market Value": "1,573,042.68",
-      "Shares Held": "5757",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Broadcom Inc.",
-      "Ticker": "AVGO",
-      "Identifier": "BDZ78H9",
-      "Weight": "5.11%",
-      "Market Value": "1,244,110.45",
-      "Shares Held": "3113",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Meta Platforms Inc Class A",
-      "Ticker": "META",
-      "Identifier": "B7TL820",
-      "Weight": "4.66%",
-      "Market Value": "1,135,492.1",
-      "Shares Held": "1555",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Taiwan Semiconductor Manufacturing Co., Ltd. Sponsored ADR",
-      "Ticker": "TSM",
-      "Identifier": "2113382",
-      "Weight": "4.07%",
-      "Market Value": "991,474.9",
-      "Shares Held": "2834",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Alphabet Inc. Class A",
-      "Ticker": "GOOGL",
-      "Identifier": "BYVY8G0",
-      "Weight": "4.06%",
-      "Market Value": "990,105.82",
-      "Shares Held": "3421",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Alphabet Inc. Class C",
-      "Ticker": "GOOG",
-      "Identifier": "BYY88Y7",
-      "Weight": "4.05%",
-      "Market Value": "987,830",
-      "Shares Held": "3460",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Tesla, Inc.",
-      "Ticker": "TSLA",
-      "Identifier": "B616C79",
-      "Weight": "3.70%",
-      "Market Value": "900,729.72",
-      "Shares Held": "2286",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Micron Technology, Inc.",
-      "Ticker": "MU",
-      "Identifier": "2588184",
-      "Weight": "2.85%",
-      "Market Value": "693,155.97",
-      "Shares Held": "899",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Advanced Micro Devices, Inc.",
-      "Ticker": "AMD",
-      "Identifier": "2007849",
-      "Weight": "2.30%",
-      "Market Value": "560,275.38",
-      "Shares Held": "1149",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Visa Inc. Class A",
-      "Ticker": "V",
-      "Identifier": "B2PZN04",
-      "Weight": "2.19%",
-      "Market Value": "533,760.36",
-      "Shares Held": "1211",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SK hynix Inc. Sponsored ADR",
-      "Ticker": "SKHY",
-      "Identifier": "BTCL6W7",
-      "Weight": "2.05%",
-      "Market Value": "498,230.92",
-      "Shares Held": "3908",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Space Exploration Technologies Corp. Class A",
-      "Ticker": "SPCX",
-      "Identifier": "BXCVG25",
-      "Weight": "2.03%",
-      "Market Value": "494,162.9",
-      "Shares Held": "3190",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Mastercard Incorporated Class A",
-      "Ticker": "MA",
-      "Identifier": "B121557",
-      "Weight": "1.57%",
-      "Market Value": "381,800.79",
-      "Shares Held": "567",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "ASML Holding NV Sponsored ADR",
-      "Ticker": "ASML",
-      "Identifier": "B908F01",
-      "Weight": "1.53%",
-      "Market Value": "372,647.73",
-      "Shares Held": "273",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Cisco Systems, Inc.",
-      "Ticker": "CSCO",
-      "Identifier": "2198163",
-      "Weight": "1.49%",
-      "Market Value": "363,512.57",
-      "Shares Held": "2773",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Palantir Technologies Inc. Class A",
-      "Ticker": "PLTR",
-      "Identifier": "BN78DQ4",
-      "Weight": "1.33%",
-      "Market Value": "323,799.14",
-      "Shares Held": "1558",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Palo Alto Networks, Inc.",
-      "Ticker": "PANW",
-      "Identifier": "B87ZMX0",
-      "Weight": "1.17%",
-      "Market Value": "285,048.4",
-      "Shares Held": "574",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Intel Corporation",
-      "Ticker": "INTC",
-      "Identifier": "2463247",
-      "Weight": "0.77%",
-      "Market Value": "188,326",
-      "Shares Held": "3247",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Texas Instruments Incorporated",
-      "Ticker": "TXN",
-      "Identifier": "2885409",
-      "Weight": "0.77%",
-      "Market Value": "188,261.7",
-      "Shares Held": "641",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "International Business Machines Corporation",
-      "Ticker": "IBM",
-      "Identifier": "2005973",
-      "Weight": "0.76%",
-      "Market Value": "186,253.2",
-      "Shares Held": "665",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Netflix, Inc.",
-      "Ticker": "NFLX",
-      "Identifier": "2857817",
-      "Weight": "0.76%",
-      "Market Value": "185,767.75",
-      "Shares Held": "2869",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "CrowdStrike Holdings, Inc. Class A",
-      "Ticker": "CRWD",
-      "Identifier": "BJJP138",
-      "Weight": "0.74%",
-      "Market Value": "180,977.28",
-      "Shares Held": "704",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Arista Networks Inc",
-      "Ticker": "ANET",
-      "Identifier": "BL9XPM3",
-      "Weight": "0.71%",
-      "Market Value": "172,249.69",
-      "Shares Held": "743",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Applied Materials, Inc.",
-      "Ticker": "AMAT",
-      "Identifier": "2046552",
-      "Weight": "0.69%",
-      "Market Value": "167,978.72",
-      "Shares Held": "556",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Lam Research Corporation",
-      "Ticker": "LRCX",
-      "Identifier": "BSML4N7",
-      "Weight": "0.65%",
-      "Market Value": "158,982.56",
-      "Shares Held": "877",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Oracle Corporation",
-      "Ticker": "ORCL",
-      "Identifier": "2661568",
-      "Weight": "0.65%",
-      "Market Value": "158,703.54",
-      "Shares Held": "1347",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Shopify, Inc. Class A",
-      "Ticker": "SHOP",
-      "Identifier": "BXDZ9Z0",
-      "Weight": "0.62%",
-      "Market Value": "151,351.04",
-      "Shares Held": "848",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Alibaba Group Holding Limited Sponsored ADR",
-      "Ticker": "BABA",
-      "Identifier": "BP41ZD1",
-      "Weight": "0.58%",
-      "Market Value": "142,065.28",
-      "Shares Held": "1669",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Amphenol Corporation Class A",
-      "Ticker": "APH",
-      "Identifier": "2145084",
-      "Weight": "0.56%",
-      "Market Value": "135,319.68",
-      "Shares Held": "1728",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SAP SE Sponsored ADR",
-      "Ticker": "SAP",
-      "Identifier": "2775135",
-      "Weight": "0.56%",
-      "Market Value": "135,283.36",
-      "Shares Held": "668",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "KLA Corporation",
-      "Ticker": "KLAC",
-      "Identifier": "2480138",
-      "Weight": "0.53%",
-      "Market Value": "128,762.12",
-      "Shares Held": "916",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Analog Devices, Inc.",
-      "Ticker": "ADI",
-      "Identifier": "2032067",
-      "Weight": "0.50%",
-      "Market Value": "122,928.18",
-      "Shares Held": "339",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "QUALCOMM Incorporated",
-      "Ticker": "QCOM",
-      "Identifier": "2714923",
-      "Weight": "0.50%",
-      "Market Value": "122,157.36",
-      "Shares Held": "744",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Anthropic, PBC Class A",
-      "Ticker": "ANT",
-      "Identifier": "C0G51M6",
-      "Weight": "0.50%",
-      "Market Value": "121,257.63",
-      "Shares Held": "793",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Marvell Technology, Inc.",
-      "Ticker": "MRVL",
-      "Identifier": "BNKJSM5",
-      "Weight": "0.42%",
-      "Market Value": "101,216.7",
-      "Shares Held": "615",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Seagate Technology Holdings PLC",
-      "Ticker": "STX",
-      "Identifier": "BKVD2N4",
-      "Weight": "0.40%",
-      "Market Value": "97,583.71",
-      "Shares Held": "161",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Western Digital Corporation",
-      "Ticker": "WDC",
-      "Identifier": "2954699",
-      "Weight": "0.39%",
-      "Market Value": "95,006.44",
-      "Shares Held": "262",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "AppLovin Corp. Class A",
-      "Ticker": "APP",
-      "Identifier": "BMV3LG4",
-      "Weight": "0.38%",
-      "Market Value": "91,850.65",
-      "Shares Held": "185",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Cloudflare Inc Class A",
-      "Ticker": "NET",
-      "Identifier": "BJXC5M2",
-      "Weight": "0.37%",
-      "Market Value": "88,958.25",
-      "Shares Held": "225",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Salesforce, Inc.",
-      "Ticker": "CRM",
-      "Identifier": "2310525",
-      "Weight": "0.35%",
-      "Market Value": "86,281.8",
-      "Shares Held": "561",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Fortinet, Inc.",
-      "Ticker": "FTNT",
-      "Identifier": "B5B2106",
-      "Weight": "0.35%",
-      "Market Value": "85,546.89",
-      "Shares Held": "429",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Uber Technologies, Inc.",
-      "Ticker": "UBER",
-      "Identifier": "BK6N347",
-      "Weight": "0.35%",
-      "Market Value": "84,483.6",
-      "Shares Held": "1380",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Booking Holdings Inc.",
-      "Ticker": "BKNG",
-      "Identifier": "BDRXDB4",
-      "Weight": "0.32%",
-      "Market Value": "78,936.84",
-      "Shares Held": "522",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Dell Technologies, Inc. Class C",
-      "Ticker": "DELL",
-      "Identifier": "BHKD3S6",
-      "Weight": "0.31%",
-      "Market Value": "74,318.62",
-      "Shares Held": "206",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Snowflake, Inc.",
-      "Ticker": "SNOW",
-      "Identifier": "BN134B7",
-      "Weight": "0.29%",
-      "Market Value": "70,600.95",
-      "Shares Held": "241",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Sandisk Corporation",
-      "Ticker": "SNDK",
-      "Identifier": "BSNPZV3",
-      "Weight": "0.28%",
-      "Market Value": "69,066.17",
-      "Shares Held": "791",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Spotify Technology SA",
-      "Ticker": "SPOT",
-      "Identifier": "BFZ1K46",
-      "Weight": "0.27%",
-      "Market Value": "65,563.18",
-      "Shares Held": "107",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Motorola Solutions, Inc.",
-      "Ticker": "MSI",
-      "Identifier": "B5BKPQ4",
-      "Weight": "0.27%",
-      "Market Value": "65,491.28",
-      "Shares Held": "116",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Corning Inc",
-      "Ticker": "GLW",
-      "Identifier": "2224701",
-      "Weight": "0.25%",
-      "Market Value": "60,768.7",
-      "Shares Held": "557",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "ServiceNow, Inc.",
-      "Ticker": "NOW",
-      "Identifier": "B80NXX8",
-      "Weight": "0.23%",
-      "Market Value": "56,686.08",
-      "Shares Held": "726",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Adobe Inc.",
-      "Ticker": "ADBE",
-      "Identifier": "2008154",
-      "Weight": "0.23%",
-      "Market Value": "55,981.38",
-      "Shares Held": "273",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Airbnb, Inc. Class A",
-      "Ticker": "ABNB",
-      "Identifier": "BMGYYH4",
-      "Weight": "0.22%",
-      "Market Value": "54,162",
-      "Shares Held": "295",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Synopsys, Inc.",
-      "Ticker": "SNPS",
-      "Identifier": "2867719",
-      "Weight": "0.22%",
-      "Market Value": "54,068.48",
-      "Shares Held": "128",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Cadence Design Systems, Inc.",
-      "Ticker": "CDNS",
-      "Identifier": "2302232",
-      "Weight": "0.22%",
-      "Market Value": "53,506.56",
-      "Shares Held": "192",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Intuit Inc.",
-      "Ticker": "INTU",
-      "Identifier": "2459020",
-      "Weight": "0.21%",
-      "Market Value": "50,499",
-      "Shares Held": "181",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "MercadoLibre, Inc.",
-      "Ticker": "MELI",
-      "Identifier": "B23X1H3",
-      "Weight": "0.21%",
-      "Market Value": "50,072.88",
-      "Shares Held": "33",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "DoorDash, Inc. Class A",
-      "Ticker": "DASH",
-      "Identifier": "BN13P03",
-      "Weight": "0.20%",
-      "Market Value": "48,522.12",
-      "Shares Held": "278",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Monolithic Power Systems, Inc.",
-      "Ticker": "MPWR",
-      "Identifier": "B01Z7J1",
-      "Weight": "0.20%",
-      "Market Value": "47,837.46",
-      "Shares Held": "33",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "NXP Semiconductors NV",
-      "Ticker": "NXPI",
-      "Identifier": "B505PN7",
-      "Weight": "0.20%",
-      "Market Value": "47,743.98",
-      "Shares Held": "177",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Hewlett Packard Enterprise Co.",
-      "Ticker": "HPE",
-      "Identifier": "BYVYWS0",
-      "Weight": "0.19%",
-      "Market Value": "46,103.85",
-      "Shares Held": "923",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Datadog, Inc. Class A",
-      "Ticker": "DDOG",
-      "Identifier": "BKT9Y49",
-      "Weight": "0.19%",
-      "Market Value": "45,676.8",
-      "Shares Held": "234",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Lumentum Holdings, Inc.",
-      "Ticker": "LITE",
-      "Identifier": "BYM9ZP2",
-      "Weight": "0.17%",
-      "Market Value": "40,571.37",
-      "Shares Held": "63",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "AMETEK, Inc.",
-      "Ticker": "AME",
-      "Identifier": "",
-      "Weight": "0.16%",
-      "Market Value": "38,810.66",
-      "Shares Held": "161",
-      "Asset Category": ""
-    },
-    {
-      "Name": "ASE Technology Holding Co., Ltd. Sponsored ADR",
-      "Ticker": "ASX",
-      "Identifier": "",
-      "Weight": "0.15%",
-      "Market Value": "37,236.8",
-      "Shares Held": "1184",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Keysight Technologies Inc",
-      "Ticker": "KEYS",
-      "Identifier": "BQZJ0Q9",
-      "Weight": "0.15%",
-      "Market Value": "37,230.34",
-      "Shares Held": "119",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Roblox Corp. Class A",
-      "Ticker": "RBLX",
-      "Identifier": "BMWBC20",
-      "Weight": "0.14%",
-      "Market Value": "34,307.25",
-      "Shares Held": "447",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Coherent Corp.",
-      "Ticker": "COHR",
-      "Identifier": "BNG8Z81",
-      "Weight": "0.14%",
-      "Market Value": "34,286.63",
-      "Shares Held": "131",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Autodesk, Inc.",
-      "Ticker": "ADSK",
-      "Identifier": "2065159",
-      "Weight": "0.13%",
-      "Market Value": "31,506.8",
-      "Shares Held": "146",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Everpure, Inc. Class A",
-      "Ticker": "P",
-      "Identifier": "",
-      "Weight": "0.13%",
-      "Market Value": "31,178.56",
-      "Shares Held": "224",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Sea Limited Sponsored ADR Class A",
-      "Ticker": "SE",
-      "Identifier": "BYWD7L4",
-      "Weight": "0.12%",
-      "Market Value": "29,802.02",
-      "Shares Held": "391",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "eBay Inc.",
-      "Ticker": "EBAY",
-      "Identifier": "",
-      "Weight": "0.11%",
-      "Market Value": "27,327.4",
-      "Shares Held": "278",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Ciena Corporation",
-      "Ticker": "CIEN",
-      "Identifier": "B1FLZ21",
-      "Weight": "0.11%",
-      "Market Value": "27,163.62",
-      "Shares Held": "99",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Okta, Inc. Class A",
-      "Ticker": "OKTA",
-      "Identifier": "",
-      "Weight": "0.11%",
-      "Market Value": "27,035.19",
-      "Shares Held": "117",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Rocket Lab Corporation",
-      "Ticker": "RKLB",
-      "Identifier": "BT6C8Z3",
-      "Weight": "0.10%",
-      "Market Value": "25,139.01",
-      "Shares Held": "438",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Microchip Technology Incorporated",
-      "Ticker": "MCHP",
-      "Identifier": "2592174",
-      "Weight": "0.10%",
-      "Market Value": "25,133.72",
-      "Shares Held": "376",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Teradyne, Inc.",
-      "Ticker": "TER",
-      "Identifier": "2884183",
-      "Weight": "0.10%",
-      "Market Value": "24,676.51",
-      "Shares Held": "109",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Take-Two Interactive Software, Inc.",
-      "Ticker": "TTWO",
-      "Identifier": "2122117",
-      "Weight": "0.10%",
-      "Market Value": "24,299.5",
-      "Shares Held": "115",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Zscaler, Inc.",
-      "Ticker": "ZS",
-      "Identifier": "BZ00V34",
-      "Weight": "0.09%",
-      "Market Value": "21,543",
-      "Shares Held": "75",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Astera Labs, Inc.",
-      "Ticker": "ALAB",
-      "Identifier": "BMTQ7V2",
-      "Weight": "0.09%",
-      "Market Value": "21,408.97",
-      "Shares Held": "101",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Celestica Inc.",
-      "Ticker": "CLS",
-      "Identifier": "BMDLRD5",
-      "Weight": "0.08%",
-      "Market Value": "20,040.24",
-      "Shares Held": "88",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "ARM Holdings PLC Sponsored ADR",
-      "Ticker": "ARM",
-      "Identifier": "BNSP5P7",
-      "Weight": "0.08%",
-      "Market Value": "19,135.2",
-      "Shares Held": "102",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Twilio, Inc. Class A",
-      "Ticker": "TWLO",
-      "Identifier": "BD6P5Q0",
-      "Weight": "0.08%",
-      "Market Value": "18,998.7",
-      "Shares Held": "109",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Lattice Semiconductor Corporation",
-      "Ticker": "LSCC",
-      "Identifier": "",
-      "Weight": "0.07%",
-      "Market Value": "17,654.4",
-      "Shares Held": "96",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Strategy Inc Class A",
-      "Ticker": "MSTR",
-      "Identifier": "2974329",
-      "Weight": "0.07%",
-      "Market Value": "17,379.03",
-      "Shares Held": "283",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Rubrik, Inc. Class A",
-      "Ticker": "RBRK",
-      "Identifier": "BSLQK57",
-      "Weight": "0.07%",
-      "Market Value": "16,102.5",
-      "Shares Held": "114",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "MongoDB, Inc. Class A",
-      "Ticker": "MDB",
-      "Identifier": "BF2FJ99",
-      "Weight": "0.06%",
-      "Market Value": "15,519.35",
-      "Shares Held": "55",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Atlassian Corp Class A",
-      "Ticker": "TEAM",
-      "Identifier": "BQ1PC76",
-      "Weight": "0.06%",
-      "Market Value": "13,786.3",
-      "Shares Held": "110",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Unity Software, Inc.",
-      "Ticker": "U",
-      "Identifier": "",
-      "Weight": "0.05%",
-      "Market Value": "13,256.04",
-      "Shares Held": "258",
-      "Asset Category": ""
-    },
-    {
-      "Name": "MACOM Technology Solutions Holdings, Inc.",
-      "Ticker": "MTSI",
-      "Identifier": "B5B15Y5",
-      "Weight": "0.05%",
-      "Market Value": "13,021.32",
-      "Shares Held": "52",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Cerebras Systems, Inc. Class A",
-      "Ticker": "CBRS",
-      "Identifier": "BQ732F2",
-      "Weight": "0.05%",
-      "Market Value": "12,899.7",
-      "Shares Held": "99",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Credo Technology Group Holding Ltd.",
-      "Ticker": "CRDO",
-      "Identifier": "BLD13F2",
-      "Weight": "0.05%",
-      "Market Value": "12,123.75",
-      "Shares Held": "125",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Reddit, Inc. Class A",
-      "Ticker": "RDDT",
-      "Identifier": "BMVNLY2",
-      "Weight": "0.05%",
-      "Market Value": "11,546",
-      "Shares Held": "100",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Samsara, Inc. Class A",
-      "Ticker": "IOT",
-      "Identifier": "",
-      "Weight": "0.05%",
-      "Market Value": "11,155.14",
-      "Shares Held": "261",
-      "Asset Category": ""
-    },
-    {
-      "Name": "Fair Isaac Corporation",
+      "Name": "FAIR ISAAC CORP",
       "Ticker": "FICO",
       "Identifier": "2330299",
       "Weight": "0.04%",
       "Market Value": "9,378.45",
-      "Shares Held": "15",
-      "Asset Category": "Equity"
+      "Shares Held": "15.00",
+      "Asset Category": "Equity",
+      "Price": "625.23"
     },
     {
-      "Name": "IonQ, Inc.",
+      "Name": "IONQ INC",
       "Ticker": "IONQ",
       "Identifier": "BP484B3",
       "Weight": "0.04%",
-      "Market Value": "9,363",
-      "Shares Held": "300",
-      "Asset Category": "Equity"
+      "Market Value": "9,363.00",
+      "Shares Held": "300.00",
+      "Asset Category": "Equity",
+      "Price": "31.21"
     },
     {
-      "Name": "SiTime Corporation",
+      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.04%",
+      "Market Value": "9,222.09",
+      "Shares Held": "9,222.09",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "SITIME CORP",
       "Ticker": "SITM",
       "Identifier": "BKS48R6",
       "Weight": "0.03%",
       "Market Value": "7,753.92",
-      "Shares Held": "48",
-      "Asset Category": "Equity"
+      "Shares Held": "48.00",
+      "Asset Category": "Equity",
+      "Price": "161.54"
     },
     {
-      "Name": "Bending Spoons S.p.A.",
+      "Name": "BENDING SPOONS SPA",
       "Ticker": "BSP",
-      "Identifier": "",
+      "Identifier": "BXRSMJ0",
       "Weight": "0.03%",
       "Market Value": "6,740.12",
-      "Shares Held": "167",
-      "Asset Category": ""
+      "Shares Held": "167.00",
+      "Asset Category": "Equity",
+      "Price": "40.36"
     },
     {
-      "Name": "BitMine Immersion Technologies Inc",
+      "Name": "BITMINE IMMERSION TECHNOLOGI",
       "Ticker": "BMNR",
       "Identifier": "BNYD8N4",
       "Weight": "0.02%",
       "Market Value": "5,949.25",
-      "Shares Held": "449",
-      "Asset Category": "Equity"
+      "Shares Held": "449.00",
+      "Asset Category": "Equity",
+      "Price": "13.25"
     },
     {
-      "Name": "U.S. Dollar",
+      "Name": "CASH",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "-0.07%",
       "Market Value": "-16,481.02",
-      "Shares Held": "-16481.02",
-      "Asset Category": ""
+      "Shares Held": "-16,481.02",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "ASE TECHNOLOGY HOLDING -ADR",
+      "Ticker": "ASX",
+      "Identifier": "BFXQ991",
+      "Weight": "0.15%",
+      "Market Value": "37,236.80",
+      "Shares Held": "1,184.00",
+      "Asset Category": "Equity",
+      "Price": "31.45"
+    },
+    {
+      "Name": "KEYSIGHT TECHNOLOGIES IN",
+      "Ticker": "KEYS",
+      "Identifier": "BQZJ0Q9",
+      "Weight": "0.15%",
+      "Market Value": "37,230.34",
+      "Shares Held": "119.00",
+      "Asset Category": "Equity",
+      "Price": "312.86"
+    },
+    {
+      "Name": "ROBLOX CORP -CLASS A",
+      "Ticker": "RBLX",
+      "Identifier": "BMWBC20",
+      "Weight": "0.14%",
+      "Market Value": "34,307.25",
+      "Shares Held": "447.00",
+      "Asset Category": "Equity",
+      "Price": "76.75"
+    },
+    {
+      "Name": "COHERENT CORP",
+      "Ticker": "COHR",
+      "Identifier": "BNG8Z81",
+      "Weight": "0.14%",
+      "Market Value": "34,286.63",
+      "Shares Held": "131.00",
+      "Asset Category": "Equity",
+      "Price": "261.73"
+    },
+    {
+      "Name": "AUTODESK INC",
+      "Ticker": "ADSK",
+      "Identifier": "2065159",
+      "Weight": "0.13%",
+      "Market Value": "31,506.80",
+      "Shares Held": "146.00",
+      "Asset Category": "Equity",
+      "Price": "215.8"
+    },
+    {
+      "Name": "EVERPURE INC",
+      "Ticker": "P",
+      "Identifier": "BYZ62T3",
+      "Weight": "0.13%",
+      "Market Value": "31,178.56",
+      "Shares Held": "224.00",
+      "Asset Category": "Equity",
+      "Price": "139.19"
+    },
+    {
+      "Name": "SEA LTD-ADR",
+      "Ticker": "SE",
+      "Identifier": "BYWD7L4",
+      "Weight": "0.12%",
+      "Market Value": "29,802.02",
+      "Shares Held": "391.00",
+      "Asset Category": "Equity",
+      "Price": "76.22"
+    },
+    {
+      "Name": "EBAY INC",
+      "Ticker": "EBAY",
+      "Identifier": "2293819",
+      "Weight": "0.11%",
+      "Market Value": "27,327.40",
+      "Shares Held": "278.00",
+      "Asset Category": "Equity",
+      "Price": "98.30000000000001"
+    },
+    {
+      "Name": "CIENA CORP",
+      "Ticker": "CIEN",
+      "Identifier": "B1FLZ21",
+      "Weight": "0.11%",
+      "Market Value": "27,163.62",
+      "Shares Held": "99.00",
+      "Asset Category": "Equity",
+      "Price": "274.38"
+    },
+    {
+      "Name": "OKTA INC",
+      "Ticker": "OKTA",
+      "Identifier": "BDFZSP1",
+      "Weight": "0.11%",
+      "Market Value": "27,035.19",
+      "Shares Held": "117.00",
+      "Asset Category": "Equity",
+      "Price": "231.07"
+    },
+    {
+      "Name": "ROCKET LAB CORP",
+      "Ticker": "RKLB",
+      "Identifier": "BT6C8Z3",
+      "Weight": "0.10%",
+      "Market Value": "25,139.01",
+      "Shares Held": "438.00",
+      "Asset Category": "Equity",
+      "Price": "57.395"
+    },
+    {
+      "Name": "MICROCHIP TECHNOLOGY INC",
+      "Ticker": "MCHP",
+      "Identifier": "2592174",
+      "Weight": "0.10%",
+      "Market Value": "25,133.72",
+      "Shares Held": "376.00",
+      "Asset Category": "Equity",
+      "Price": "66.845"
+    },
+    {
+      "Name": "TERADYNE INC",
+      "Ticker": "TER",
+      "Identifier": "2884183",
+      "Weight": "0.10%",
+      "Market Value": "24,676.51",
+      "Shares Held": "109.00",
+      "Asset Category": "Equity",
+      "Price": "226.39"
+    },
+    {
+      "Name": "TAKE-TWO INTERACTIVE SOFTWRE",
+      "Ticker": "TTWO",
+      "Identifier": "2122117",
+      "Weight": "0.10%",
+      "Market Value": "24,299.50",
+      "Shares Held": "115.00",
+      "Asset Category": "Equity",
+      "Price": "211.3"
+    },
+    {
+      "Name": "ZSCALER INC",
+      "Ticker": "ZS",
+      "Identifier": "BZ00V34",
+      "Weight": "0.09%",
+      "Market Value": "21,543.00",
+      "Shares Held": "75.00",
+      "Asset Category": "Equity",
+      "Price": "287.24"
+    },
+    {
+      "Name": "ASTERA LABS INC",
+      "Ticker": "ALAB",
+      "Identifier": "BMTQ7V2",
+      "Weight": "0.09%",
+      "Market Value": "21,408.97",
+      "Shares Held": "101.00",
+      "Asset Category": "Equity",
+      "Price": "211.97"
+    },
+    {
+      "Name": "CELESTICA INC",
+      "Ticker": "CLS",
+      "Identifier": "BMDLRD5",
+      "Weight": "0.08%",
+      "Market Value": "20,040.24",
+      "Shares Held": "88.00",
+      "Asset Category": "Equity",
+      "Price": "227.73"
+    },
+    {
+      "Name": "ARM HOLDINGS PLC-ADR",
+      "Ticker": "ARM",
+      "Identifier": "BNSP5P7",
+      "Weight": "0.08%",
+      "Market Value": "19,135.20",
+      "Shares Held": "102.00",
+      "Asset Category": "Equity",
+      "Price": "187.6"
+    },
+    {
+      "Name": "TWILIO INC - A",
+      "Ticker": "TWLO",
+      "Identifier": "BD6P5Q0",
+      "Weight": "0.08%",
+      "Market Value": "18,998.70",
+      "Shares Held": "109.00",
+      "Asset Category": "Equity",
+      "Price": "174.3"
+    },
+    {
+      "Name": "LATTICE SEMICONDUCTOR CORP",
+      "Ticker": "LSCC",
+      "Identifier": "2506658",
+      "Weight": "0.07%",
+      "Market Value": "17,654.40",
+      "Shares Held": "96.00",
+      "Asset Category": "Equity",
+      "Price": "183.9"
+    },
+    {
+      "Name": "STRATEGY INC- CL A",
+      "Ticker": "MSTR",
+      "Identifier": "2974329",
+      "Weight": "0.07%",
+      "Market Value": "17,379.03",
+      "Shares Held": "283.00",
+      "Asset Category": "Equity",
+      "Price": "61.41"
+    },
+    {
+      "Name": "RUBRIK INC-A",
+      "Ticker": "RBRK",
+      "Identifier": "BSLQK57",
+      "Weight": "0.07%",
+      "Market Value": "16,102.50",
+      "Shares Held": "114.00",
+      "Asset Category": "Equity",
+      "Price": "141.25"
+    },
+    {
+      "Name": "MONGODB INC",
+      "Ticker": "MDB",
+      "Identifier": "BF2FJ99",
+      "Weight": "0.06%",
+      "Market Value": "15,519.35",
+      "Shares Held": "55.00",
+      "Asset Category": "Equity",
+      "Price": "282.17"
+    },
+    {
+      "Name": "ATLASSIAN CORP-CL A",
+      "Ticker": "TEAM",
+      "Identifier": "BQ1PC76",
+      "Weight": "0.06%",
+      "Market Value": "13,786.30",
+      "Shares Held": "110.00",
+      "Asset Category": "Equity",
+      "Price": "125.33"
+    },
+    {
+      "Name": "UNITY SOFTWARE INC",
+      "Ticker": "U",
+      "Identifier": "BLFDXH8",
+      "Weight": "0.05%",
+      "Market Value": "13,256.04",
+      "Shares Held": "258.00",
+      "Asset Category": "Equity",
+      "Price": "51.38"
+    },
+    {
+      "Name": "MACOM TECHNOLOGY SOLUTIONS H",
+      "Ticker": "MTSI",
+      "Identifier": "B5B15Y5",
+      "Weight": "0.05%",
+      "Market Value": "13,021.32",
+      "Shares Held": "52.00",
+      "Asset Category": "Equity",
+      "Price": "250.41"
+    },
+    {
+      "Name": "CEREBRAS SYSTEMS INC - A",
+      "Ticker": "CBRS",
+      "Identifier": "BQ732F2",
+      "Weight": "0.05%",
+      "Market Value": "12,899.70",
+      "Shares Held": "99.00",
+      "Asset Category": "Equity",
+      "Price": "130.3"
+    },
+    {
+      "Name": "CREDO TECHNOLOGY GROUP HOLDI",
+      "Ticker": "CRDO",
+      "Identifier": "BLD13F2",
+      "Weight": "0.05%",
+      "Market Value": "12,123.75",
+      "Shares Held": "125.00",
+      "Asset Category": "Equity",
+      "Price": "96.99"
+    },
+    {
+      "Name": "REDDIT INC-CL A",
+      "Ticker": "RDDT",
+      "Identifier": "BMVNLY2",
+      "Weight": "0.05%",
+      "Market Value": "11,546.00",
+      "Shares Held": "100.00",
+      "Asset Category": "Equity",
+      "Price": "115.46"
+    },
+    {
+      "Name": "SAMSARA INC-CL A",
+      "Ticker": "IOT",
+      "Identifier": "BPK3058",
+      "Weight": "0.05%",
+      "Market Value": "11,155.14",
+      "Shares Held": "261.00",
+      "Asset Category": "Equity",
+      "Price": "42.73999999999999"
+    },
+    {
+      "Name": "APPLE INC",
+      "Ticker": "AAPL",
+      "Identifier": "2046251",
+      "Weight": "11.93%",
+      "Market Value": "2,907,230.70",
+      "Shares Held": "8,490.00",
+      "Asset Category": "Equity",
+      "Price": "342.43"
+    },
+    {
+      "Name": "MICROSOFT CORP",
+      "Ticker": "MSFT",
+      "Identifier": "2588173",
+      "Weight": "8.08%",
+      "Market Value": "1,968,778.38",
+      "Shares Held": "4,278.00",
+      "Asset Category": "Equity",
+      "Price": "460.21"
+    },
+    {
+      "Name": "NVIDIA CORP",
+      "Ticker": "NVDA",
+      "Identifier": "2379504",
+      "Weight": "7.84%",
+      "Market Value": "1,909,806.03",
+      "Shares Held": "13,563.00",
+      "Asset Category": "Equity",
+      "Price": "140.81"
+    },
+    {
+      "Name": "AMAZON.COM INC",
+      "Ticker": "AMZN",
+      "Identifier": "2000019",
+      "Weight": "6.45%",
+      "Market Value": "1,573,042.68",
+      "Shares Held": "5,757.00",
+      "Asset Category": "Equity",
+      "Price": "273.24"
+    },
+    {
+      "Name": "BROADCOM INC",
+      "Ticker": "AVGO",
+      "Identifier": "BDZ78H9",
+      "Weight": "5.11%",
+      "Market Value": "1,244,110.45",
+      "Shares Held": "3,113.00",
+      "Asset Category": "Equity",
+      "Price": "399.65"
+    },
+    {
+      "Name": "META PLATFORMS INC",
+      "Ticker": "META",
+      "Identifier": "B7TL820",
+      "Weight": "4.66%",
+      "Market Value": "1,135,492.10",
+      "Shares Held": "1,555.00",
+      "Asset Category": "Equity",
+      "Price": "730.22"
+    },
+    {
+      "Name": "TAIWAN SEMICONDUCTOR-SP ADR",
+      "Ticker": "TSM",
+      "Identifier": "2113382",
+      "Weight": "4.07%",
+      "Market Value": "991,474.90",
+      "Shares Held": "2,834.00",
+      "Asset Category": "Equity",
+      "Price": "349.85"
+    },
+    {
+      "Name": "ALPHABET INC-CL A",
+      "Ticker": "GOOGL",
+      "Identifier": "BYVY8G0",
+      "Weight": "4.06%",
+      "Market Value": "990,105.82",
+      "Shares Held": "3,421.00",
+      "Asset Category": "Equity",
+      "Price": "289.42"
+    },
+    {
+      "Name": "ALPHABET INC-CL C",
+      "Ticker": "GOOG",
+      "Identifier": "BYY88Y7",
+      "Weight": "4.05%",
+      "Market Value": "987,830.00",
+      "Shares Held": "3,460.00",
+      "Asset Category": "Equity",
+      "Price": "285.5"
+    },
+    {
+      "Name": "TESLA INC",
+      "Ticker": "TSLA",
+      "Identifier": "B616C79",
+      "Weight": "3.70%",
+      "Market Value": "900,729.72",
+      "Shares Held": "2,286.00",
+      "Asset Category": "Equity",
+      "Price": "394.02"
+    },
+    {
+      "Name": "MICRON TECHNOLOGY INC",
+      "Ticker": "MU",
+      "Identifier": "2588184",
+      "Weight": "2.84%",
+      "Market Value": "693,155.97",
+      "Shares Held": "899.00",
+      "Asset Category": "Equity",
+      "Price": "771.03"
+    },
+    {
+      "Name": "ADVANCED MICRO DEVICES",
+      "Ticker": "AMD",
+      "Identifier": "2007849",
+      "Weight": "2.30%",
+      "Market Value": "560,275.38",
+      "Shares Held": "1,149.00",
+      "Asset Category": "Equity",
+      "Price": "487.62"
+    },
+    {
+      "Name": "VISA INC-CLASS A SHARES",
+      "Ticker": "V",
+      "Identifier": "B2PZN04",
+      "Weight": "2.19%",
+      "Market Value": "533,760.36",
+      "Shares Held": "1,211.00",
+      "Asset Category": "Equity",
+      "Price": "440.76"
+    },
+    {
+      "Name": "SK HYNIX INC-ADR",
+      "Ticker": "SKHY",
+      "Identifier": "BTCL6W7",
+      "Weight": "2.04%",
+      "Market Value": "498,230.92",
+      "Shares Held": "3,908.00",
+      "Asset Category": "Equity",
+      "Price": "127.49"
+    },
+    {
+      "Name": "SPACE EXPLORATION TECH CORP",
+      "Ticker": "SPCX",
+      "Identifier": "BXCVG25",
+      "Weight": "2.03%",
+      "Market Value": "494,162.90",
+      "Shares Held": "3,190.00",
+      "Asset Category": "Equity",
+      "Price": "154.91"
+    },
+    {
+      "Name": "MASTERCARD INC - A",
+      "Ticker": "MA",
+      "Identifier": "B121557",
+      "Weight": "1.57%",
+      "Market Value": "381,800.79",
+      "Shares Held": "567.00",
+      "Asset Category": "Equity",
+      "Price": "673.37"
+    },
+    {
+      "Name": "ASML HOLDING NV-NY REG SHS",
+      "Ticker": "ASML",
+      "Identifier": "B908F01",
+      "Weight": "1.53%",
+      "Market Value": "372,647.73",
+      "Shares Held": "273.00",
+      "Asset Category": "Equity",
+      "Price": "1365.01"
+    },
+    {
+      "Name": "CISCO SYSTEMS INC",
+      "Ticker": "CSCO",
+      "Identifier": "2198163",
+      "Weight": "1.49%",
+      "Market Value": "363,512.57",
+      "Shares Held": "2,773.00",
+      "Asset Category": "Equity",
+      "Price": "131.09"
+    },
+    {
+      "Name": "PALANTIR TECHNOLOGIES INC-A",
+      "Ticker": "PLTR",
+      "Identifier": "BN78DQ4",
+      "Weight": "1.33%",
+      "Market Value": "323,799.14",
+      "Shares Held": "1,558.00",
+      "Asset Category": "Equity",
+      "Price": "207.83"
+    },
+    {
+      "Name": "PALO ALTO NETWORKS INC",
+      "Ticker": "PANW",
+      "Identifier": "B87ZMX0",
+      "Weight": "1.17%",
+      "Market Value": "285,048.40",
+      "Shares Held": "574.00",
+      "Asset Category": "Equity",
+      "Price": "496.6"
+    },
+    {
+      "Name": "INTEL CORP",
+      "Ticker": "INTC",
+      "Identifier": "2463247",
+      "Weight": "0.77%",
+      "Market Value": "188,326.00",
+      "Shares Held": "3,247.00",
+      "Asset Category": "Equity",
+      "Price": "58.0"
+    },
+    {
+      "Name": "TEXAS INSTRUMENTS INC",
+      "Ticker": "TXN",
+      "Identifier": "2885409",
+      "Weight": "0.77%",
+      "Market Value": "188,261.70",
+      "Shares Held": "641.00",
+      "Asset Category": "Equity",
+      "Price": "293.7"
+    },
+    {
+      "Name": "INTL BUSINESS MACHINES CORP",
+      "Ticker": "IBM",
+      "Identifier": "2005973",
+      "Weight": "0.76%",
+      "Market Value": "186,253.20",
+      "Shares Held": "665.00",
+      "Asset Category": "Equity",
+      "Price": "280.08"
+    },
+    {
+      "Name": "NETFLIX INC",
+      "Ticker": "NFLX",
+      "Identifier": "2857817",
+      "Weight": "0.76%",
+      "Market Value": "185,767.75",
+      "Shares Held": "2,869.00",
+      "Asset Category": "Equity",
+      "Price": "64.75"
+    },
+    {
+      "Name": "CROWDSTRIKE HOLDINGS INC - A",
+      "Ticker": "CRWD",
+      "Identifier": "BJJP138",
+      "Weight": "0.74%",
+      "Market Value": "180,977.28",
+      "Shares Held": "704.00",
+      "Asset Category": "Equity",
+      "Price": "257.07"
+    },
+    {
+      "Name": "ARISTA NETWORKS INC",
+      "Ticker": "ANET",
+      "Identifier": "BL9XPM3",
+      "Weight": "0.71%",
+      "Market Value": "172,249.69",
+      "Shares Held": "743.00",
+      "Asset Category": "Equity",
+      "Price": "231.83"
+    },
+    {
+      "Name": "APPLIED MATERIALS INC",
+      "Ticker": "AMAT",
+      "Identifier": "2046552",
+      "Weight": "0.69%",
+      "Market Value": "167,978.72",
+      "Shares Held": "556.00",
+      "Asset Category": "Equity",
+      "Price": "302.12"
+    },
+    {
+      "Name": "LAM RESEARCH CORP",
+      "Ticker": "LRCX",
+      "Identifier": "BSML4N7",
+      "Weight": "0.65%",
+      "Market Value": "158,982.56",
+      "Shares Held": "877.00",
+      "Asset Category": "Equity",
+      "Price": "181.28"
+    },
+    {
+      "Name": "ORACLE CORP",
+      "Ticker": "ORCL",
+      "Identifier": "2661568",
+      "Weight": "0.65%",
+      "Market Value": "158,703.54",
+      "Shares Held": "1,347.00",
+      "Asset Category": "Equity",
+      "Price": "117.82"
+    },
+    {
+      "Name": "SHOPIFY INC - CLASS A",
+      "Ticker": "SHOP",
+      "Identifier": "BXDZ9Z0",
+      "Weight": "0.62%",
+      "Market Value": "151,351.04",
+      "Shares Held": "848.00",
+      "Asset Category": "Equity",
+      "Price": "178.48"
+    },
+    {
+      "Name": "ALIBABA GROUP HOLDING-SP ADR",
+      "Ticker": "BABA",
+      "Identifier": "BP41ZD1",
+      "Weight": "0.58%",
+      "Market Value": "142,065.28",
+      "Shares Held": "1,669.00",
+      "Asset Category": "Equity",
+      "Price": "85.12"
+    },
+    {
+      "Name": "AMPHENOL CORP-CL A",
+      "Ticker": "APH",
+      "Identifier": "2145084",
+      "Weight": "0.56%",
+      "Market Value": "135,319.68",
+      "Shares Held": "1,728.00",
+      "Asset Category": "Equity",
+      "Price": "78.31"
+    },
+    {
+      "Name": "SAP SE-SPONSORED ADR",
+      "Ticker": "SAP",
+      "Identifier": "2775135",
+      "Weight": "0.56%",
+      "Market Value": "135,283.36",
+      "Shares Held": "668.00",
+      "Asset Category": "Equity",
+      "Price": "202.52"
+    },
+    {
+      "Name": "KLA CORP",
+      "Ticker": "KLAC",
+      "Identifier": "2480138",
+      "Weight": "0.53%",
+      "Market Value": "128,762.12",
+      "Shares Held": "916.00",
+      "Asset Category": "Equity",
+      "Price": "140.57"
+    },
+    {
+      "Name": "ANALOG DEVICES INC",
+      "Ticker": "ADI",
+      "Identifier": "2032067",
+      "Weight": "0.50%",
+      "Market Value": "122,928.18",
+      "Shares Held": "339.00",
+      "Asset Category": "Equity",
+      "Price": "362.62"
+    },
+    {
+      "Name": "QUALCOMM INC",
+      "Ticker": "QCOM",
+      "Identifier": "2714923",
+      "Weight": "0.50%",
+      "Market Value": "122,157.36",
+      "Shares Held": "744.00",
+      "Asset Category": "Equity",
+      "Price": "164.19"
+    },
+    {
+      "Name": "ANTHROPIC PBC-CL A",
+      "Ticker": "ANT",
+      "Identifier": "C0G51M6",
+      "Weight": "0.50%",
+      "Market Value": "121,257.63",
+      "Shares Held": "793.00",
+      "Asset Category": "Equity",
+      "Price": "152.91"
+    },
+    {
+      "Name": "MARVELL TECHNOLOGY INC",
+      "Ticker": "MRVL",
+      "Identifier": "BNKJSM5",
+      "Weight": "0.41%",
+      "Market Value": "101,216.70",
+      "Shares Held": "615.00",
+      "Asset Category": "Equity",
+      "Price": "164.58"
+    },
+    {
+      "Name": "SEAGATE TECHNOLOGY HOLDINGS",
+      "Ticker": "STX",
+      "Identifier": "BKVD2N4",
+      "Weight": "0.40%",
+      "Market Value": "97,583.71",
+      "Shares Held": "161.00",
+      "Asset Category": "Equity",
+      "Price": "606.11"
+    },
+    {
+      "Name": "WESTERN DIGITAL CORP",
+      "Ticker": "WDC",
+      "Identifier": "2954699",
+      "Weight": "0.39%",
+      "Market Value": "95,006.44",
+      "Shares Held": "262.00",
+      "Asset Category": "Equity",
+      "Price": "362.62"
+    },
+    {
+      "Name": "APPLOVIN CORP-CLASS A",
+      "Ticker": "APP",
+      "Identifier": "BMV3LG4",
+      "Weight": "0.38%",
+      "Market Value": "91,850.65",
+      "Shares Held": "185.00",
+      "Asset Category": "Equity",
+      "Price": "496.49"
+    },
+    {
+      "Name": "CLOUDFLARE INC - CLASS A",
+      "Ticker": "NET",
+      "Identifier": "BJXC5M2",
+      "Weight": "0.36%",
+      "Market Value": "88,958.25",
+      "Shares Held": "225.00",
+      "Asset Category": "Equity",
+      "Price": "395.37"
+    },
+    {
+      "Name": "SALESFORCE INC",
+      "Ticker": "CRM",
+      "Identifier": "2310525",
+      "Weight": "0.35%",
+      "Market Value": "86,281.80",
+      "Shares Held": "561.00",
+      "Asset Category": "Equity",
+      "Price": "153.8"
+    },
+    {
+      "Name": "FORTINET INC",
+      "Ticker": "FTNT",
+      "Identifier": "B5B2106",
+      "Weight": "0.35%",
+      "Market Value": "85,546.89",
+      "Shares Held": "429.00",
+      "Asset Category": "Equity",
+      "Price": "199.41"
+    },
+    {
+      "Name": "UBER TECHNOLOGIES INC",
+      "Ticker": "UBER",
+      "Identifier": "BK6N347",
+      "Weight": "0.35%",
+      "Market Value": "84,483.60",
+      "Shares Held": "1,380.00",
+      "Asset Category": "Equity",
+      "Price": "61.22000000000001"
+    },
+    {
+      "Name": "BOOKING HOLDINGS INC",
+      "Ticker": "BKNG",
+      "Identifier": "BDRXDB4",
+      "Weight": "0.32%",
+      "Market Value": "78,936.84",
+      "Shares Held": "522.00",
+      "Asset Category": "Equity",
+      "Price": "151.22"
+    },
+    {
+      "Name": "DELL TECHNOLOGIES -C",
+      "Ticker": "DELL",
+      "Identifier": "BHKD3S6",
+      "Weight": "0.30%",
+      "Market Value": "74,318.62",
+      "Shares Held": "206.00",
+      "Asset Category": "Equity",
+      "Price": "360.77"
+    },
+    {
+      "Name": "SNOWFLAKE INC",
+      "Ticker": "SNOW",
+      "Identifier": "BN134B7",
+      "Weight": "0.29%",
+      "Market Value": "70,600.95",
+      "Shares Held": "241.00",
+      "Asset Category": "Equity",
+      "Price": "292.95"
+    },
+    {
+      "Name": "SANDISK CORP",
+      "Ticker": "SNDK",
+      "Identifier": "BSNPZV3",
+      "Weight": "0.28%",
+      "Market Value": "69,066.17",
+      "Shares Held": "791.00",
+      "Asset Category": "Equity",
+      "Price": "87.31500632111252"
+    },
+    {
+      "Name": "SPOTIFY TECHNOLOGY SA",
+      "Ticker": "SPOT",
+      "Identifier": "BFZ1K46",
+      "Weight": "0.27%",
+      "Market Value": "65,563.18",
+      "Shares Held": "107.00",
+      "Asset Category": "Equity",
+      "Price": "612.7399999999999"
+    },
+    {
+      "Name": "MOTOROLA SOLUTIONS INC",
+      "Ticker": "MSI",
+      "Identifier": "B5BKPQ4",
+      "Weight": "0.27%",
+      "Market Value": "65,491.28",
+      "Shares Held": "116.00",
+      "Asset Category": "Equity",
+      "Price": "564.58"
+    },
+    {
+      "Name": "CORNING INC",
+      "Ticker": "GLW",
+      "Identifier": "2224701",
+      "Weight": "0.25%",
+      "Market Value": "60,768.70",
+      "Shares Held": "557.00",
+      "Asset Category": "Equity",
+      "Price": "109.1"
+    },
+    {
+      "Name": "SERVICENOW INC",
+      "Ticker": "NOW",
+      "Identifier": "B80NXX8",
+      "Weight": "0.23%",
+      "Market Value": "56,686.08",
+      "Shares Held": "726.00",
+      "Asset Category": "Equity",
+      "Price": "78.08"
+    },
+    {
+      "Name": "ADOBE INC",
+      "Ticker": "ADBE",
+      "Identifier": "2008154",
+      "Weight": "0.23%",
+      "Market Value": "55,981.38",
+      "Shares Held": "273.00",
+      "Asset Category": "Equity",
+      "Price": "205.06"
+    },
+    {
+      "Name": "AIRBNB INC-CLASS A",
+      "Ticker": "ABNB",
+      "Identifier": "BMGYYH4",
+      "Weight": "0.22%",
+      "Market Value": "54,162.00",
+      "Shares Held": "295.00",
+      "Asset Category": "Equity",
+      "Price": "183.6"
+    },
+    {
+      "Name": "SYNOPSYS INC",
+      "Ticker": "SNPS",
+      "Identifier": "2867719",
+      "Weight": "0.22%",
+      "Market Value": "54,068.48",
+      "Shares Held": "128.00",
+      "Asset Category": "Equity",
+      "Price": "422.41"
+    },
+    {
+      "Name": "CADENCE DESIGN SYS INC",
+      "Ticker": "CDNS",
+      "Identifier": "2302232",
+      "Weight": "0.22%",
+      "Market Value": "53,506.56",
+      "Shares Held": "192.00",
+      "Asset Category": "Equity",
+      "Price": "278.68"
+    },
+    {
+      "Name": "INTUIT INC",
+      "Ticker": "INTU",
+      "Identifier": "2459020",
+      "Weight": "0.21%",
+      "Market Value": "50,499.00",
+      "Shares Held": "181.00",
+      "Asset Category": "Equity",
+      "Price": "279.0"
+    },
+    {
+      "Name": "MERCADOLIBRE INC",
+      "Ticker": "MELI",
+      "Identifier": "B23X1H3",
+      "Weight": "0.20%",
+      "Market Value": "50,072.88",
+      "Shares Held": "33.00",
+      "Asset Category": "Equity",
+      "Price": "1517.36"
+    },
+    {
+      "Name": "DOORDASH INC - A",
+      "Ticker": "DASH",
+      "Identifier": "BN13P03",
+      "Weight": "0.20%",
+      "Market Value": "48,522.12",
+      "Shares Held": "278.00",
+      "Asset Category": "Equity",
+      "Price": "174.54"
+    },
+    {
+      "Name": "MONOLITHIC POWER SYSTEMS INC",
+      "Ticker": "MPWR",
+      "Identifier": "B01Z7J1",
+      "Weight": "0.20%",
+      "Market Value": "47,837.46",
+      "Shares Held": "33.00",
+      "Asset Category": "Equity",
+      "Price": "1449.62"
+    },
+    {
+      "Name": "NXP SEMICONDUCTORS NV",
+      "Ticker": "NXPI",
+      "Identifier": "B505PN7",
+      "Weight": "0.20%",
+      "Market Value": "47,743.98",
+      "Shares Held": "177.00",
+      "Asset Category": "Equity",
+      "Price": "269.74"
+    },
+    {
+      "Name": "HEWLETT PACKARD ENTERPRISE",
+      "Ticker": "HPE",
+      "Identifier": "BYVYWS0",
+      "Weight": "0.19%",
+      "Market Value": "46,103.85",
+      "Shares Held": "923.00",
+      "Asset Category": "Equity",
+      "Price": "49.95"
+    },
+    {
+      "Name": "DATADOG INC - CLASS A",
+      "Ticker": "DDOG",
+      "Identifier": "BKT9Y49",
+      "Weight": "0.19%",
+      "Market Value": "45,676.80",
+      "Shares Held": "234.00",
+      "Asset Category": "Equity",
+      "Price": "195.2"
+    },
+    {
+      "Name": "LUMENTUM HOLDINGS INC",
+      "Ticker": "LITE",
+      "Identifier": "BYM9ZP2",
+      "Weight": "0.17%",
+      "Market Value": "40,571.37",
+      "Shares Held": "63.00",
+      "Asset Category": "Equity",
+      "Price": "643.99"
+    },
+    {
+      "Name": "AMETEK INC",
+      "Ticker": "AME",
+      "Identifier": "2089212",
+      "Weight": "0.16%",
+      "Market Value": "38,810.66",
+      "Shares Held": "161.00",
+      "Asset Category": "Equity",
+      "Price": "241.06"
     }
   ]
 }

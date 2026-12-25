@@ -2,7 +2,7 @@
   "ticker": "EDGQ",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 6,
+  "totalRows": 7,
   "headers": [
     "Name",
     "Ticker",
@@ -14,58 +14,74 @@
   ],
   "rows": [
     {
-      "Name": "Invesco NASDAQ 100 ETF",
-      "Ticker": "QQQM",
-      "Identifier": "BMXZ8S9",
-      "Weight": "58.97%",
-      "Market Value": "6,193,589.12",
-      "Shares Held": "22,208",
-      "Asset Category": "Fund"
-    },
-    {
-      "Name": "iShares Nasdaq 100 ETF",
-      "Ticker": "IQQ",
-      "Identifier": "BWM2VK4",
-      "Weight": "35.56%",
-      "Market Value": "3,734,355.6",
-      "Shares Held": "162,930",
-      "Asset Category": "Fund"
-    },
-    {
-      "Name": "Schwab U.S. Large-Cap Growth ETF",
-      "Ticker": "SCHG",
-      "Identifier": "B4ZGNX4",
-      "Weight": "2.90%",
-      "Market Value": "304,710.9",
-      "Shares Held": "9,085",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Vanguard Information Technology ETF",
-      "Ticker": "VGT",
-      "Identifier": "2354266",
-      "Weight": "2.12%",
-      "Market Value": "222,158.5",
-      "Shares Held": "2,050",
-      "Asset Category": "Fund"
-    },
-    {
-      "Name": "U.S. Dollar",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.52%",
-      "Market Value": "54,356.24",
-      "Shares Held": "54,356.24",
-      "Asset Category": ""
-    },
-    {
-      "Name": "OPTIONS",
+      "Name": "4QQQ 12/24/2026 C677.9",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "-0.07%",
       "Market Value": "-6,932.31",
-      "Shares Held": "-6,932.31",
-      "Asset Category": ""
+      "Shares Held": "-47.00",
+      "Asset Category": "Equity",
+      "Price": "147.4959574468085"
+    },
+    {
+      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.11%",
+      "Market Value": "11,755.88",
+      "Shares Held": "11,755.88",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "INVESCO NASDAQ 100 ETF",
+      "Ticker": "QQQM",
+      "Identifier": "BMXZ8S9",
+      "Weight": "59.05%",
+      "Market Value": "6,193,589.12",
+      "Shares Held": "22,208.00",
+      "Asset Category": "Fund",
+      "Price": "278.89"
+    },
+    {
+      "Name": "ISHRS NASDAQ 100 ETF",
+      "Ticker": "IQQ",
+      "Identifier": "BWM2VK4",
+      "Weight": "35.61%",
+      "Market Value": "3,734,355.60",
+      "Shares Held": "162,930.00",
+      "Asset Category": "Fund",
+      "Price": "22.92"
+    },
+    {
+      "Name": "SCHWAB US LARGE-CAP GROWTH",
+      "Ticker": "SCHG",
+      "Identifier": "B4ZGNX4",
+      "Weight": "2.90%",
+      "Market Value": "304,710.90",
+      "Shares Held": "9,085.00",
+      "Asset Category": "Equity",
+      "Price": "33.54"
+    },
+    {
+      "Name": "VANGUARD INFO TECH ETF",
+      "Ticker": "VGT",
+      "Identifier": "2354266",
+      "Weight": "2.12%",
+      "Market Value": "222,158.50",
+      "Shares Held": "2,050.00",
+      "Asset Category": "Fund",
+      "Price": "108.37"
+    },
+    {
+      "Name": "CASH",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.27%",
+      "Market Value": "28,148.24",
+      "Shares Held": "28,148.24",
+      "Asset Category": "Cash",
+      "Price": "1.0"
     }
   ]
 }

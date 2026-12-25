@@ -2,7 +2,7 @@
   "ticker": "MLPD",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 3,
+  "totalRows": 4,
   "headers": [
     "Name",
     "Ticker",
@@ -14,31 +14,44 @@
   ],
   "rows": [
     {
-      "Name": "Global X MLP & Energy Infrastructure ETF",
+      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.01%",
+      "Market Value": "-2,221.19",
+      "Shares Held": "-2,221.19",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "2MLPX US 01/15/2027 C71",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-5.39%",
+      "Market Value": "-1,477,422.85",
+      "Shares Held": "-3,873.00",
+      "Asset Category": "Equity",
+      "Price": "381.4672992512264"
+    },
+    {
+      "Name": "GLOBAL X MLP & ENERGY INFRAS",
       "Ticker": "MLPX",
       "Identifier": "BMCJKQ4",
-      "Weight": "104.22%",
-      "Market Value": "29,397,663.37",
-      "Shares Held": "395,183",
-      "Asset Category": "Equity"
+      "Weight": "105.23%",
+      "Market Value": "28,861,162.69",
+      "Shares Held": "387,971.00",
+      "Asset Category": "Equity",
+      "Price": "74.39"
     },
     {
-      "Name": "U.S. Dollar",
+      "Name": "CASH",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "1.11%",
-      "Market Value": "314,389.41",
-      "Shares Held": "314,389.41",
-      "Asset Category": ""
-    },
-    {
-      "Name": "OPTIONS",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-5.34%",
-      "Market Value": "-1,504,888.5",
-      "Shares Held": "-1,504,888.5",
-      "Asset Category": ""
+      "Weight": "0.17%",
+      "Market Value": "45,410.61",
+      "Shares Held": "45,410.61",
+      "Asset Category": "Cash",
+      "Price": "1.0"
     }
   ]
 }

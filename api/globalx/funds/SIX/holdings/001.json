@@ -2,7 +2,7 @@
   "ticker": "SIX",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 8,
+  "totalRows": 10,
   "headers": [
     "Name",
     "Ticker",
@@ -14,76 +14,104 @@
   ],
   "rows": [
     {
-      "Name": "Apple Inc.",
-      "Ticker": "AAPL",
-      "Identifier": "2046251",
-      "Weight": "26.43%",
-      "Market Value": "240,663,570.73",
-      "Shares Held": "702,811",
-      "Asset Category": "Equity"
+      "Name": "TRS AAPL 6/22/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.02%",
+      "Market Value": "171,215.00",
+      "Shares Held": "500.00",
+      "Asset Category": "Equity",
+      "Price": "342.43"
     },
     {
-      "Name": "Microsoft Corporation",
-      "Ticker": "MSFT",
-      "Identifier": "2588173",
-      "Weight": "18.06%",
-      "Market Value": "164,451,901.61",
-      "Shares Held": "357,341",
-      "Asset Category": "Equity"
+      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.01%",
+      "Market Value": "-68,316.58",
+      "Shares Held": "-68,316.58",
+      "Asset Category": "Cash",
+      "Price": "1.0"
     },
     {
-      "Name": "NVIDIA Corporation",
-      "Ticker": "NVDA",
-      "Identifier": "2379504",
-      "Weight": "17.21%",
-      "Market Value": "156,711,391.68",
-      "Shares Held": "1,112,928",
-      "Asset Category": "Equity"
+      "Name": "TRS AAPL 6/22/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.02%",
+      "Market Value": "-171,014.20",
+      "Shares Held": "-171,014.20",
+      "Asset Category": "Equity",
+      "Price": "1.0"
     },
     {
-      "Name": "Alphabet Inc. Class A",
-      "Ticker": "GOOGL",
-      "Identifier": "BYVY8G0",
-      "Weight": "15.48%",
-      "Market Value": "140,887,051.22",
-      "Shares Held": "486,791",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Amazon.com, Inc.",
-      "Ticker": "AMZN",
-      "Identifier": "2000019",
-      "Weight": "14.18%",
-      "Market Value": "129,059,722.44",
-      "Shares Held": "472,331",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Meta Platforms Inc Class A",
-      "Ticker": "META",
-      "Identifier": "B7TL820",
-      "Weight": "8.57%",
-      "Market Value": "78,033,499.86",
-      "Shares Held": "106,863",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "U.S. Dollar",
+      "Name": "CASH",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "0.08%",
       "Market Value": "768,953.32",
       "Shares Held": "768,953.32",
-      "Asset Category": ""
+      "Asset Category": "Cash",
+      "Price": "1.0"
     },
     {
-      "Name": "DERIVATIVE SECURITIES (OTHER)",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "-0.02%",
-      "Market Value": "-171,014.2",
-      "Shares Held": "-171,014.2",
-      "Asset Category": ""
+      "Name": "APPLE INC",
+      "Ticker": "AAPL",
+      "Identifier": "2046251",
+      "Weight": "26.42%",
+      "Market Value": "240,492,355.73",
+      "Shares Held": "702,311.00",
+      "Asset Category": "Equity",
+      "Price": "342.43"
+    },
+    {
+      "Name": "MICROSOFT CORP",
+      "Ticker": "MSFT",
+      "Identifier": "2588173",
+      "Weight": "18.07%",
+      "Market Value": "164,451,901.61",
+      "Shares Held": "357,341.00",
+      "Asset Category": "Equity",
+      "Price": "460.21"
+    },
+    {
+      "Name": "NVIDIA CORP",
+      "Ticker": "NVDA",
+      "Identifier": "2379504",
+      "Weight": "17.21%",
+      "Market Value": "156,711,391.68",
+      "Shares Held": "1,112,928.00",
+      "Asset Category": "Equity",
+      "Price": "140.81"
+    },
+    {
+      "Name": "ALPHABET INC-CL A",
+      "Ticker": "GOOGL",
+      "Identifier": "BYVY8G0",
+      "Weight": "15.48%",
+      "Market Value": "140,887,051.22",
+      "Shares Held": "486,791.00",
+      "Asset Category": "Equity",
+      "Price": "289.42"
+    },
+    {
+      "Name": "AMAZON.COM INC",
+      "Ticker": "AMZN",
+      "Identifier": "2000019",
+      "Weight": "14.18%",
+      "Market Value": "129,059,722.44",
+      "Shares Held": "472,331.00",
+      "Asset Category": "Equity",
+      "Price": "273.24"
+    },
+    {
+      "Name": "META PLATFORMS INC",
+      "Ticker": "META",
+      "Identifier": "B7TL820",
+      "Weight": "8.57%",
+      "Market Value": "78,033,499.86",
+      "Shares Held": "106,863.00",
+      "Asset Category": "Equity",
+      "Price": "730.22"
     }
   ]
 }

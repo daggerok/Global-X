@@ -12,50 +12,50 @@
   "terGrossValue": 0.75,
   "nav": {
     "display": "$34.49",
-    "value": 34.4857,
+    "value": 34.49,
     "asOfDate": "Dec 23 2026",
-    "dailyChangeText": "$-0.20 (-0.59%)",
+    "dailyChangeText": "$-1.00 (-2.82%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 33.89,
+  "navValue": 34.49,
   "aum": {
-    "display": "$3.55 M",
-    "value": 3548750,
+    "display": "$3.45M",
+    "value": 3448573.9,
     "asOfDate": "Dec 23 2026",
     "source": "Global X ETF lineup \"Net Assets\""
   },
-  "aumValue": 3389406.73,
+  "aumValue": 3448573.9,
   "asOfDate": "Dec 23 2026",
   "inceptionDate": "Sep 10 2026",
   "inceptionDateFundPage": "Sep 10 2026",
   "exchange": "Cboe BZX",
-  "closePrice": "$35.18",
-  "closePriceValue": 33.3,
+  "closePrice": "$35.27",
+  "closePriceValue": 35.27,
   "premiumDiscount": {
     "display": "2.27%",
-    "value": 2.27,
-    "derivedValue": -1.74,
+    "value": 2.2742,
+    "derivedValue": 2.26,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
-  "premiumDiscountValue": -1.7501,
-  "premiumDiscountDerivedValue": -1.74,
+  "premiumDiscountValue": 2.2742,
+  "premiumDiscountDerivedValue": 2.26,
   "premiumDiscountKind": "official (fund page Daily Premium / Discount, latest day)",
   "bidAskSpread": {
-    "display": "0.32%",
-    "value": 0.32,
-    "asOfDate": "Dec 15 2026",
+    "display": "0.27%",
+    "value": 0.27,
+    "asOfDate": "Dec 23 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread\")"
   },
-  "bidAskSpreadValue": 0.32,
+  "bidAskSpreadValue": 0.27,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 3389406.73,
+  "totalNetAssets": 3448573.9,
   "sharesOutstanding": {
     "display": "100,000",
     "value": 100000,
-    "asOfDate": "Dec 15 2026"
+    "asOfDate": "Dec 23 2026"
   },
-  "netAssetsAsOf": "Dec 15 2026",
-  "secYieldAsOf": "Dec 15 2026",
+  "netAssetsAsOf": "Dec 23 2026",
+  "secYieldAsOf": "Dec 23 2026",
   "distributions": {
     "frequency": "Semi-Annually",
     "paymentsPerYear": 2,
@@ -125,29 +125,7 @@
     "secYieldText": "0.49%",
     "dividendYieldBasis": null,
     "returnsBasis": "official Global X fund page NAV Performance (monthly series)",
-    "performanceAsOf": "2026-11-30",
-    "week52Low": 27.6283,
-    "week52High": 59.035,
-    "range52w": 24.03,
-    "range52wClose": 35.1755,
-    "range52wAsOf": "2026-12-24",
-    "range52wSince": "2026-09-11",
-    "range52wBasis": "Close",
-    "pctFrom52wHigh": -40.42,
-    "athPrice": 59.035,
-    "athDate": "2026-10-06",
-    "athBasis": "daily closes since 2026-09-11",
-    "pctFromAth": -40.42,
-    "sigmaFromMean60d": -0.69,
-    "high60d": 59.035,
-    "low60d": 27.6283,
-    "relStrength3mSpy": -29.57,
-    "stressReturnSpy": -43.59,
-    "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-    "relStrength3mQqq": -25.05,
-    "stressReturnQqq": -53.2,
-    "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-    "benchmarkAsOf": "2026-12-24"
+    "performanceAsOf": "2026-11-30"
   },
   "distributionFrequency": "06 - Semi-annually",
   "providerCategory": "Equity / Thematic",
@@ -156,10 +134,11 @@
       "./holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 18,
+    "totalRows": 22,
     "asOfDate": "Dec 23 2026",
     "asOf": "2026-12-23",
-    "source": "TradingView"
+    "source": "https://assets.globalxetfs.com/funds/holdings/mlcc_full-holdings_20261223.csv",
+    "sourceKind": "official Global X daily full-holdings CSV (assets.globalxetfs.com)"
   },
   "history": {
     "pages": [
@@ -169,7 +148,7 @@
     "totalRows": 74,
     "asOfDate": "Dec 24 2026",
     "asOf": "2026-12-24",
-    "source": "TradingView",
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/MLCC",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
   "navKind": "official (fund page Fund Details)",
@@ -178,7 +157,7 @@
     "site": "https://www.globalxetfs.com",
     "lineup": "https://www.globalxetfs.com/explore",
     "fundPage": "https://www.globalxetfs.com/funds/mlcc/",
-    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/mlcc_full-holdings_20261215.csv",
+    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/mlcc_full-holdings_20261223.csv",
     "holdingsSource": "official Global X daily full-holdings CSV (assets.globalxetfs.com)",
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/MLCC",
@@ -207,10 +186,10 @@
     "managementFeeValue": 0.75
   },
   "marketPrice": {
-    "display": "$35.18",
-    "value": 35.1755,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$-0.15 (-0.45%)",
+    "display": "$35.27",
+    "value": 35.27,
+    "asOfDate": "Dec 23 2026",
+    "dailyChangeText": "$0.14 (0.40%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },
   "yields": {
@@ -226,7 +205,7 @@
     "secYieldKind": "official Global X 30-Day SEC Yield",
     "distributionAmountText": null,
     "distributionAmountPercentText": null,
-    "distributionInfoAsOfDate": "Dec 15 2026"
+    "distributionInfoAsOfDate": "Dec 23 2026"
   },
   "navIndex": null,
   "documents": {

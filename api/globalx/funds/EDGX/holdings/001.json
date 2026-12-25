@@ -2,7 +2,7 @@
   "ticker": "EDGX",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 4,
+  "totalRows": 5,
   "headers": [
     "Name",
     "Ticker",
@@ -14,40 +14,54 @@
   ],
   "rows": [
     {
-      "Name": "BNY Mellon US Large Cap Core Equity ETF",
-      "Ticker": "BKLC",
-      "Identifier": "BKY6348",
-      "Weight": "83.13%",
-      "Market Value": "5,662,171.08",
-      "Shares Held": "120063",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "State Street SPDR Portfolio S&P 500 ETF",
-      "Ticker": "SPYM",
-      "Identifier": "B0Q4NL7",
-      "Weight": "16.62%",
-      "Market Value": "1,132,102",
-      "Shares Held": "13100",
-      "Asset Category": "Fund"
-    },
-    {
-      "Name": "U.S. Dollar",
+      "Name": "OTHER PAYABLE & RECEIVABLES",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "0.48%",
-      "Market Value": "32,870.41",
-      "Shares Held": "32870.41",
-      "Asset Category": ""
+      "Weight": "0.00%",
+      "Market Value": "13.97",
+      "Shares Held": "13.97",
+      "Asset Category": "Cash",
+      "Price": "1.0"
     },
     {
-      "Name": "OPTIONS",
+      "Name": "4SPY 12/24/2026 C727.39",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "-0.23%",
       "Market Value": "-15,822.02",
-      "Shares Held": "-15822.02",
-      "Asset Category": ""
+      "Shares Held": "-22.00",
+      "Asset Category": "Equity",
+      "Price": "719.1827272727273"
+    },
+    {
+      "Name": "BNY MELLON US LRG CAP COR",
+      "Ticker": "BKLC",
+      "Identifier": "BKY6348",
+      "Weight": "83.27%",
+      "Market Value": "5,662,171.08",
+      "Shares Held": "120,063.00",
+      "Asset Category": "Equity",
+      "Price": "47.16"
+    },
+    {
+      "Name": "STE STR SPDR PT S&P 500 ETF",
+      "Ticker": "SPYM",
+      "Identifier": "B0Q4NL7",
+      "Weight": "16.65%",
+      "Market Value": "1,132,102.00",
+      "Shares Held": "13,100.00",
+      "Asset Category": "Fund",
+      "Price": "86.42"
+    },
+    {
+      "Name": "CASH",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.31%",
+      "Market Value": "21,206.41",
+      "Shares Held": "21,206.41",
+      "Asset Category": "Cash",
+      "Price": "1.0"
     }
   ]
 }
