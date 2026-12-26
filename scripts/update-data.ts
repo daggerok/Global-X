@@ -1,9 +1,10 @@
 #!/usr/bin/env bun
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -95,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -281,7 +282,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -332,8 +333,7 @@ function outputCounts(funds: number, holdings: number, history: number): string 
  */
 import { mkdir, readFile, readdir, writeFile, rm, rename, appendFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import * as path from 'node:path';
 
 // --- TLS trust store (identical in every ETF repo) ---
 const SYSTEM_CA_MARKER = 'ETF_UPDATER_SYSTEM_CA';
@@ -371,7 +371,7 @@ export function installSystemCa(mode: string, reexec: () => never = reexecWithSy
   }) as typeof fetch;
 }
 
-const REPO_ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const REPO_ROOT = path.join(__dirname, '..');
 let API_ROOT = path.join(REPO_ROOT, 'api', 'globalx');
 /** Test hook: the output directory is fixed for real runs (never a control). */
 export function setApiRootForTests(dir: string): void { API_ROOT = dir; }
@@ -751,7 +751,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap((prefix) => RETURN_PERIODS.map((period) => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 // Existing environment aliases that keep working.
 const CONTROL_ALIASES: Partial<Record<ControlName, string>> = { HISTORY_PAGE_SIZE: 'HISTORICAL_PAGE_SIZE' };
 
@@ -1018,7 +1018,7 @@ export function decodeHtmlEntities(text: string): string {
 export function extractNextFlightText(html: string): string {
   const chunks: string[] = [];
   const pattern = /self\.__next_f\.push\(\[1,("(?:\\.|[^"\\])*")\]\)/g;
-  for (const match of html.matchAll(pattern)) {
+  for (const match of Array.from(html.matchAll(pattern))) {
     try { chunks.push(JSON.parse(match[1])); } catch { /* ignore malformed chunks */ }
   }
   return chunks.join('');
@@ -1132,7 +1132,7 @@ export function parseGlobalXLineup(html: string): LineupFund[] {
   const records = parseNextFlightRecords(extractNextFlightText(html));
   const funds: LineupFund[] = [];
   const seen = new Set<string>();
-  const rows = collectFlightObjects([...records.values()], (row) => typeof row.ticker === 'string' && 'netExpensesValue' in row && 'hierarchyNames' in row);
+  const rows = collectFlightObjects(Array.from(records.values()), (row) => typeof row.ticker === 'string' && 'netExpensesValue' in row && 'hierarchyNames' in row);
   for (const row of rows) {
     const ticker = sanitizeTicker(row.ticker);
     if (!/^[A-Z]{2,6}$/.test(ticker) || seen.has(ticker)) continue;
@@ -1241,13 +1241,13 @@ function readFundPage(html: string): GlobalXFundPage {
   const flight = extractNextFlightText(html);
   const cards: FundPageCard[] = [];
   const pattern = /"className":"text-xs font-semibold text-muted-foreground","children":("(?:\\.|[^"\\])*")\}|"data-card-value-(?:\\.|[^"\\])*",\{"className":"[^"]*","children":("(?:\\.|[^"\\])*")\}/g;
-  for (const match of flight.matchAll(pattern)) {
+  for (const match of Array.from(flight.matchAll(pattern))) {
     const text = flightString(JSON.parse(match[1] ?? match[2]));
     if (match[1] !== undefined) cards.push({ label: text, values: [] });
     else cards.at(-1)?.values.push(text);
   }
   const recordMap = parseNextFlightRecords(flight);
-  return { flight, recordMap, records: [...recordMap.values()], cards };
+  return { flight, recordMap, records: Array.from(recordMap.values()), cards };
 }
 
 /** The text children of a Flight element tree, with lazy `$L<id>` references resolved. */
@@ -1532,7 +1532,7 @@ export function parseGlobalXPerformanceSection(html: string, sectionId: string):
   const cumulativeRows = byRow(cumulative);
   const navAnnual = annualRows.get('Fund NAV') ?? {};
   const navCumulative = cumulativeRows.get('Fund NAV') ?? {};
-  const benchmarkName = [...annualRows.keys()].find((label) => label !== 'Fund NAV' && label !== 'Market Price') ?? null;
+  const benchmarkName = Array.from(annualRows.keys()).find((label) => label !== 'Fund NAV' && label !== 'Market Price') ?? null;
   return {
     asOfDate: toIsoDate(annual?.asOf ?? cumulative?.asOf),
     nav: {
@@ -1984,7 +1984,7 @@ export function inferDistributionFrequency(exDates: string[], now: Date = new Da
     .filter((value) => value && value >= cutoff)
     .sort();
   if (recent.length < 3) return '00 - Unknown';
-  const unique = [...new Set(recent)].slice(-12);
+  const unique = Array.from(new Set(recent)).slice(-12);
   if (unique.length <= 1) return '00 - Unknown';
   const gaps: number[] = [];
   for (let index = 1; index < unique.length; index += 1) {
@@ -2036,7 +2036,7 @@ export function pageFileName(index: number): string {
 // Catalog
 // ---------------------------------------------------------------------------
 
-export type CatalogEntry = Record<string, unknown> & { ticker: string; holdings?: number; history?: number };
+export type CatalogEntry = Record<string, unknown> & { ticker: string; asOfDate?: unknown; holdings?: number; history?: number };
 
 function matchesRange(value: number | null, range: Range | undefined): boolean {
   if (!range) return true;
@@ -3132,7 +3132,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   const rows: Record<string, CatalogEntry> = {};
   for (const row of withoutStalePlaceholders(Object.values(previous), live)) rows[row.ticker] = row;
   for (const fund of lineup) if (!rows[fund.ticker]) rows[fund.ticker] = placeholderRow(fund);
-  for (const [ticker, entry] of byTicker) rows[ticker] = entry;
+  for (const [ticker, entry] of Array.from(byTicker)) rows[ticker] = entry;
   // A closed fund keeps its published row, marked closed (status, closedDate, closedSource).
   // the 52-week range and the swing metrics of every row from its published history pages (shared range-52w and swing blocks),
   // the dividend and the benchmark metrics and the price ranges of ranges.json and the candles of candles.json from one Yahoo daily chart per fund this run updated (shared dividends,
@@ -3211,7 +3211,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   }
 }
 
-if (import.meta.main) {
+if (require.main === module) {
   main().catch((error) => {
     console.error(errorMessage(error));
     process.exit(1);
