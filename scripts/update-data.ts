@@ -898,7 +898,9 @@ const RETRY_STATUS = new Set([408, 425, 429, 500, 502, 503, 504]);
 /** One attempt (headers AND body) may take this long before it is aborted and retried. */
 let REQUEST_TIMEOUT_MS = 45_000;
 let RETRY_BASE_MS = 1500;
-export function setFetchTuningForTests(timeoutMs: number, retryBaseMs: number): void { REQUEST_TIMEOUT_MS = timeoutMs; RETRY_BASE_MS = retryBaseMs; }
+/** Between two starts of r.jina.ai reads, whatever the concurrency: its keyless tier is about 20 requests per minute. */
+let PROXY_GAP_MS = 3_200;
+export function setFetchTuningForTests(timeoutMs: number, retryBaseMs: number, proxyGapMs = 0): void { REQUEST_TIMEOUT_MS = timeoutMs; RETRY_BASE_MS = retryBaseMs; PROXY_GAP_MS = proxyGapMs; }
 
 class NonRetryableError extends Error {}
 
@@ -918,7 +920,7 @@ export function challengeWarning(reason: string, rows: readonly Record<string, u
   const dates = rows.map((row) => toIsoDate(row.asOfDate)).filter(Boolean).sort();
   const newest = dates[dates.length - 1] ?? 'unknown';
   const atNewest = dates.filter((date) => date === newest).length;
-  return `WARNING globalxetfs.com answered the Vercel challenge (${reason}): SKIP_GLOBALX for this run, the published Global X figures are kept (newest NAV date ${newest}, ${atNewest} of ${rows.length} funds), holdings are read from the newer CSV files of assets.globalxetfs.com, Yahoo prices and history are refreshed; the next run tries the site again`;
+  return `WARNING globalxetfs.com answered the Vercel challenge (${reason}): SKIP_GLOBALX for this run, the published Global X figures are kept (newest NAV date ${newest}, ${atNewest} of ${rows.length} funds), a newer NAV is read from the fund pages through r.jina.ai, holdings are read from the newer CSV files of assets.globalxetfs.com, Yahoo prices and history are refreshed; the next run tries the site again`;
 }
 
 /**
@@ -2095,7 +2097,7 @@ export function passesDataFilters(metrics: Record<string, any>, monthEnd: Record
 // Per-fund update
 // ---------------------------------------------------------------------------
 
-type RunStats = { updated: number; unchanged: number; skipped: number; failed: number; challenged: string[]; lineupChallenged: boolean; csvHoldings: number };
+type RunStats = { updated: number; unchanged: number; skipped: number; failed: number; challenged: string[]; lineupChallenged: boolean; csvHoldings: number; proxyNav: number; proxyProblems: number };
 
 // --- metrics contract (STANDARD.md section 9a) -----------------------------
 export const OFFICIAL_RETURNS_BASIS = 'official Global X fund page NAV Performance (monthly series)';
@@ -2311,19 +2313,202 @@ async function newerHoldingsCsv(ticker: string, publishedAsOf: string, config: U
   return null;
 }
 
+// --- fund page through r.jina.ai (Q31, owner 2026-12-26) -------------------
+export const PROXY_PREFIX = 'https://r.jina.ai/';
+/** After this many funds in a row without an answer the proxy is not asked again in the run. */
+const PROXY_GIVE_UP_AFTER = 6;
+const PROXY_LANES = 4;
+
+/** The figures of the Fund Details, ETF Prices and Latest Premium / Discount panels, all of one day. */
+export type ProxyFundPage = {
+  asOf: string;
+  nav: number;
+  navChange: string | null;
+  marketPrice: number;
+  marketPriceChange: string | null;
+  premiumDiscount: number | null;
+  netAssets: number | null;
+  sharesOutstanding: number | null;
+  bidAskSpread: number | null;
+};
+
+/** One panel of the rendered page: its `As of` day and its `*   Label value` rows (the value may stand on the next line). */
+function proxyPanel(markdown: string, heading: string): { asOf: string; rows: string[] } {
+  const at = markdown.indexOf(`\n${heading}\n`);
+  if (at < 0) return { asOf: '', rows: [] };
+  const rest = markdown.slice(at + heading.length + 2);
+  const end = rest.search(/\n#{2,4} /);
+  const body = end < 0 ? rest : rest.slice(0, end);
+  return {
+    asOf: calendarIso(/^\s*As of ([A-Z][a-z]+\.? \d{1,2}, \d{4})\s*$/m.exec(body)?.[1]) ?? '',
+    rows: body.split(/\n\*\s+/).slice(1).map((row) => cleanText(row)),
+  };
+}
+
+function proxyRow(rows: readonly string[], label: string, from = 0): string | null {
+  const row = rows.slice(from).find((text) => text.startsWith(`${label} `));
+  const value = row === undefined ? '' : row.slice(label.length).trim().split(/ (?=\[)/)[0];
+  return isMissingCell(value) ? null : value;
+}
+
+/**
+ * Reads the markdown r.jina.ai renders of a fund page. Throws when it is not the page of this fund (a Vercel checkpoint, a
+ * 404), when NAV or market price is missing, or when the panels carry different days: such a fund stays as published.
+ */
+export function parseProxyFundPage(markdown: string, ticker: string): ProxyFundPage {
+  const title = /^Title: (.*)$/m.exec(markdown)?.[1] ?? '';
+  if (/Vercel Security Checkpoint/i.test(title)) throw new Error('the proxy got the Vercel challenge');
+  const details = proxyPanel(markdown, '### Fund Details');
+  const prices = proxyPanel(markdown, '### ETF Prices');
+  const premium = proxyPanel(markdown, '#### Latest Premium / Discount');
+  if (sanitizeTicker(proxyRow(details.rows, 'Ticker')) !== ticker) throw new Error(`the rendered page "${title.slice(0, 80)}" is not the page of ${ticker}`);
+  const nav = numberOrNull(proxyRow(prices.rows, 'NAV'));
+  const marketPrice = numberOrNull(proxyRow(prices.rows, 'Market Price'));
+  if (nav === null || marketPrice === null || nav <= 0 || marketPrice <= 0) throw new Error('the rendered page has no NAV or market price');
+  if (!prices.asOf || prices.asOf !== details.asOf) throw new Error(`the panels carry different days (ETF Prices ${prices.asOf || 'none'}, Fund Details ${details.asOf || 'none'})`);
+  const change = (label: string): string | null => {
+    const at = prices.rows.findIndex((row) => row.startsWith(`${label} `));
+    const next = /^Daily Change (\S+) \/ (\S+)$/.exec(prices.rows[at + 1] ?? '');
+    const value = next ? numberOrNull(next[1]) : null, percent = next ? numberOrNull(next[2]) : null;
+    return value === null || percent === null ? null : `${formatMoneyText(value)} (${formatPercentText(percent)})`;
+  };
+  return {
+    asOf: prices.asOf,
+    nav,
+    navChange: change('NAV'),
+    marketPrice,
+    marketPriceChange: change('Market Price'),
+    premiumDiscount: premium.asOf === prices.asOf ? numberOrNull(proxyRow(premium.rows, 'Premium / Discount')) : null,
+    netAssets: moneyOrNull(proxyRow(details.rows, 'Net Assets')),
+    sharesOutstanding: numberOrNull(proxyRow(details.rows, 'Shares Outstanding')),
+    bidAskSpread: numberOrNull(proxyRow(details.rows, '30-Day Median Bid-Ask Spread')),
+  };
+}
+
+/** The newest day whose NAV can be on the site: today only on a weekday from 17:00 New York, else the weekday before. */
+export function newestNavDay(now: Date = new Date()): string {
+  const [last, before] = recentWeekdays(now, 2);
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+  const hour = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: '2-digit', hourCycle: 'h23' }).format(now));
+  return last === today && hour < 17 ? before : last;
+}
+
+type ProxyAnswer = { page: ProxyFundPage } | { problem: string } | null;
+/** The proxy state of one run: the shared gate, the reads already started and the funds in a row without an answer. */
+let proxyState = { nextStart: 0, misses: 0, reads: new Map<string, Promise<ProxyAnswer>>() };
+
+async function requestProxyFundPage(ticker: string, publishedAsOf: string): Promise<ProxyAnswer> {
+  if (publishedAsOf >= newestNavDay()) return null; // nothing newer can be on the site
+  let problem = '';
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    if (proxyState.misses >= PROXY_GIVE_UP_AFTER) return { problem: problem || `not asked: ${PROXY_GIVE_UP_AFTER} funds in a row got no answer` };
+    const start = Math.max(Date.now(), proxyState.nextStart);
+    proxyState.nextStart = start + PROXY_GAP_MS;
+    if (start > Date.now()) await sleep(start - Date.now());
+    try {
+      // X-No-Cache: the proxy otherwise serves its cached snapshot of the challenge page
+      const response = await fetch(`${PROXY_PREFIX}${globalxFundPageUrl(ticker)}`, { headers: { Accept: 'text/plain', 'X-No-Cache': 'true' }, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
+      if (!response.ok) throw new Error(`r.jina.ai: HTTP ${response.status}`);
+      const page = parseProxyFundPage(await response.text(), ticker);
+      proxyState.misses = 0;
+      return page.asOf > publishedAsOf && page.asOf <= recentWeekdays(new Date(), 1)[0] ? { page } : null;
+    } catch (error) {
+      problem = errorMessage(error);
+    }
+  }
+  proxyState.misses += 1;
+  return { problem };
+}
+
+/** One read per fund and run; never rejects. null: the published NAV is already the newest one. */
+function readProxyFundPage(ticker: string, publishedAsOf: string): Promise<ProxyAnswer> {
+  const started = proxyState.reads.get(ticker);
+  if (started) return started;
+  const read = requestProxyFundPage(ticker, publishedAsOf);
+  proxyState.reads.set(ticker, read);
+  return read;
+}
+
+/** Reads the fund pages ahead of the fund workers, so the slow proxy does not add its time to theirs. */
+function startProxyReads(funds: ReadonlyArray<{ ticker: string; publishedAsOf: string }>, stopped: () => boolean): void {
+  const queue = funds.slice();
+  for (let lane = 0; lane < PROXY_LANES; lane += 1) {
+    void (async () => {
+      for (let fund = queue.shift(); fund && !stopped(); fund = queue.shift()) await readProxyFundPage(fund.ticker, fund.publishedAsOf);
+    })();
+  }
+}
+
+/**
+ * Puts the figures of the rendered page into a published fund: NAV, market price, premium or discount, and net assets,
+ * shares and spread when the page prints them. Returns, yields and distributions stay with the dates they carry.
+ */
+export function withProxyFundPage(entry: CatalogEntry, meta: Record<string, any>, page: ProxyFundPage): { entry: CatalogEntry; meta: Record<string, any> } {
+  const day = formatGlobalXDate(page.asOf);
+  const navKind = 'official (fund page Fund Details)';
+  const derived = round(((page.marketPrice - page.nav) / page.nav) * 100, 2);
+  const premium = page.premiumDiscount ?? derived;
+  const premiumKind = page.premiumDiscount !== null ? 'official (fund page Daily Premium / Discount, latest day)' : 'derived (Market Price - NAV) / NAV';
+  const row: Record<string, unknown> = {
+    asOfDate: day,
+    navValue: page.nav,
+    navKind,
+    closePrice: formatMoneyText(page.marketPrice),
+    closePriceValue: page.marketPrice,
+    premiumDiscountValue: premium,
+    premiumDiscountDerivedValue: derived,
+    premiumDiscountKind: premiumKind,
+    ...(page.netAssets === null ? {} : { aumValue: page.netAssets, totalNetAssets: page.netAssets, netAssetsAsOf: day }),
+    ...(page.bidAskSpread === null ? {} : { bidAskSpreadValue: page.bidAskSpread }),
+  };
+  const aum = page.netAssets === null ? null : formatAumDisplay(page.netAssets);
+  const spread = page.bidAskSpread === null ? null : `${page.bidAskSpread.toFixed(2)}%`;
+  return {
+    entry: {
+      ...entry,
+      ...row,
+      nav: formatMoneyText(page.nav),
+      premiumDiscount: formatPercentText(premium),
+      ...(aum === null ? {} : { aum }),
+      ...(spread === null ? {} : { bidAskSpread: spread }),
+      ...(page.sharesOutstanding === null ? {} : { sharesOutstanding: page.sharesOutstanding }),
+    },
+    meta: {
+      ...meta,
+      ...row,
+      nav: { display: formatMoneyText(page.nav), value: page.nav, asOfDate: day, dailyChangeText: page.navChange, kind: navKind },
+      marketPrice: { display: formatMoneyText(page.marketPrice), value: page.marketPrice, asOfDate: day, dailyChangeText: page.marketPriceChange, source: 'Global X fund page Fund Details "Market Price"' },
+      premiumDiscount: { display: formatPercentText(premium), value: premium, derivedValue: derived, kind: premiumKind },
+      ...(aum === null ? {} : { aum: { display: aum, value: page.netAssets, asOfDate: day, source: 'Global X fund page Fund Details "Net Assets"' } }),
+      ...(spread === null ? {} : { bidAskSpread: { ...meta.bidAskSpread, display: spread, value: page.bidAskSpread, asOfDate: day } }),
+      ...(page.sharesOutstanding === null ? {} : { sharesOutstanding: { display: page.sharesOutstanding.toLocaleString('en-US'), value: page.sharesOutstanding, asOfDate: day } }),
+      source: { ...meta.source, premiumDiscountSource: premiumKind, fundPageRendering: 'read-only rendering proxy (r.jina.ai) of the official fund page: NAV, market price, premium or discount, net assets, shares, spread' },
+    },
+  };
+}
+
+/** The open funds whose NAV is older than the newest one of the feed, as one line; null when there is none. */
+export function oldNavLine(rows: ReadonlyArray<Record<string, unknown>>): string | null {
+  const dated = rows.filter((row) => row.status !== 'closed').map((row) => ({ ticker: String(row.ticker), day: calendarIso(row.asOfDate) ?? '' })).filter((row) => row.day);
+  const newest = dated.reduce((day, row) => (row.day > day ? row.day : day), '');
+  const old = dated.filter((row) => row.day < newest).sort((a, b) => (a.ticker < b.ticker ? -1 : 1));
+  return old.length ? `OLD NAV: ${old.length} of ${dated.length} funds keep a NAV older than ${newest}: ${old.map((row) => `${row.ticker} ${row.day}`).join(', ')}` : null;
+}
+
 /**
  * SKIP_GLOBALX keeps every published figure and only refreshes the Yahoo
  * history (a fund is never rewritten from an empty page). When the run fell back
- * to it because of the Vercel challenge (`readHoldings`), a newer holdings CSV
- * replaces the published sheet; NAV and every fund page figure stay.
+ * to it because of the Vercel challenge (`readIssuer`), a newer holdings CSV
+ * replaces the published sheet and a newer NAV comes from the fund page read
+ * through r.jina.ai (`withProxyFundPage`); the other fund page figures stay.
  */
-async function updateHistoryOnly(fund: LineupFund, previousEntry: CatalogEntry | undefined, config: UpdaterConfig, stats: RunStats, readHoldings: boolean): Promise<CatalogEntry> {
+async function updateHistoryOnly(fund: LineupFund, previousEntry: CatalogEntry | undefined, config: UpdaterConfig, stats: RunStats, readIssuer: boolean): Promise<CatalogEntry> {
   const ticker = fund.ticker;
   const previousMeta = await readPreviousMeta(ticker);
   if (!previousEntry || !previousMeta) throw new Error(`${ticker}: SKIP_GLOBALX needs previously published data`);
 
   const publishedAsOf = calendarIso(previousMeta.holdings?.asOf) ?? calendarIso(previousMeta.holdings?.asOfDate) ?? '';
-  const sheet = readHoldings ? await newerHoldingsCsv(ticker, publishedAsOf, config) : null;
+  const sheet = readIssuer ? await newerHoldingsCsv(ticker, publishedAsOf, config) : null;
   if (sheet) {
     const published = await readPreviousHoldings(ticker, previousMeta);
     const publishedWeights = published ? holdingsWeightCount(published.headers.length ? published.headers : [...HOLDINGS_HEADERS], published.rows) : null;
@@ -2331,11 +2516,17 @@ async function updateHistoryOnly(fund: LineupFund, previousEntry: CatalogEntry |
     if (problem) throw new Error(`holdings guard: ${problem}; kept the previous complete data`);
   }
   const history = config.skipYahoo ? null : await refreshedHistory(ticker, previousMeta, config);
-  if (!sheet && !history) { stats.unchanged += 1; return previousEntry; }
+  const answer = readIssuer ? await readProxyFundPage(ticker, calendarIso(previousEntry.asOfDate) ?? '') : null;
+  if (answer && 'problem' in answer) {
+    stats.proxyProblems += 1;
+    outputNote(`[ ${'nav'.padEnd(9)} ] ${ticker}: ${answer.problem}, keeping the published NAV of ${String(previousEntry.asOfDate || 'n/a')}`);
+  }
+  const page = answer && 'page' in answer ? answer.page : null;
+  if (!sheet && !history && !page) { stats.unchanged += 1; return previousEntry; }
 
   const fundDir = path.join(API_ROOT, 'funds', ticker);
-  const meta: Record<string, any> = { ...previousMeta };
-  const entry: CatalogEntry = { ...previousEntry };
+  const { entry, meta } = page ? withProxyFundPage(previousEntry, previousMeta, page) : { entry: { ...previousEntry }, meta: { ...previousMeta } as Record<string, any> };
+  if (page) stats.proxyNav += 1;
   let changed = false;
   let holdingsPageCount = 0;
   if (sheet) {
@@ -2354,7 +2545,7 @@ async function updateHistoryOnly(fund: LineupFund, previousEntry: CatalogEntry |
       source: sheet.source,
       sourceKind: GLOBALX_HOLDINGS_SOURCE_KIND,
     };
-    meta.source = { ...previousMeta.source, holdingsDownload: sheet.source, holdingsSource: GLOBALX_HOLDINGS_SOURCE_KIND };
+    meta.source = { ...meta.source, holdingsDownload: sheet.source, holdingsSource: GLOBALX_HOLDINGS_SOURCE_KIND };
     delete meta.source.nportDoc;
     entry.holdings = sheet.totalRows;
     stats.csvHoldings += 1;
@@ -3019,7 +3210,8 @@ export async function main(env: Record<string, string | undefined> = process.env
   const deadlineAt = startedAt + (options.deadlineMs ?? SOFT_DEADLINE_MS);
   outputPrintConfig('Global X', config);
   resetSecState();
-  const stats: RunStats = { updated: 0, unchanged: 0, skipped: 0, failed: 0, challenged: [], lineupChallenged: false, csvHoldings: 0 };
+  proxyState = { nextStart: 0, misses: 0, reads: new Map() };
+  const stats: RunStats = { updated: 0, unchanged: 0, skipped: 0, failed: 0, challenged: [], lineupChallenged: false, csvHoldings: 0, proxyNav: 0, proxyProblems: 0 };
 
   // The lineup table is the catalog: it lists every fund, its asset class, the
   // declared distribution frequency and the headline figures.
@@ -3103,6 +3295,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   const laneCount = Math.max(1, config.concurrency);
   lastRequestAtLanes = new Array(laneCount).fill(0);
   let deadlineHit = false;
+  if (stats.lineupChallenged) startProxyReads(candidates.map(({ ticker }) => ({ ticker, publishedAsOf: calendarIso(previous[ticker]?.asOfDate) ?? '' })), () => deadlineHit);
   const workers = Array.from({ length: laneCount }, async () => {
     for (;;) {
       if (Date.now() > deadlineAt) { deadlineHit = true; return; }
@@ -3199,11 +3392,17 @@ export async function main(env: Record<string, string | undefined> = process.env
   }
 
   if (stats.challenged.length) {
-    const warning = `WARNING globalxetfs.com answered the Vercel challenge for ${stats.challenged.length} fund page(s) (${stats.challenged.sort().join(', ')}): their published Global X figures are kept, newer holdings CSV files and Yahoo history refreshed`;
+    const warning = `WARNING globalxetfs.com answered the Vercel challenge for ${stats.challenged.length} fund page(s) (${stats.challenged.sort().join(', ')}): their published Global X figures are kept, a newer NAV through r.jina.ai, newer holdings CSV files and Yahoo history refreshed`;
     console.log(warning);
     if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `### Global X\n\n${warning}\n`, 'utf8');
   }
   if (stats.csvHoldings) console.log(`[ ${'holdings'.padEnd(9)} ] ${stats.csvHoldings} fund(s): a newer holdings CSV from assets.globalxetfs.com replaced the published sheet`);
+  if (stats.proxyNav || stats.proxyProblems) console.log(`[ ${'nav'.padEnd(9)} ] ${stats.proxyNav} fund(s): a newer NAV read from the fund page through r.jina.ai; ${stats.proxyProblems} fund(s) could not be read and keep the published NAV`);
+  const oldNav = oldNavLine(funds);
+  if (oldNav) {
+    console.log(`[ ${'stale'.padEnd(9)} ] WARNING ${oldNav}`);
+    if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `### Old NAV\n\n${oldNav}\n\n`, 'utf8');
+  }
   console.log(output.summary(startedAt));
   console.log(outputCounts(counts.funds, counts.holdings, counts.history));
   if (attempted.length > 0 && stats.failed === attempted.length) {

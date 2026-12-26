@@ -12,6 +12,8 @@
 
 /// <reference types="bun" />
 
+import { navDay, oldNavText } from './nav-date';
+
 // =========================================================================
 // 1. Types, constants & column tooltips
 // =========================================================================
@@ -3181,6 +3183,7 @@ function renderFundsTable(): void {
   if (!rows.length) {
     el.tableBody.innerHTML = `<tr><td colspan="25" class="py-12 text-center text-slate-400 dark:text-slate-500">No ETFs match your search.</td></tr>`;
   } else {
+    const newestNav = state.funds.reduce((newest, fund) => Math.max(newest, navDay(fund.asOfDate) || 0), 0);
     el.tableBody.innerHTML = rows.map((fund, index) => {
       const selected = state.selected.has(fund.ticker);
       return `
@@ -3217,7 +3220,7 @@ function renderFundsTable(): void {
           <td class="py-2.5 px-4 font-mono text-slate-600 dark:text-slate-400">${escapeHtml(fund.inceptionDate || '—')}</td>
           <td class="py-2.5 px-4 text-right font-mono text-slate-700 dark:text-slate-300">${formatInteger(fund.holdings)}</td>
           <td class="py-2.5 px-4 text-right font-mono text-slate-700 dark:text-slate-300">${formatInteger(fund.history)}</td>
-          <td class="py-2.5 px-4 font-mono text-slate-600 dark:text-slate-400">${escapeHtml(fund.asOfDate || '—')}</td>
+          <td class="py-2.5 px-4 font-mono text-slate-600 dark:text-slate-400">${navDateHtml(fund, newestNav)}</td>
         </tr>
       `;
     }).join('');
@@ -3558,6 +3561,13 @@ function fundNameText(name: unknown, fund: Record<string, unknown> | null | unde
   const closed = closedFundText(fund);
   const text = String(name ?? '');
   return closed ? `${text} ${closed}` : text;
+}
+
+/** The NAV date of a catalog row; an old one is amber and says why in its tooltip. */
+function navDateHtml(fund: FundRow, newest: number): string {
+  const text = escapeHtml(fund.asOfDate || '—');
+  const old = oldNavText(fund, newest, Date.now());
+  return old ? `<span class="text-amber-700 dark:text-amber-300" title="${escapeHtml(old)}">${text}</span>` : text;
 }
 
 /** Badge after the fund name: links the SEC filing or issuer notice of the closing (`closedSource`, https only). */

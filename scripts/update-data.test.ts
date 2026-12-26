@@ -48,6 +48,8 @@ import {
   sanitizeTicker,
   setFetchTuningForTests,
   challengeWarning,
+  newestNavDay,
+  parseProxyFundPage,
   recentWeekdays,
   toIsoDate,
   withMetricsContract,
@@ -55,6 +57,7 @@ import {
   yahooChartUrl,
   cliFlags, CLI_FLAGS_HELP,
 } from "./update-data.ts";
+import { navDay, oldNavText } from "../src/nav-date";
 
 // Shared hygiene: pinned zone, no inherited control variables, restored globals
 const savedFetch = globalThis.fetch;
@@ -862,9 +865,9 @@ describe("pipeline 4", () => {
     installMock(() => THREE, { challenge: "lineup", calls, close: 12 });
     await run(dir, { MAX_RETRIES: "3" });
     expect(lines.filter((l) => l.startsWith("WARNING globalxetfs.com answered the Vercel challenge"))).toEqual([
-      "WARNING globalxetfs.com answered the Vercel challenge (Global X home page: HTTP 429, x-vercel-mitigated: challenge): SKIP_GLOBALX for this run, the published Global X figures are kept (newest NAV date 2026-09-25, 3 of 3 funds), holdings are read from the newer CSV files of assets.globalxetfs.com, Yahoo prices and history are refreshed; the next run tries the site again",
+      "WARNING globalxetfs.com answered the Vercel challenge (Global X home page: HTTP 429, x-vercel-mitigated: challenge): SKIP_GLOBALX for this run, the published Global X figures are kept (newest NAV date 2026-09-25, 3 of 3 funds), a newer NAV is read from the fund pages through r.jina.ai, holdings are read from the newer CSV files of assets.globalxetfs.com, Yahoo prices and history are refreshed; the next run tries the site again",
     ]);
-    expect(calls.filter((u) => u.includes("www.globalxetfs.com"))).toEqual(["https://www.globalxetfs.com/explore"]);
+    expect(calls.filter((u) => u.startsWith("https://www.globalxetfs.com"))).toEqual(["https://www.globalxetfs.com/explore"]);
     expect(readFileSync(join(dir, "funds", "AAA", "holdings", "001.json"), "utf8")).toBe(holdings);
     expect(readFileSync(join(dir, "funds", "AAA", "history", "001.json"), "utf8")).not.toBe(history);
     expect(index(dir).funds.map((f: any) => f.ticker)).toEqual(["AAA", "BBB", "CCC"]);
@@ -884,7 +887,7 @@ describe("pipeline 4", () => {
     const lines: string[] = []; console.log = (...a: unknown[]) => { lines.push(a.join(" ")); };
     installMock(() => THREE, { challenge: ["BBB"], close: 12 });
     await run(dir);
-    expect(lines).toContain("WARNING globalxetfs.com answered the Vercel challenge for 1 fund page(s) (BBB): their published Global X figures are kept, newer holdings CSV files and Yahoo history refreshed");
+    expect(lines).toContain("WARNING globalxetfs.com answered the Vercel challenge for 1 fund page(s) (BBB): their published Global X figures are kept, a newer NAV through r.jina.ai, newer holdings CSV files and Yahoo history refreshed");
     expect(readFileSync(join(dir, "funds", "BBB", "holdings", "001.json"), "utf8")).toBe(holdings);
     expect(index(dir).funds.find((f: any) => f.ticker === "BBB").dataFile).toBe("./funds/BBB/meta.json");
   });
@@ -1126,5 +1129,100 @@ describe("network", () => {
     expect(five.searchParams.has("range")).toBe(false);
     expect(five.searchParams.get("period2")).toBe(String(now / 1000));
     expect(Math.round((now / 1000 - p1) / 86_400 / 365.25)).toBe(5);
+  });
+});
+
+// the markdown of r.jina.ai: some answers print a row on one line, some put the value on the next one
+const rendered = (ticker: string, day: string, wrap = false) => {
+  const row = (label: string, value: string) => `*   ${label}${wrap ? "\n\n" : " "}${value}  `;
+  return [`Title: Fund ETF | ${ticker}`, "", "Markdown Content:", "### Fund Details", "", `As of ${day}`, "", row("Ticker", ticker), row("Total Expense Ratio", "0.47%"), row("Net Assets", "$13.25 billion"),
+    row("Shares Outstanding", "248,000,000"), row("30-Day Median Bid-Ask Spread", "0.02%"), row("Distribution Frequency", "Monthly"), "", "[View Distribution History](https://x)", "", "### ETF Prices", "", `As of ${day}`, "",
+    row("NAV", "$53.44"), row("Daily Change", "-$0.23 / -0.43%"), row("Market Price", "$53.46"), row("Daily Change", "$0.24 / 0.45%"), "", "## Performance", "", "#### Latest Premium / Discount", "", `As of ${day}`, "",
+    row("NAV", "$53.44"), row("Premium / (Discount)", "$0.02"), row("Premium / Discount", "0.030%"), "", "#### Current View", ""].join("\n");
+};
+const CHECKPOINT = "Title: Vercel Security Checkpoint\n\nMarkdown Content:\nVercel Security Checkpoint";
+
+describe("NAV through r.jina.ai (Q31)", () => {
+  test("the rendered page: both layouts read the same, a checkpoint, another fund, mixed days or no price are refused", () => {
+    const page = parseProxyFundPage(rendered("PAVE", "Dec 24, 2026"), "PAVE");
+    expect(page).toEqual({ asOf: "2026-12-24", nav: 53.44, navChange: "$-0.23 (-0.43%)", marketPrice: 53.46, marketPriceChange: "$0.24 (0.45%)", premiumDiscount: 0.03, netAssets: 13_250_000_000, sharesOutstanding: 248_000_000, bidAskSpread: 0.02 });
+    expect(parseProxyFundPage(rendered("PAVE", "Dec 24, 2026", true), "PAVE")).toEqual(page);
+    expect(() => parseProxyFundPage(CHECKPOINT, "PAVE")).toThrow("Vercel challenge");
+    expect(() => parseProxyFundPage(rendered("QYLD", "Dec 24, 2026"), "PAVE")).toThrow("not the page of PAVE");
+    expect(() => parseProxyFundPage(rendered("PAVE", "Dec 24, 2026").replace("As of Dec 24", "As of Dec 23"), "PAVE")).toThrow("different days");
+    expect(() => parseProxyFundPage(rendered("PAVE", "Dec 24, 2026").replace("NAV $53.44", "NAV -"), "PAVE")).toThrow("no NAV");
+  });
+
+  test("the newest NAV day: today only on a weekday evening in New York", () => {
+    expect(newestNavDay(new Date("2026-12-22T15:00:00Z"))).toBe("2026-12-21");
+    expect(newestNavDay(new Date("2026-12-22T23:00:00Z"))).toBe("2026-12-22");
+    expect(newestNavDay(new Date("2026-12-27T15:00:00Z"))).toBe("2026-12-25");
+    expect(newestNavDay(new Date("2026-12-28T15:00:00Z"))).toBe("2026-12-25");
+  });
+
+  test("a challenged run publishes the newer NAV of the readable funds, keeps the others, names them, and asks nothing more once the NAV is the newest", async () => {
+    const dir = fresh(); installMock(() => THREE); quiet();
+    await run(dir);
+    const row = (ticker: string) => index(dir).funds.find((f: any) => f.ticker === ticker);
+    const before = { AAA: row("AAA"), BBB: row("BBB") };
+    const day = newestNavDay();
+    const text = new Date(`${day}T00:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" });
+    const asked: string[] = [];
+    let failFirst = true;
+    const challengedRun = async () => {
+      asked.length = 0;
+      installMock(() => THREE, { challenge: "lineup" });
+      const base = globalThis.fetch;
+      globalThis.fetch = (async (input: any, init?: RequestInit) => {
+        const match = /^https:\/\/r\.jina\.ai\/https:\/\/www\.globalxetfs\.com\/funds\/([a-z]+)\/$/.exec(String(input));
+        if (!match) return base(input, init);
+        asked.push(match[1]);
+        if (match[1] === "ccc" && failFirst) { failFirst = false; return new Response(CHECKPOINT); }
+        return new Response(match[1] === "bbb" ? CHECKPOINT : rendered(match[1].toUpperCase(), text));
+      }) as unknown as typeof fetch;
+      const lines: string[] = []; console.log = (...a: unknown[]) => { lines.push(a.join(" ")); };
+      await run(dir);
+      return lines;
+    };
+    const lines = await challengedRun();
+    expect(asked.sort()).toEqual(["aaa", "bbb", "bbb", "ccc", "ccc"]);
+    expect([row("AAA").navValue, row("AAA").closePriceValue, row("AAA").aum, row("AAA").sharesOutstanding]).toEqual([53.44, 53.46, "$13.25B", 248_000_000]);
+    expect(row("AAA").returns).toEqual(before.AAA.returns);
+    expect(Object.keys(row("AAA"))).toEqual(Object.keys(before.AAA));
+    expect(row("BBB").navValue).toBe(before.BBB.navValue);
+    expect(row("BBB").asOfDate).toBe(before.BBB.asOfDate);
+    const meta = JSON.parse(readFileSync(join(dir, "funds", "AAA", "meta.json"), "utf8"));
+    expect([meta.nav.value, meta.nav.asOfDate, meta.navValue, meta.asOfDate]).toEqual([53.44, row("AAA").asOfDate, 53.44, row("AAA").asOfDate]);
+    expect(meta.source.fundPageRendering).toContain("r.jina.ai");
+    expect(lines.some((line) => line.includes("2 fund(s): a newer NAV read") && line.includes("1 fund(s) could not be read"))).toBe(true);
+    expect(lines.some((line) => line.includes(`OLD NAV: 1 of 3 funds keep a NAV older than ${day}: BBB 2026-09-25`))).toBe(true);
+    const published = snapshot(dir);
+    await challengedRun();
+    expect(asked).toEqual(["bbb", "bbb"]);
+    expect(snapshot(dir)).toEqual(published);
+    installMock(() => THREE); quiet();
+    await run(dir);
+    expect(JSON.parse(readFileSync(join(dir, "funds", "AAA", "meta.json"), "utf8")).source.fundPageRendering).toBeUndefined();
+  });
+
+  test("the proxy is not asked again after 6 funds in a row without an answer", async () => {
+    const many: MockFund[] = Array.from("ABCDEFGHIJKLMNOP").map((letter) => ({ ticker: letter.repeat(3), name: `${letter} Index ETF` }));
+    const dir = fresh(); installMock(() => many); quiet();
+    await run(dir);
+    const calls: string[] = [];
+    installMock(() => many, { challenge: "lineup", calls });
+    await run(dir);
+    const asked = calls.filter((url) => url.startsWith("https://r.jina.ai/")).length;
+    expect(asked).toBeGreaterThanOrEqual(12);
+    expect(asked).toBeLessThanOrEqual(20); // the four lanes finish what they have started
+  });
+
+  test("the page marks a NAV older than the other funds' or than 3 weekdays, never a closed fund", () => {
+    const newest = navDay("Dec 24 2026"), now = Date.parse("2026-12-26T12:00:00Z");
+    expect(oldNavText({ asOfDate: "Dec 24 2026" }, newest, now)).toBe("");
+    expect(oldNavText({ asOfDate: "Dec 23 2026" }, newest, now)).toContain("other funds have a newer NAV");
+    expect(oldNavText({ asOfDate: "Dec 24 2026" }, newest, Date.parse("2026-12-31T12:00:00Z"))).toContain("4 weekdays passed");
+    expect(oldNavText({ asOfDate: "Oct 12 2026", status: "closed" }, newest, now)).toBe("");
+    expect(oldNavText({ asOfDate: "" }, newest, now)).toBe("");
   });
 });
