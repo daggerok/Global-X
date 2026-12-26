@@ -1,4 +1,6 @@
 /// <reference types="bun" />
+/// <reference lib="esnext" />
+import { pathToFileURL } from "node:url";
 import { afterEach, beforeEach, describe, expect, test } from "bun:test";
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -60,7 +62,7 @@ const savedError = console.error;
 const savedLog = console.log;
 const savedTz = process.env.TZ;
 const savedEnv = { ...process.env };
-const configFile = () => JSON.parse(readFileSync(new URL("./update-data.config.json", import.meta.url), "utf8"));
+const configFile = () => JSON.parse(readFileSync(new URL("./update-data.config.json", pathToFileURL(__filename).href), "utf8"));
 const dirs: string[] = [];
 const fresh = () => { const d = mkdtempSync(join(tmpdir(), "globalx-")); dirs.push(d); return d; };
 
