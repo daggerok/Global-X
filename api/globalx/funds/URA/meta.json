@@ -11,50 +11,50 @@
   "terGross": "0.69%",
   "terGrossValue": 0.69,
   "nav": {
-    "display": "$30.47",
-    "value": 30.47,
-    "asOfDate": "Dec 23 2026",
-    "dailyChangeText": "$0.50 (1.67%)",
+    "display": "$30.75",
+    "value": 30.75,
+    "asOfDate": "Dec 24 2026",
+    "dailyChangeText": "$0.28 (0.92%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 30.47,
+  "navValue": 30.75,
   "aum": {
-    "display": "$4.21B",
-    "value": 4208238574.38,
-    "asOfDate": "Dec 23 2026",
-    "source": "Global X ETF lineup \"Net Assets\""
+    "display": "$4.25B",
+    "value": 4250000000,
+    "asOfDate": "Dec 24 2026",
+    "source": "Global X fund page Fund Details \"Net Assets\""
   },
-  "aumValue": 4208238574.38,
-  "asOfDate": "Dec 23 2026",
+  "aumValue": 4250000000,
+  "asOfDate": "Dec 24 2026",
   "inceptionDate": "Nov 04 2010",
   "inceptionDateFundPage": "Nov 04 2010",
   "exchange": "NYSE Arca",
-  "closePrice": "$30.53",
-  "closePriceValue": 30.53,
+  "closePrice": "$30.71",
+  "closePriceValue": 30.71,
   "premiumDiscount": {
-    "display": "0.20%",
-    "value": 0.2047,
-    "derivedValue": 0.2,
+    "display": "-0.12%",
+    "value": -0.119,
+    "derivedValue": -0.13,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
-  "premiumDiscountValue": 0.2047,
-  "premiumDiscountDerivedValue": 0.2,
+  "premiumDiscountValue": -0.119,
+  "premiumDiscountDerivedValue": -0.13,
   "premiumDiscountKind": "official (fund page Daily Premium / Discount, latest day)",
   "bidAskSpread": {
     "display": "0.03%",
     "value": 0.03,
-    "asOfDate": "Dec 23 2026",
+    "asOfDate": "Dec 24 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread\")"
   },
   "bidAskSpreadValue": 0.03,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 4208238574.38,
+  "totalNetAssets": 4250000000,
   "sharesOutstanding": {
     "display": "138,121,666",
     "value": 138121666,
-    "asOfDate": "Dec 23 2026"
+    "asOfDate": "Dec 24 2026"
   },
-  "netAssetsAsOf": "Dec 23 2026",
+  "netAssetsAsOf": "Dec 24 2026",
   "secYieldAsOf": "Dec 23 2026",
   "distributions": {
     "frequency": "Semi-Annually",
@@ -346,7 +346,8 @@
     "exchangeSource": "Global X fund page Fund Details \"Primary Exchange\"",
     "navSource": "Global X fund page Fund Details \"Net Asset Value\" (official (fund page Fund Details))",
     "premiumDiscountSource": "official (fund page Daily Premium / Discount, latest day)",
-    "bidAskSpreadSource": "Global X fund page Fund Details \"30-Day Median Bid-Ask Spread\""
+    "bidAskSpreadSource": "Global X fund page Fund Details \"30-Day Median Bid-Ask Spread\"",
+    "fundPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page: NAV, market price, premium or discount, net assets, shares, spread"
   },
   "identifiers": {
     "cusip": "37954Y871",
@@ -363,10 +364,10 @@
     "managementFeeValue": 0.69
   },
   "marketPrice": {
-    "display": "$30.53",
-    "value": 30.53,
-    "asOfDate": "Dec 23 2026",
-    "dailyChangeText": "$0.50 (1.67%)",
+    "display": "$30.71",
+    "value": 30.71,
+    "asOfDate": "Dec 24 2026",
+    "dailyChangeText": "$0.18 (0.59%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },
   "yields": {
