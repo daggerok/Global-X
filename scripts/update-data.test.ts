@@ -6,7 +6,7 @@ import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, 
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import {
-  CLOSED_FUNDS,
+  CLOSED_FUNDS, REMOVED_FUNDS,
   CONTROL_NAMES,
   HOLDINGS_GUARD_RELAX,
   NO_RETURNS_BASIS,
@@ -755,7 +755,18 @@ describe("pipeline 2", () => {
       await run(dir, { TICKERS: "AAA" });
       expect(calls.filter((url) => /aaa/i.test(url))).toEqual([]);
       expect(snapshot(dir)).toEqual(closed);
+      // on the REMOVED_FUNDS list: a run with TICKERS keeps it, a full run drops its row and files, and the next one does not bring it back
+      REMOVED_FUNDS.push("AAA");
+      await run(dir, { TICKERS: "BBB" });
+      expect(index(dir).funds.map((row: any) => row.ticker)).toEqual(["AAA", "BBB", "CCC"]);
+      for (let i = 0; i < 2; i++) {
+        world(THREE); // the lineup lists it again
+        await run(dir);
+        expect(index(dir).funds.map((row: any) => row.ticker)).toEqual(["BBB", "CCC"]);
+        expect(Object.keys(snapshot(dir)).filter((path) => path.includes("AAA"))).toEqual([]);
+      }
     } finally {
+      if (REMOVED_FUNDS.includes("AAA")) REMOVED_FUNDS.splice(REMOVED_FUNDS.indexOf("AAA"), 1);
       CLOSED_FUNDS.splice(CLOSED_FUNDS.indexOf(entry), 1);
     }
   });
