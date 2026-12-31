@@ -2,7 +2,7 @@
   "ticker": "PAVE",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2465,
+  "totalRows": 2468,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2023-01-04",
+      "Close": "26.81",
+      "Adj Close": "26.18",
+      "Volume": "293400"
+    },
+    {
+      "Date": "2023-01-03",
+      "Close": "26.50",
+      "Adj Close": "25.88",
+      "Volume": "425500"
+    },
+    {
+      "Date": "2022-12-30",
+      "Close": "26.49",
+      "Adj Close": "25.87",
+      "Volume": "299900"
+    },
     {
       "Date": "2022-12-29",
       "Close": "26.66",
@@ -5991,24 +6009,6 @@
       "Close": "14.39",
       "Adj Close": "13.69",
       "Volume": "44600"
-    },
-    {
-      "Date": "2019-01-15",
-      "Close": "14.31",
-      "Adj Close": "13.61",
-      "Volume": "51500"
-    },
-    {
-      "Date": "2019-01-14",
-      "Close": "14.38",
-      "Adj Close": "13.68",
-      "Volume": "32000"
-    },
-    {
-      "Date": "2019-01-11",
-      "Close": "14.41",
-      "Adj Close": "13.71",
-      "Volume": "28400"
     }
   ]
 }

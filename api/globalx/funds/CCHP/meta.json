@@ -11,50 +11,50 @@
   "terGross": "0.65%",
   "terGrossValue": 0.65,
   "nav": {
-    "display": "$25.43",
-    "value": 25.4321,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.39 (1.56%)",
+    "display": "$24.65",
+    "value": 24.65,
+    "asOfDate": "Dec 29 2026",
+    "dailyChangeText": "$0.38 (1.57%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 25.43,
+  "navValue": 24.65,
   "aum": {
-    "display": "$2.25 M",
-    "value": 2253834,
-    "asOfDate": "Dec 24 2026",
+    "display": "$2.22M",
+    "value": 2220000,
+    "asOfDate": "Dec 29 2026",
     "source": "Global X fund page Fund Details \"Net Assets\""
   },
-  "aumValue": 2290000,
-  "asOfDate": "Dec 24 2026",
+  "aumValue": 2220000,
+  "asOfDate": "Dec 29 2026",
   "inceptionDate": "Nov 17 2026",
   "inceptionDateFundPage": "Nov 17 2026",
   "exchange": "Nasdaq",
-  "closePrice": "$25.47",
-  "closePriceValue": 25.47,
+  "closePrice": "$24.22",
+  "closePriceValue": 24.22,
   "premiumDiscount": {
-    "display": "0.16%",
-    "value": 0.161,
-    "derivedValue": 0.16,
+    "display": "-1.72%",
+    "value": -1.72,
+    "derivedValue": -1.74,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
-  "premiumDiscountValue": 0.161,
-  "premiumDiscountDerivedValue": 0.16,
+  "premiumDiscountValue": -1.72,
+  "premiumDiscountDerivedValue": -1.74,
   "premiumDiscountKind": "official (fund page Daily Premium / Discount, latest day)",
   "bidAskSpread": {
-    "display": "1.23%",
-    "value": 1.23,
-    "asOfDate": "Dec 24 2026",
+    "display": "1.22%",
+    "value": 1.22,
+    "asOfDate": "Dec 29 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread\")"
   },
-  "bidAskSpreadValue": 1.23,
+  "bidAskSpreadValue": 1.22,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 2290000,
+  "totalNetAssets": 2220000,
   "sharesOutstanding": {
     "display": "90,000",
     "value": 90000,
-    "asOfDate": "Dec 24 2026"
+    "asOfDate": "Dec 29 2026"
   },
-  "netAssetsAsOf": "Dec 24 2026",
+  "netAssetsAsOf": "Dec 29 2026",
   "secYieldAsOf": "Dec 23 2026",
   "distributions": {
     "frequency": "Semi-Annually",
@@ -148,9 +148,9 @@
     ],
     "pageSize": 250,
     "totalRows": 27,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
-    "source": "https://assets.globalxetfs.com/funds/holdings/cchp_full-holdings_20261224.csv",
+    "asOfDate": "Dec 29 2026",
+    "asOf": "2026-12-29",
+    "source": "https://assets.globalxetfs.com/funds/holdings/cchp_full-holdings_20261229.csv",
     "sourceKind": "official Global X daily full-holdings CSV (assets.globalxetfs.com)"
   },
   "history": {
@@ -158,9 +158,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 26,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
+    "totalRows": 29,
+    "asOfDate": "Dec 30 2026",
+    "asOf": "2026-12-30",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/CCHP",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -170,7 +170,7 @@
     "site": "https://www.globalxetfs.com",
     "lineup": "https://www.globalxetfs.com/explore",
     "fundPage": "https://www.globalxetfs.com/funds/cchp/",
-    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/cchp_full-holdings_20261224.csv",
+    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/cchp_full-holdings_20261229.csv",
     "holdingsSource": "official Global X daily full-holdings CSV (assets.globalxetfs.com)",
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/CCHP",
@@ -200,10 +200,10 @@
     "managementFeeValue": 0.65
   },
   "marketPrice": {
-    "display": "$25.47",
-    "value": 25.4731,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.14 (0.55%)",
+    "display": "$24.22",
+    "value": 24.22,
+    "asOfDate": "Dec 29 2026",
+    "dailyChangeText": "$-0.23 (-0.94%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },
   "yields": {

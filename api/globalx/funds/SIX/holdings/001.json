@@ -2,7 +2,7 @@
   "ticker": "SIX",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 12,
+  "totalRows": 20,
   "headers": [
     "Name",
     "Ticker",
@@ -14,33 +14,113 @@
   ],
   "rows": [
     {
+      "Name": "CASH",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.10%",
+      "Market Value": "873,289.75",
+      "Shares Held": "873,289.75",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
       "Name": "TRS AAPL 6/22/2028",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "0.02%",
-      "Market Value": "172,835.00",
+      "Market Value": "171,700.00",
       "Shares Held": "500.00",
       "Asset Category": "Equity",
-      "Price": "345.67"
+      "Price": "343.4"
     },
     {
       "Name": "TRS AMZN 6/26/2028",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "0.01%",
-      "Market Value": "137,105.00",
+      "Market Value": "136,995.00",
       "Shares Held": "500.00",
       "Asset Category": "Equity",
-      "Price": "274.21"
+      "Price": "273.99"
     },
     {
-      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Name": "TRS META 6/28/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.01%",
+      "Market Value": "72,207.00",
+      "Shares Held": "100.00",
+      "Asset Category": "Equity",
+      "Price": "722.07"
+    },
+    {
+      "Name": "TRS MSFT 6/28/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.01%",
+      "Market Value": "46,184.00",
+      "Shares Held": "100.00",
+      "Asset Category": "Equity",
+      "Price": "461.84"
+    },
+    {
+      "Name": "TRS GOOGL 6/28/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.00%",
+      "Market Value": "28,555.00",
+      "Shares Held": "100.00",
+      "Asset Category": "Equity",
+      "Price": "285.55"
+    },
+    {
+      "Name": "TRS NVDA 6/28/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.00%",
+      "Market Value": "14,011.00",
+      "Shares Held": "100.00",
+      "Asset Category": "Equity",
+      "Price": "140.11"
+    },
+    {
+      "Name": "TRS NVDA 6/28/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.00%",
+      "Market Value": "-14,185.00",
+      "Shares Held": "-14,185.00",
+      "Asset Category": "Equity",
+      "Price": "1.0"
+    },
+    {
+      "Name": "PAYB TRS GOOGL 6/28/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.00%",
+      "Market Value": "-29,016.00",
+      "Shares Held": "-29,016.00",
+      "Asset Category": "Equity",
+      "Price": "1.0"
+    },
+    {
+      "Name": "TRS MSFT 6/28/2028",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "-0.01%",
-      "Market Value": "-73,328.85",
-      "Shares Held": "-73,328.85",
-      "Asset Category": "Cash",
+      "Market Value": "-46,373.00",
+      "Shares Held": "-46,373.00",
+      "Asset Category": "Equity",
+      "Price": "1.0"
+    },
+    {
+      "Name": "TRS META 6/28/2028",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.01%",
+      "Market Value": "-72,911.00",
+      "Shares Held": "-72,911.00",
+      "Asset Category": "Equity",
       "Price": "1.0"
     },
     {
@@ -64,74 +144,74 @@
       "Price": "1.0"
     },
     {
+      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.04%",
+      "Market Value": "-367,186.31",
+      "Shares Held": "-367,186.31",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
       "Name": "APPLE INC",
       "Ticker": "AAPL",
       "Identifier": "2046251",
-      "Weight": "26.42%",
-      "Market Value": "242,957,616.20",
+      "Weight": "26.56%",
+      "Market Value": "241,362,124.00",
       "Shares Held": "702,860.00",
       "Asset Category": "Equity",
-      "Price": "345.67"
+      "Price": "343.4"
     },
     {
       "Name": "MICROSOFT CORP",
       "Ticker": "MSFT",
       "Identifier": "2588173",
-      "Weight": "18.15%",
-      "Market Value": "166,876,220.60",
+      "Weight": "18.17%",
+      "Market Value": "165,163,220.80",
       "Shares Held": "357,620.00",
       "Asset Category": "Equity",
-      "Price": "466.63"
+      "Price": "461.84"
     },
     {
       "Name": "NVIDIA CORP",
       "Ticker": "NVDA",
       "Identifier": "2379504",
-      "Weight": "17.18%",
-      "Market Value": "157,970,821.32",
+      "Weight": "17.17%",
+      "Market Value": "156,055,078.44",
       "Shares Held": "1,113,804.00",
       "Asset Category": "Equity",
-      "Price": "141.83"
+      "Price": "140.11"
     },
     {
       "Name": "ALPHABET INC-CL A",
       "Ticker": "GOOGL",
       "Identifier": "BYVY8G0",
-      "Weight": "15.52%",
-      "Market Value": "142,697,550.52",
-      "Shares Held": "487,172.00",
+      "Weight": "15.30%",
+      "Market Value": "139,083,409.60",
+      "Shares Held": "487,072.00",
       "Asset Category": "Equity",
-      "Price": "292.91"
+      "Price": "285.55"
     },
     {
       "Name": "AMAZON.COM INC",
       "Ticker": "AMZN",
       "Identifier": "2000019",
-      "Weight": "14.10%",
-      "Market Value": "129,619,067.00",
+      "Weight": "14.25%",
+      "Market Value": "129,515,073.00",
       "Shares Held": "472,700.00",
       "Asset Category": "Equity",
-      "Price": "274.21"
+      "Price": "273.99"
     },
     {
       "Name": "META PLATFORMS INC",
       "Ticker": "META",
       "Identifier": "B7TL820",
-      "Weight": "8.57%",
-      "Market Value": "78,805,964.16",
-      "Shares Held": "106,944.00",
+      "Weight": "8.49%",
+      "Market Value": "77,148,847.08",
+      "Shares Held": "106,844.00",
       "Asset Category": "Equity",
-      "Price": "736.89"
-    },
-    {
-      "Name": "CASH",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.08%",
-      "Market Value": "771,444.16",
-      "Shares Held": "771,444.16",
-      "Asset Category": "Cash",
-      "Price": "1.0"
+      "Price": "722.0699999999999"
     }
   ]
 }

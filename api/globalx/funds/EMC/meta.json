@@ -13,48 +13,48 @@
   "nav": {
     "display": "$32.17",
     "value": 32.17,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.22 (0.69%)",
+    "asOfDate": "Dec 29 2026",
+    "dailyChangeText": "$0.24 (0.75%)",
     "kind": "official (fund page Fund Details)"
   },
   "navValue": 32.17,
   "aum": {
-    "display": "$49.49 M",
-    "value": 49488536.0277277,
-    "asOfDate": "Dec 24 2026",
+    "display": "$49.84M",
+    "value": 49840000,
+    "asOfDate": "Dec 29 2026",
     "source": "Global X fund page Fund Details \"Net Assets\""
   },
-  "aumValue": 49830000,
-  "asOfDate": "Dec 24 2026",
+  "aumValue": 49840000,
+  "asOfDate": "Dec 29 2026",
   "inceptionDate": "Sep 24 2010",
   "inceptionDateFundPage": "Sep 24 2010",
   "exchange": "NYSE Arca",
-  "closePrice": "$32.12",
-  "closePriceValue": 32.12,
+  "closePrice": "$31.90",
+  "closePriceValue": 31.9,
   "premiumDiscount": {
-    "display": "-0.16%",
-    "value": -0.158,
-    "derivedValue": -0.16,
+    "display": "-0.86%",
+    "value": -0.857,
+    "derivedValue": -0.84,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
-  "premiumDiscountValue": -0.158,
-  "premiumDiscountDerivedValue": -0.16,
+  "premiumDiscountValue": -0.857,
+  "premiumDiscountDerivedValue": -0.84,
   "premiumDiscountKind": "official (fund page Daily Premium / Discount, latest day)",
   "bidAskSpread": {
     "display": "0.16%",
     "value": 0.16,
-    "asOfDate": "Dec 24 2026",
+    "asOfDate": "Dec 29 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread\")"
   },
   "bidAskSpreadValue": 0.16,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 49830000,
+  "totalNetAssets": 49840000,
   "sharesOutstanding": {
     "display": "1,549,074",
     "value": 1549074,
-    "asOfDate": "Dec 24 2026"
+    "asOfDate": "Dec 29 2026"
   },
-  "netAssetsAsOf": "Dec 24 2026",
+  "netAssetsAsOf": "Dec 29 2026",
   "secYieldAsOf": "Dec 23 2026",
   "distributions": {
     "frequency": "Semi-Annually",
@@ -241,10 +241,10 @@
       "./holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 74,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
-    "source": "https://assets.globalxetfs.com/funds/holdings/emc_full-holdings_20261224.csv",
+    "totalRows": 76,
+    "asOfDate": "Dec 29 2026",
+    "asOf": "2026-12-29",
+    "source": "https://assets.globalxetfs.com/funds/holdings/emc_full-holdings_20261229.csv",
     "sourceKind": "official Global X daily full-holdings CSV (assets.globalxetfs.com)"
   },
   "history": {
@@ -252,9 +252,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 908,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
+    "totalRows": 911,
+    "asOfDate": "Dec 30 2026",
+    "asOf": "2026-12-30",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/EMC",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -264,7 +264,7 @@
     "site": "https://www.globalxetfs.com",
     "lineup": "https://www.globalxetfs.com/explore",
     "fundPage": "https://www.globalxetfs.com/funds/emc/",
-    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/emc_full-holdings_20261224.csv",
+    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/emc_full-holdings_20261229.csv",
     "holdingsSource": "official Global X daily full-holdings CSV (assets.globalxetfs.com)",
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/EMC",
@@ -294,10 +294,10 @@
     "managementFeeValue": 0.65
   },
   "marketPrice": {
-    "display": "$32.12",
-    "value": 32.1165,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$-0.07 (-0.22%)",
+    "display": "$31.90",
+    "value": 31.9,
+    "asOfDate": "Dec 29 2026",
+    "dailyChangeText": "$-0.18 (-0.56%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },
   "yields": {

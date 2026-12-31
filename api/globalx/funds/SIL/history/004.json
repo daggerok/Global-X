@@ -2,7 +2,7 @@
   "ticker": "SIL",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4198,
+  "totalRows": 4201,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2015-01-26",
+      "Close": "31.62",
+      "Adj Close": "27.23",
+      "Volume": "93667"
+    },
+    {
+      "Date": "2015-01-23",
+      "Close": "31.20",
+      "Adj Close": "26.87",
+      "Volume": "92433"
+    },
+    {
+      "Date": "2015-01-22",
+      "Close": "32.22",
+      "Adj Close": "27.75",
+      "Volume": "81767"
+    },
     {
       "Date": "2015-01-21",
       "Close": "32.25",
@@ -5991,24 +6009,6 @@
       "Close": "72.06",
       "Adj Close": "60.93",
       "Volume": "197767"
-    },
-    {
-      "Date": "2011-02-02",
-      "Close": "69.78",
-      "Adj Close": "59.00",
-      "Volume": "225800"
-    },
-    {
-      "Date": "2011-02-01",
-      "Close": "69.87",
-      "Adj Close": "59.07",
-      "Volume": "277967"
-    },
-    {
-      "Date": "2011-01-31",
-      "Close": "66.66",
-      "Adj Close": "56.36",
-      "Volume": "255267"
     }
   ]
 }

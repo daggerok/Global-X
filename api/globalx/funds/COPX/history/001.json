@@ -2,7 +2,7 @@
   "ticker": "COPX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4198,
+  "totalRows": 4201,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-30",
+      "Close": "58.60",
+      "Adj Close": "58.60",
+      "Volume": "1657982"
+    },
+    {
+      "Date": "2026-12-29",
+      "Close": "59.80",
+      "Adj Close": "59.80",
+      "Volume": "3216700"
+    },
+    {
+      "Date": "2026-12-28",
+      "Close": "60.69",
+      "Adj Close": "60.69",
+      "Volume": "2379000"
+    },
     {
       "Date": "2026-12-24",
       "Close": "61.24",
@@ -5991,24 +6009,6 @@
       "Close": "36.77",
       "Adj Close": "34.19",
       "Volume": "430500"
-    },
-    {
-      "Date": "2023-01-04",
-      "Close": "36.22",
-      "Adj Close": "33.68",
-      "Volume": "315600"
-    },
-    {
-      "Date": "2023-01-03",
-      "Close": "35.76",
-      "Adj Close": "33.25",
-      "Volume": "889800"
-    },
-    {
-      "Date": "2022-12-30",
-      "Close": "35.43",
-      "Adj Close": "32.94",
-      "Volume": "125600"
     }
   ]
 }

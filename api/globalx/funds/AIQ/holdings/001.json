@@ -2,7 +2,7 @@
   "ticker": "AIQ",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 93,
+  "totalRows": 95,
   "headers": [
     "Name",
     "Ticker",
@@ -14,440 +14,60 @@
   ],
   "rows": [
     {
-      "Name": "OTHER PAYABLE & RECEIVABLES",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.02%",
-      "Market Value": "1,687,411.40",
-      "Shares Held": "1,687,411.40",
-      "Asset Category": "Cash",
-      "Price": "1.0"
-    },
-    {
-      "Name": "SWISS FRANC",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.00%",
-      "Market Value": "153.68",
-      "Shares Held": "132.60",
-      "Asset Category": "Equity",
-      "Price": "1.158974358974359"
-    },
-    {
-      "Name": "CANADIAN DOLLAR",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.00%",
-      "Market Value": "-193.74",
-      "Shares Held": "-277.95",
-      "Asset Category": "Equity",
-      "Price": "0.6970318402590394"
-    },
-    {
-      "Name": "PALANTIR TECHNOLOGIES INC-A",
-      "Ticker": "PLTR",
-      "Identifier": "BN78DQ4",
-      "Weight": "4.82%",
-      "Market Value": "468,061,082.24",
-      "Shares Held": "2,248,564.00",
-      "Asset Category": "Equity",
-      "Price": "208.16"
-    },
-    {
-      "Name": "ANTHROPIC PBC-CL A",
-      "Ticker": "ANT",
-      "Identifier": "C0G51M6",
-      "Weight": "4.31%",
-      "Market Value": "418,764,244.95",
-      "Shares Held": "2,666,439.00",
-      "Asset Category": "Equity",
-      "Price": "157.05"
-    },
-    {
-      "Name": "SPACE EXPLORATION TECH CORP",
-      "Ticker": "SPCX",
-      "Identifier": "BXCVG25",
-      "Weight": "3.74%",
-      "Market Value": "364,000,518.00",
-      "Shares Held": "2,346,120.00",
-      "Asset Category": "Equity",
-      "Price": "155.15"
-    },
-    {
-      "Name": "TESLA INC",
-      "Ticker": "TSLA",
-      "Identifier": "B616C79",
-      "Weight": "3.51%",
-      "Market Value": "341,475,405.92",
-      "Shares Held": "867,746.00",
-      "Asset Category": "Equity",
-      "Price": "393.52"
-    },
-    {
-      "Name": "MICROSOFT CORP",
-      "Ticker": "MSFT",
-      "Identifier": "2588173",
-      "Weight": "3.49%",
-      "Market Value": "339,237,210.22",
-      "Shares Held": "726,994.00",
-      "Asset Category": "Equity",
-      "Price": "466.6300000000001"
-    },
-    {
-      "Name": "META PLATFORMS INC",
-      "Ticker": "META",
-      "Identifier": "B7TL820",
-      "Weight": "3.47%",
-      "Market Value": "337,258,341.42",
-      "Shares Held": "457,678.00",
-      "Asset Category": "Equity",
-      "Price": "736.89"
-    },
-    {
-      "Name": "CISCO SYSTEMS INC",
-      "Ticker": "CSCO",
-      "Identifier": "2198163",
-      "Weight": "3.37%",
-      "Market Value": "327,764,185.74",
-      "Shares Held": "2,460,138.00",
-      "Asset Category": "Equity",
-      "Price": "133.23"
-    },
-    {
-      "Name": "AMAZON.COM INC",
-      "Ticker": "AMZN",
-      "Identifier": "2000019",
-      "Weight": "3.35%",
-      "Market Value": "325,542,934.63",
-      "Shares Held": "1,187,203.00",
-      "Asset Category": "Equity",
-      "Price": "274.21"
-    },
-    {
-      "Name": "APPLE INC",
-      "Ticker": "AAPL",
-      "Identifier": "2046251",
-      "Weight": "3.07%",
-      "Market Value": "298,107,882.02",
-      "Shares Held": "862,406.00",
-      "Asset Category": "Equity",
-      "Price": "345.67"
-    },
-    {
-      "Name": "BROADCOM INC",
-      "Ticker": "AVGO",
-      "Identifier": "BDZ78H9",
-      "Weight": "2.90%",
-      "Market Value": "281,587,333.78",
-      "Shares Held": "706,831.00",
-      "Asset Category": "Equity",
-      "Price": "398.3799999999999"
-    },
-    {
-      "Name": "ORACLE CORP",
-      "Ticker": "ORCL",
-      "Identifier": "2661568",
-      "Weight": "2.85%",
-      "Market Value": "277,406,077.88",
-      "Shares Held": "2,310,947.00",
-      "Asset Category": "Equity",
-      "Price": "120.04"
-    },
-    {
-      "Name": "NETFLIX INC",
-      "Ticker": "NFLX",
-      "Identifier": "2857817",
-      "Weight": "2.72%",
-      "Market Value": "264,114,598.09",
-      "Shares Held": "4,026,751.00",
-      "Asset Category": "Equity",
-      "Price": "65.59"
-    },
-    {
-      "Name": "ALPHABET INC-CL A",
-      "Ticker": "GOOGL",
-      "Identifier": "BYVY8G0",
-      "Weight": "2.63%",
-      "Market Value": "255,767,840.36",
-      "Shares Held": "873,196.00",
-      "Asset Category": "Equity",
-      "Price": "292.91"
-    },
-    {
-      "Name": "ADVANCED MICRO DEVICES",
-      "Ticker": "AMD",
-      "Identifier": "2007849",
-      "Weight": "2.54%",
-      "Market Value": "247,294,059.80",
-      "Shares Held": "514,018.00",
-      "Asset Category": "Equity",
-      "Price": "481.1"
-    },
-    {
-      "Name": "TAIWAN SEMICONDUCTOR-SP ADR",
-      "Ticker": "TSM",
-      "Identifier": "2113382",
-      "Weight": "2.39%",
-      "Market Value": "232,364,817.44",
-      "Shares Held": "667,504.00",
-      "Asset Category": "Equity",
-      "Price": "348.11"
-    },
-    {
-      "Name": "TENCENT HOLDINGS LTD",
-      "Ticker": "700 HK",
-      "Identifier": "BMMV2K8",
-      "Weight": "2.30%",
-      "Market Value": "223,768,407.48",
-      "Shares Held": "4,885,818.00",
-      "Asset Category": "Equity",
-      "Price": "45.79957900191943"
-    },
-    {
-      "Name": "INTL BUSINESS MACHINES CORP",
-      "Ticker": "IBM",
-      "Identifier": "2005973",
-      "Weight": "2.21%",
-      "Market Value": "215,324,621.69",
-      "Shares Held": "756,773.00",
-      "Asset Category": "Equity",
-      "Price": "284.53"
-    },
-    {
-      "Name": "MICRON TECHNOLOGY INC",
-      "Ticker": "MU",
-      "Identifier": "2588184",
-      "Weight": "2.19%",
-      "Market Value": "212,914,565.44",
-      "Shares Held": "280,136.00",
-      "Asset Category": "Equity",
-      "Price": "760.04"
-    },
-    {
-      "Name": "SAMSUNG ELECTRONICS CO LTD",
-      "Ticker": "005930 KS",
-      "Identifier": "6771720",
-      "Weight": "2.13%",
-      "Market Value": "207,322,462.32",
-      "Shares Held": "1,507,179.00",
-      "Asset Category": "Equity",
-      "Price": "137.5566288543033"
-    },
-    {
-      "Name": "SAP SE-SPONSORED ADR",
-      "Ticker": "SAP",
-      "Identifier": "2775135",
-      "Weight": "2.09%",
-      "Market Value": "202,804,604.38",
-      "Shares Held": "989,146.00",
-      "Asset Category": "Equity",
-      "Price": "205.03"
-    },
-    {
-      "Name": "NVIDIA CORP",
-      "Ticker": "NVDA",
-      "Identifier": "2379504",
-      "Weight": "1.94%",
-      "Market Value": "188,466,398.77",
-      "Shares Held": "1,328,819.00",
-      "Asset Category": "Equity",
-      "Price": "141.83"
-    },
-    {
-      "Name": "SK HYNIX INC",
-      "Ticker": "000660 KS",
-      "Identifier": "6450267",
-      "Weight": "1.92%",
-      "Market Value": "187,052,762.74",
-      "Shares Held": "212,054.00",
-      "Asset Category": "Equity",
-      "Price": "882.0996667829893"
-    },
-    {
-      "Name": "SIEMENS AG-REG",
-      "Ticker": "SIE GR",
-      "Identifier": "5727973",
-      "Weight": "1.83%",
-      "Market Value": "177,944,699.28",
-      "Shares Held": "630,804.00",
-      "Asset Category": "Equity",
-      "Price": "282.0919006220633"
-    },
-    {
-      "Name": "SHOPIFY INC - CLASS A",
-      "Ticker": "SHOP",
-      "Identifier": "BXDZ9Z0",
-      "Weight": "1.82%",
-      "Market Value": "176,746,220.22",
-      "Shares Held": "981,978.00",
-      "Asset Category": "Equity",
-      "Price": "179.99"
-    },
-    {
-      "Name": "ALIBABA GROUP HOLDING-SP ADR",
-      "Ticker": "BABA",
-      "Identifier": "BP41ZD1",
-      "Weight": "1.69%",
-      "Market Value": "164,612,002.83",
-      "Shares Held": "1,930,027.00",
-      "Asset Category": "Equity",
-      "Price": "85.29"
-    },
-    {
-      "Name": "INTEL CORP",
-      "Ticker": "INTC",
-      "Identifier": "2463247",
-      "Weight": "1.62%",
-      "Market Value": "157,951,782.95",
-      "Shares Held": "2,767,685.00",
-      "Asset Category": "Equity",
-      "Price": "57.06999999999999"
-    },
-    {
-      "Name": "QUALCOMM INC",
-      "Ticker": "QCOM",
-      "Identifier": "2714923",
-      "Weight": "1.44%",
-      "Market Value": "139,904,976.94",
-      "Shares Held": "848,629.00",
-      "Asset Category": "Equity",
-      "Price": "164.86"
-    },
-    {
-      "Name": "APPLOVIN CORP-CLASS A",
-      "Ticker": "APP",
-      "Identifier": "BMV3LG4",
-      "Weight": "1.28%",
-      "Market Value": "124,469,287.05",
-      "Shares Held": "246,157.00",
-      "Asset Category": "Equity",
-      "Price": "505.65"
-    },
-    {
-      "Name": "MARVELL TECHNOLOGY INC",
-      "Ticker": "MRVL",
-      "Identifier": "BNKJSM5",
-      "Weight": "1.17%",
-      "Market Value": "113,254,944.55",
-      "Shares Held": "705,155.00",
-      "Asset Category": "Equity",
-      "Price": "160.61"
-    },
-    {
-      "Name": "ACCENTURE PLC-CL A",
-      "Ticker": "ACN",
-      "Identifier": "B4BNMY3",
-      "Weight": "1.14%",
-      "Market Value": "111,231,500.48",
-      "Shares Held": "492,698.00",
-      "Asset Category": "Equity",
-      "Price": "225.76"
-    },
-    {
-      "Name": "SEAGATE TECHNOLOGY HOLDINGS",
-      "Ticker": "STX",
-      "Identifier": "BKVD2N4",
-      "Weight": "1.12%",
-      "Market Value": "108,507,552.08",
-      "Shares Held": "180,536.00",
-      "Asset Category": "Equity",
-      "Price": "601.03"
-    },
-    {
-      "Name": "SALESFORCE INC",
-      "Ticker": "CRM",
-      "Identifier": "2310525",
-      "Weight": "1.06%",
-      "Market Value": "103,314,621.47",
-      "Shares Held": "659,441.00",
-      "Asset Category": "Equity",
-      "Price": "156.67"
-    },
-    {
-      "Name": "UBER TECHNOLOGIES INC",
-      "Ticker": "UBER",
-      "Identifier": "BK6N347",
-      "Weight": "1.04%",
-      "Market Value": "101,076,266.62",
-      "Shares Held": "1,638,986.00",
-      "Asset Category": "Equity",
-      "Price": "61.67"
-    },
-    {
-      "Name": "SNOWFLAKE INC",
-      "Ticker": "SNOW",
-      "Identifier": "BN134B7",
-      "Weight": "0.86%",
-      "Market Value": "83,286,053.90",
-      "Shares Held": "279,062.00",
-      "Asset Category": "Equity",
-      "Price": "298.45"
-    },
-    {
-      "Name": "HON HAI PRECISION INDUSTRY",
-      "Ticker": "2317 TT",
-      "Identifier": "6438564",
-      "Weight": "0.79%",
-      "Market Value": "76,998,578.39",
-      "Shares Held": "11,314,000.00",
-      "Asset Category": "Equity",
-      "Price": "6.805601766837547"
-    },
-    {
       "Name": "HUT 8 CORP",
       "Ticker": "HUT",
       "Identifier": "BQQ8816",
-      "Weight": "0.14%",
-      "Market Value": "13,886,558.50",
+      "Weight": "0.15%",
+      "Market Value": "13,551,772.20",
       "Shares Held": "235,765.00",
       "Asset Category": "Equity",
-      "Price": "58.9"
+      "Price": "57.48"
     },
     {
       "Name": "AMBARELLA INC",
       "Ticker": "AMBA",
       "Identifier": "B7KH3G6",
-      "Weight": "0.13%",
-      "Market Value": "12,994,497.45",
+      "Weight": "0.14%",
+      "Market Value": "12,365,033.45",
       "Shares Held": "393,415.00",
       "Asset Category": "Equity",
-      "Price": "33.03"
+      "Price": "31.43"
     },
     {
       "Name": "SOUNDHOUND AI INC-A",
       "Ticker": "SOUN",
       "Identifier": "BLDBS68",
-      "Weight": "0.12%",
-      "Market Value": "11,818,647.55",
+      "Weight": "0.13%",
+      "Market Value": "11,952,443.56",
       "Shares Held": "4,459,867.00",
       "Asset Category": "Equity",
-      "Price": "2.65"
-    },
-    {
-      "Name": "Z AI CO LTD",
-      "Ticker": "2513 HK",
-      "Identifier": "BT9QZ17",
-      "Weight": "0.12%",
-      "Market Value": "11,639,050.84",
-      "Shares Held": "193,700.00",
-      "Asset Category": "Equity",
-      "Price": "60.08802705214249"
+      "Price": "2.68"
     },
     {
       "Name": "PONY AI INC",
       "Ticker": "PONY",
       "Identifier": "BRWKBD6",
       "Weight": "0.12%",
-      "Market Value": "11,520,630.24",
+      "Market Value": "10,573,209.99",
       "Shares Held": "3,789,681.00",
       "Asset Category": "Equity",
-      "Price": "3.04"
+      "Price": "2.79"
+    },
+    {
+      "Name": "Z AI CO LTD",
+      "Ticker": "2513 HK",
+      "Identifier": "BT9QZ17",
+      "Weight": "0.11%",
+      "Market Value": "9,797,270.69",
+      "Shares Held": "193,700.00",
+      "Asset Category": "Equity",
+      "Price": "50.57961120289107"
     },
     {
       "Name": "CASH",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "0.07%",
+      "Weight": "0.08%",
       "Market Value": "7,235,236.69",
       "Shares Held": "7,235,236.69",
       "Asset Category": "Cash",
@@ -458,186 +78,596 @@
       "Ticker": "2718 HK",
       "Identifier": "BV9F2V7",
       "Weight": "0.06%",
-      "Market Value": "5,625,895.67",
+      "Market Value": "5,191,608.68",
       "Shares Held": "2,054,920.00",
       "Asset Category": "Equity",
-      "Price": "2.737768706324334"
+      "Price": "2.526428610359527"
     },
     {
-      "Name": "ADOBE INC",
-      "Ticker": "ADBE",
-      "Identifier": "2008154",
-      "Weight": "0.69%",
-      "Market Value": "66,989,185.90",
-      "Shares Held": "320,063.00",
+      "Name": "SWISS FRANC",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.00%",
+      "Market Value": "153.09",
+      "Shares Held": "132.60",
       "Asset Category": "Equity",
-      "Price": "209.3"
+      "Price": "1.154524886877828"
+    },
+    {
+      "Name": "CANADIAN DOLLAR",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.00%",
+      "Market Value": "-193.07",
+      "Shares Held": "-277.95",
+      "Asset Category": "Equity",
+      "Price": "0.6946213347724411"
+    },
+    {
+      "Name": "TAIWAN DOLLAR",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.02%",
+      "Market Value": "-2,151,101.51",
+      "Shares Held": "-71,045,505.00",
+      "Asset Category": "Equity",
+      "Price": "0.03027779885581783"
+    },
+    {
+      "Name": "KOREAN WON",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-0.05%",
+      "Market Value": "-4,506,757.37",
+      "Shares Held": "-5,997,367,365.00",
+      "Asset Category": "Equity",
+      "Price": "0.0007514559465376355"
+    },
+    {
+      "Name": "OTHER PAYABLE & RECEIVABLES",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "-5.23%",
+      "Market Value": "-477,061,855.29",
+      "Shares Held": "-477,061,855.29",
+      "Asset Category": "Cash",
+      "Price": "1.0"
+    },
+    {
+      "Name": "PALANTIR TECHNOLOGIES INC-A",
+      "Ticker": "PLTR",
+      "Identifier": "BN78DQ4",
+      "Weight": "5.14%",
+      "Market Value": "468,893,050.92",
+      "Shares Held": "2,248,564.00",
+      "Asset Category": "Equity",
+      "Price": "208.53"
+    },
+    {
+      "Name": "ANTHROPIC PBC-CL A",
+      "Ticker": "ANT",
+      "Identifier": "C0G51M6",
+      "Weight": "4.40%",
+      "Market Value": "400,872,439.26",
+      "Shares Held": "2,666,439.00",
+      "Asset Category": "Equity",
+      "Price": "150.34"
+    },
+    {
+      "Name": "SPACE EXPLORATION TECH CORP",
+      "Ticker": "SPCX",
+      "Identifier": "BXCVG25",
+      "Weight": "3.98%",
+      "Market Value": "362,475,540.00",
+      "Shares Held": "2,346,120.00",
+      "Asset Category": "Equity",
+      "Price": "154.5"
+    },
+    {
+      "Name": "MICROSOFT CORP",
+      "Ticker": "MSFT",
+      "Identifier": "2588173",
+      "Weight": "3.68%",
+      "Market Value": "335,754,908.96",
+      "Shares Held": "726,994.00",
+      "Asset Category": "Equity",
+      "Price": "461.84"
+    },
+    {
+      "Name": "TESLA INC",
+      "Ticker": "TSLA",
+      "Identifier": "B616C79",
+      "Weight": "3.66%",
+      "Market Value": "333,422,723.04",
+      "Shares Held": "867,746.00",
+      "Asset Category": "Equity",
+      "Price": "384.24"
+    },
+    {
+      "Name": "CISCO SYSTEMS INC",
+      "Ticker": "CSCO",
+      "Identifier": "2198163",
+      "Weight": "3.64%",
+      "Market Value": "331,995,623.10",
+      "Shares Held": "2,460,138.00",
+      "Asset Category": "Equity",
+      "Price": "134.95"
+    },
+    {
+      "Name": "META PLATFORMS INC",
+      "Ticker": "META",
+      "Identifier": "B7TL820",
+      "Weight": "3.62%",
+      "Market Value": "330,475,553.46",
+      "Shares Held": "457,678.00",
+      "Asset Category": "Equity",
+      "Price": "722.0699999999999"
+    },
+    {
+      "Name": "AMAZON.COM INC",
+      "Ticker": "AMZN",
+      "Identifier": "2000019",
+      "Weight": "3.57%",
+      "Market Value": "325,281,749.97",
+      "Shares Held": "1,187,203.00",
+      "Asset Category": "Equity",
+      "Price": "273.99"
+    },
+    {
+      "Name": "APPLE INC",
+      "Ticker": "AAPL",
+      "Identifier": "2046251",
+      "Weight": "3.25%",
+      "Market Value": "296,150,220.40",
+      "Shares Held": "862,406.00",
+      "Asset Category": "Equity",
+      "Price": "343.4"
+    },
+    {
+      "Name": "BROADCOM INC",
+      "Ticker": "AVGO",
+      "Identifier": "BDZ78H9",
+      "Weight": "3.08%",
+      "Market Value": "281,304,601.38",
+      "Shares Held": "706,831.00",
+      "Asset Category": "Equity",
+      "Price": "397.98"
+    },
+    {
+      "Name": "ORACLE CORP",
+      "Ticker": "ORCL",
+      "Identifier": "2661568",
+      "Weight": "2.92%",
+      "Market Value": "266,359,751.22",
+      "Shares Held": "2,310,947.00",
+      "Asset Category": "Equity",
+      "Price": "115.26"
+    },
+    {
+      "Name": "NETFLIX INC",
+      "Ticker": "NFLX",
+      "Identifier": "2857817",
+      "Weight": "2.78%",
+      "Market Value": "253,806,115.53",
+      "Shares Held": "4,026,751.00",
+      "Asset Category": "Equity",
+      "Price": "63.03"
+    },
+    {
+      "Name": "ALPHABET INC-CL A",
+      "Ticker": "GOOGL",
+      "Identifier": "BYVY8G0",
+      "Weight": "2.73%",
+      "Market Value": "249,341,117.80",
+      "Shares Held": "873,196.00",
+      "Asset Category": "Equity",
+      "Price": "285.55"
+    },
+    {
+      "Name": "ADVANCED MICRO DEVICES",
+      "Ticker": "AMD",
+      "Identifier": "2007849",
+      "Weight": "2.69%",
+      "Market Value": "245,160,885.10",
+      "Shares Held": "514,018.00",
+      "Asset Category": "Equity",
+      "Price": "476.95"
+    },
+    {
+      "Name": "TAIWAN SEMICONDUCTOR-SP ADR",
+      "Ticker": "TSM",
+      "Identifier": "2113382",
+      "Weight": "2.51%",
+      "Market Value": "228,680,195.36",
+      "Shares Held": "667,504.00",
+      "Asset Category": "Equity",
+      "Price": "342.59"
+    },
+    {
+      "Name": "TENCENT HOLDINGS LTD",
+      "Ticker": "700 HK",
+      "Identifier": "BMMV2K8",
+      "Weight": "2.38%",
+      "Market Value": "217,074,041.92",
+      "Shares Held": "4,885,818.00",
+      "Asset Category": "Equity",
+      "Price": "44.42941630654273"
+    },
+    {
+      "Name": "INTL BUSINESS MACHINES CORP",
+      "Ticker": "IBM",
+      "Identifier": "2005973",
+      "Weight": "2.36%",
+      "Market Value": "215,309,486.23",
+      "Shares Held": "756,773.00",
+      "Asset Category": "Equity",
+      "Price": "284.51"
+    },
+    {
+      "Name": "SAMSUNG ELECTRONICS CO LTD",
+      "Ticker": "005930 KS",
+      "Identifier": "6771720",
+      "Weight": "2.25%",
+      "Market Value": "205,109,988.28",
+      "Shares Held": "1,507,179.00",
+      "Asset Category": "Equity",
+      "Price": "136.0886718034155"
+    },
+    {
+      "Name": "SAP SE-SPONSORED ADR",
+      "Ticker": "SAP",
+      "Identifier": "2775135",
+      "Weight": "2.24%",
+      "Market Value": "204,248,757.54",
+      "Shares Held": "989,146.00",
+      "Asset Category": "Equity",
+      "Price": "206.49"
+    },
+    {
+      "Name": "MICRON TECHNOLOGY INC",
+      "Ticker": "MU",
+      "Identifier": "2588184",
+      "Weight": "2.19%",
+      "Market Value": "199,554,879.60",
+      "Shares Held": "280,136.00",
+      "Asset Category": "Equity",
+      "Price": "712.35"
+    },
+    {
+      "Name": "NVIDIA CORP",
+      "Ticker": "NVDA",
+      "Identifier": "2379504",
+      "Weight": "2.04%",
+      "Market Value": "186,180,830.09",
+      "Shares Held": "1,328,819.00",
+      "Asset Category": "Equity",
+      "Price": "140.11"
+    },
+    {
+      "Name": "SK HYNIX INC",
+      "Ticker": "000660 KS",
+      "Identifier": "6450267",
+      "Weight": "2.02%",
+      "Market Value": "184,367,069.70",
+      "Shares Held": "212,054.00",
+      "Asset Category": "Equity",
+      "Price": "869.4345294123194"
+    },
+    {
+      "Name": "SIEMENS AG-REG",
+      "Ticker": "SIE GR",
+      "Identifier": "5727973",
+      "Weight": "1.95%",
+      "Market Value": "177,919,076.92",
+      "Shares Held": "630,804.00",
+      "Asset Category": "Equity",
+      "Price": "282.0512820464043"
+    },
+    {
+      "Name": "SHOPIFY INC - CLASS A",
+      "Ticker": "SHOP",
+      "Identifier": "BXDZ9Z0",
+      "Weight": "1.91%",
+      "Market Value": "174,085,059.84",
+      "Shares Held": "981,978.00",
+      "Asset Category": "Equity",
+      "Price": "177.28"
+    },
+    {
+      "Name": "INTEL CORP",
+      "Ticker": "INTC",
+      "Identifier": "2463247",
+      "Weight": "1.75%",
+      "Market Value": "159,141,887.50",
+      "Shares Held": "2,767,685.00",
+      "Asset Category": "Equity",
+      "Price": "57.5"
+    },
+    {
+      "Name": "ALIBABA GROUP HOLDING-SP ADR",
+      "Ticker": "BABA",
+      "Identifier": "BP41ZD1",
+      "Weight": "1.73%",
+      "Market Value": "157,644,605.36",
+      "Shares Held": "1,930,027.00",
+      "Asset Category": "Equity",
+      "Price": "81.68"
+    },
+    {
+      "Name": "QUALCOMM INC",
+      "Ticker": "QCOM",
+      "Identifier": "2714923",
+      "Weight": "1.52%",
+      "Market Value": "138,394,417.32",
+      "Shares Held": "848,629.00",
+      "Asset Category": "Equity",
+      "Price": "163.08"
+    },
+    {
+      "Name": "APPLOVIN CORP-CLASS A",
+      "Ticker": "APP",
+      "Identifier": "BMV3LG4",
+      "Weight": "1.33%",
+      "Market Value": "121,586,788.58",
+      "Shares Held": "246,157.00",
+      "Asset Category": "Equity",
+      "Price": "493.94"
+    },
+    {
+      "Name": "ACCENTURE PLC-CL A",
+      "Ticker": "ACN",
+      "Identifier": "B4BNMY3",
+      "Weight": "1.25%",
+      "Market Value": "113,670,355.58",
+      "Shares Held": "492,698.00",
+      "Asset Category": "Equity",
+      "Price": "230.71"
+    },
+    {
+      "Name": "MARVELL TECHNOLOGY INC",
+      "Ticker": "MRVL",
+      "Identifier": "BNKJSM5",
+      "Weight": "1.23%",
+      "Market Value": "112,556,841.10",
+      "Shares Held": "705,155.00",
+      "Asset Category": "Equity",
+      "Price": "159.62"
+    },
+    {
+      "Name": "SEAGATE TECHNOLOGY HOLDINGS",
+      "Ticker": "STX",
+      "Identifier": "BKVD2N4",
+      "Weight": "1.19%",
+      "Market Value": "108,819,879.36",
+      "Shares Held": "180,536.00",
+      "Asset Category": "Equity",
+      "Price": "602.76"
+    },
+    {
+      "Name": "SALESFORCE INC",
+      "Ticker": "CRM",
+      "Identifier": "2310525",
+      "Weight": "1.13%",
+      "Market Value": "103,064,033.89",
+      "Shares Held": "659,441.00",
+      "Asset Category": "Equity",
+      "Price": "156.29"
+    },
+    {
+      "Name": "UBER TECHNOLOGIES INC",
+      "Ticker": "UBER",
+      "Identifier": "BK6N347",
+      "Weight": "1.06%",
+      "Market Value": "96,470,715.96",
+      "Shares Held": "1,638,986.00",
+      "Asset Category": "Equity",
+      "Price": "58.86"
+    },
+    {
+      "Name": "SNOWFLAKE INC",
+      "Ticker": "SNOW",
+      "Identifier": "BN134B7",
+      "Weight": "0.93%",
+      "Market Value": "84,728,804.44",
+      "Shares Held": "279,062.00",
+      "Asset Category": "Equity",
+      "Price": "303.62"
+    },
+    {
+      "Name": "HON HAI PRECISION INDUSTRY",
+      "Ticker": "2317 TT",
+      "Identifier": "6438564",
+      "Weight": "0.86%",
+      "Market Value": "78,446,930.59",
+      "Shares Held": "11,314,000.00",
+      "Asset Category": "Equity",
+      "Price": "6.933615926286017"
     },
     {
       "Name": "SERVICENOW INC",
       "Ticker": "NOW",
       "Identifier": "B80NXX8",
-      "Weight": "0.69%",
-      "Market Value": "66,644,934.38",
+      "Weight": "0.73%",
+      "Market Value": "66,636,630.75",
       "Shares Held": "830,363.00",
       "Asset Category": "Equity",
-      "Price": "80.26"
+      "Price": "80.25"
+    },
+    {
+      "Name": "ADOBE INC",
+      "Ticker": "ADBE",
+      "Identifier": "2008154",
+      "Weight": "0.72%",
+      "Market Value": "65,616,115.63",
+      "Shares Held": "320,063.00",
+      "Asset Category": "Equity",
+      "Price": "205.01"
     },
     {
       "Name": "SYNOPSYS INC",
       "Ticker": "SNPS",
       "Identifier": "2867719",
-      "Weight": "0.68%",
-      "Market Value": "65,644,160.16",
+      "Weight": "0.71%",
+      "Market Value": "64,708,214.72",
       "Shares Held": "154,192.00",
       "Asset Category": "Equity",
-      "Price": "425.73"
+      "Price": "419.66"
     },
     {
       "Name": "CADENCE DESIGN SYS INC",
       "Ticker": "CDNS",
       "Identifier": "2302232",
-      "Weight": "0.64%",
-      "Market Value": "62,100,526.18",
+      "Weight": "0.68%",
+      "Market Value": "61,967,272.78",
       "Shares Held": "222,089.00",
       "Asset Category": "Equity",
-      "Price": "279.62"
+      "Price": "279.02"
     },
     {
       "Name": "ZSCALER INC",
       "Ticker": "ZS",
       "Identifier": "BZ00V34",
-      "Weight": "0.59%",
-      "Market Value": "57,467,814.04",
+      "Weight": "0.64%",
+      "Market Value": "58,319,645.02",
       "Shares Held": "198,562.00",
       "Asset Category": "Equity",
-      "Price": "289.42"
+      "Price": "293.71"
     },
     {
       "Name": "INFINEON TECHNOLOGIES AG",
       "Ticker": "IFX GR",
       "Identifier": "5889505",
-      "Weight": "0.57%",
-      "Market Value": "55,497,318.83",
+      "Weight": "0.61%",
+      "Market Value": "55,223,422.26",
       "Shares Held": "1,053,423.00",
       "Asset Category": "Equity",
-      "Price": "52.68284329277033"
+      "Price": "52.42283703697375"
     },
     {
       "Name": "NXP SEMICONDUCTORS NV",
       "Ticker": "NXPI",
       "Identifier": "B505PN7",
-      "Weight": "0.56%",
-      "Market Value": "54,386,548.48",
+      "Weight": "0.60%",
+      "Market Value": "54,715,892.86",
       "Shares Held": "203,299.00",
       "Asset Category": "Equity",
-      "Price": "267.52"
+      "Price": "269.14"
     },
     {
       "Name": "HEWLETT PACKARD ENTERPRISE",
       "Ticker": "HPE",
       "Identifier": "BYVYWS0",
-      "Weight": "0.56%",
-      "Market Value": "54,291,362.28",
+      "Weight": "0.57%",
+      "Market Value": "52,350,861.90",
       "Shares Held": "1,066,209.00",
       "Asset Category": "Equity",
-      "Price": "50.92"
+      "Price": "49.1"
     },
     {
       "Name": "DATADOG INC - CLASS A",
       "Ticker": "DDOG",
       "Identifier": "BKT9Y49",
-      "Weight": "0.54%",
-      "Market Value": "52,426,064.16",
+      "Weight": "0.57%",
+      "Market Value": "51,949,294.08",
       "Shares Held": "266,352.00",
       "Asset Category": "Equity",
-      "Price": "196.83"
+      "Price": "195.04"
     },
     {
       "Name": "OKTA INC",
       "Ticker": "OKTA",
       "Identifier": "BDFZSP1",
-      "Weight": "0.48%",
-      "Market Value": "46,979,004.80",
+      "Weight": "0.54%",
+      "Market Value": "49,431,200.00",
       "Shares Held": "203,840.00",
       "Asset Category": "Equity",
-      "Price": "230.47"
+      "Price": "242.5"
     },
     {
       "Name": "DXC TECHNOLOGY CO",
       "Ticker": "DXC",
       "Identifier": "BYXD7B3",
-      "Weight": "0.44%",
-      "Market Value": "42,972,400.52",
+      "Weight": "0.48%",
+      "Market Value": "44,139,478.25",
       "Shares Held": "2,992,507.00",
       "Asset Category": "Equity",
-      "Price": "14.36"
+      "Price": "14.75"
     },
     {
       "Name": "WOLTERS KLUWER",
       "Ticker": "WKL NA",
       "Identifier": "5671519",
-      "Weight": "0.44%",
-      "Market Value": "42,767,798.90",
+      "Weight": "0.47%",
+      "Market Value": "42,539,069.82",
       "Shares Held": "408,221.00",
       "Asset Category": "Equity",
-      "Price": "104.7662881135463"
-    },
-    {
-      "Name": "MEITUAN-CLASS B",
-      "Ticker": "3690 HK",
-      "Identifier": "BGJW376",
-      "Weight": "0.42%",
-      "Market Value": "41,017,852.94",
-      "Shares Held": "4,506,215.00",
-      "Asset Category": "Equity",
-      "Price": "9.102506857750905"
-    },
-    {
-      "Name": "NEC CORP",
-      "Ticker": "6701 JP",
-      "Identifier": "6640400",
-      "Weight": "0.41%",
-      "Market Value": "39,948,621.87",
-      "Shares Held": "1,101,528.00",
-      "Asset Category": "Equity",
-      "Price": "36.26655143582369"
+      "Price": "104.2059811229702"
     },
     {
       "Name": "GLOBAL UNICHIP CORP",
       "Ticker": "3443 TT",
       "Identifier": "B056381",
-      "Weight": "0.41%",
-      "Market Value": "39,847,258.85",
+      "Weight": "0.45%",
+      "Market Value": "41,001,684.20",
       "Shares Held": "204,405.00",
       "Asset Category": "Equity",
-      "Price": "194.9426816858687"
+      "Price": "200.5904170641618"
+    },
+    {
+      "Name": "NEC CORP",
+      "Ticker": "6701 JP",
+      "Identifier": "6640400",
+      "Weight": "0.45%",
+      "Market Value": "40,757,450.30",
+      "Shares Held": "1,101,528.00",
+      "Asset Category": "Equity",
+      "Price": "37.00083002883267"
     },
     {
       "Name": "GENPACT LTD",
       "Ticker": "G",
       "Identifier": "B23DBK6",
-      "Weight": "0.41%",
-      "Market Value": "39,595,933.35",
+      "Weight": "0.43%",
+      "Market Value": "39,614,201.37",
       "Shares Held": "913,401.00",
       "Asset Category": "Equity",
-      "Price": "43.35"
+      "Price": "43.37"
+    },
+    {
+      "Name": "MEITUAN-CLASS B",
+      "Ticker": "3690 HK",
+      "Identifier": "BGJW376",
+      "Weight": "0.43%",
+      "Market Value": "39,558,716.11",
+      "Shares Held": "4,506,215.00",
+      "Asset Category": "Equity",
+      "Price": "8.778701440122143"
     },
     {
       "Name": "NOKIA CORP-SPON ADR",
       "Ticker": "NOK",
       "Identifier": "2640891",
-      "Weight": "0.39%",
-      "Market Value": "38,282,025.24",
+      "Weight": "0.42%",
+      "Market Value": "38,097,087.92",
       "Shares Held": "4,623,433.00",
       "Asset Category": "Equity",
-      "Price": "8.280000000000001"
+      "Price": "8.24"
+    },
+    {
+      "Name": "ADVANTECH CO LTD",
+      "Ticker": "2395 TT",
+      "Identifier": "6202673",
+      "Weight": "0.42%",
+      "Market Value": "37,913,477.13",
+      "Shares Held": "1,494,257.00",
+      "Asset Category": "Equity",
+      "Price": "25.37279539597272"
     },
     {
       "Name": "CCC INTELLIGENT SOLUTIONS HO",
       "Ticker": "CCC",
       "Identifier": "BP4CXL8",
-      "Weight": "0.39%",
+      "Weight": "0.41%",
       "Market Value": "37,454,331.75",
       "Shares Held": "4,832,817.00",
       "Asset Category": "Equity",
@@ -647,301 +677,291 @@
       "Name": "GLOBANT SA",
       "Ticker": "GLOB",
       "Identifier": "BP40HF4",
-      "Weight": "0.38%",
-      "Market Value": "37,065,870.40",
+      "Weight": "0.41%",
+      "Market Value": "37,047,745.28",
       "Shares Held": "906,256.00",
       "Asset Category": "Equity",
-      "Price": "40.9"
-    },
-    {
-      "Name": "SNAP INC - A",
-      "Ticker": "SNAP",
-      "Identifier": "BD8DJ71",
-      "Weight": "0.38%",
-      "Market Value": "36,798,483.15",
-      "Shares Held": "6,290,339.00",
-      "Asset Category": "Equity",
-      "Price": "5.85"
-    },
-    {
-      "Name": "ADVANTECH CO LTD",
-      "Ticker": "2395 TT",
-      "Identifier": "6202673",
-      "Weight": "0.38%",
-      "Market Value": "36,473,954.18",
-      "Shares Held": "1,494,257.00",
-      "Asset Category": "Equity",
-      "Price": "24.40942500520325"
+      "Price": "40.88"
     },
     {
       "Name": "WORKDAY INC-CLASS A",
       "Ticker": "WDAY",
       "Identifier": "B8K6ZD1",
-      "Weight": "0.37%",
-      "Market Value": "36,235,486.08",
+      "Weight": "0.40%",
+      "Market Value": "36,382,996.44",
       "Shares Held": "216,927.00",
       "Asset Category": "Equity",
-      "Price": "167.04"
-    },
-    {
-      "Name": "MINIMAX GROUP INC",
-      "Ticker": "100 HK",
-      "Identifier": "BWJFCD6",
-      "Weight": "0.37%",
-      "Market Value": "36,077,152.52",
-      "Shares Held": "1,092,700.00",
-      "Asset Category": "Equity",
-      "Price": "33.01652102132333"
+      "Price": "167.72"
     },
     {
       "Name": "DYNATRACE INC",
       "Ticker": "DT",
       "Identifier": "BJV2RD9",
-      "Weight": "0.37%",
-      "Market Value": "36,045,265.94",
+      "Weight": "0.40%",
+      "Market Value": "36,345,529.42",
       "Shares Held": "682,417.00",
       "Asset Category": "Equity",
-      "Price": "52.81999999999999"
-    },
-    {
-      "Name": "THOMSON REUTERS CORP",
-      "Ticker": "TRI",
-      "Identifier": "BVWN8M1",
-      "Weight": "0.37%",
-      "Market Value": "35,919,580.62",
-      "Shares Held": "351,498.00",
-      "Asset Category": "Equity",
-      "Price": "102.19"
+      "Price": "53.26000000000001"
     },
     {
       "Name": "FUJITSU LIMITED",
       "Ticker": "6702 JP",
       "Identifier": "6356945",
-      "Weight": "0.37%",
-      "Market Value": "35,762,777.10",
+      "Weight": "0.40%",
+      "Market Value": "36,259,007.05",
       "Shares Held": "1,404,799.00",
       "Asset Category": "Equity",
-      "Price": "25.45757585248851"
+      "Price": "25.81081496356418"
     },
     {
-      "Name": "GE HEALTHCARE TECHNOLOGY",
-      "Ticker": "GEHC",
-      "Identifier": "BL6JPG8",
-      "Weight": "0.37%",
-      "Market Value": "35,635,460.19",
-      "Shares Held": "447,513.00",
+      "Name": "THOMSON REUTERS CORP",
+      "Ticker": "TRI",
+      "Identifier": "BVWN8M1",
+      "Weight": "0.39%",
+      "Market Value": "35,912,550.66",
+      "Shares Held": "351,498.00",
       "Asset Category": "Equity",
-      "Price": "79.63"
+      "Price": "102.17"
     },
     {
       "Name": "ZEBRA TECHNOLOGIES CORP-CL A",
       "Ticker": "ZBRA",
       "Identifier": "2989356",
-      "Weight": "0.36%",
-      "Market Value": "35,190,560.16",
+      "Weight": "0.39%",
+      "Market Value": "35,869,710.33",
       "Shares Held": "107,973.00",
       "Asset Category": "Equity",
-      "Price": "325.92"
+      "Price": "332.21"
     },
     {
-      "Name": "WIX.COM LTD",
-      "Ticker": "WIX",
-      "Identifier": "BFZCHN7",
-      "Weight": "0.35%",
-      "Market Value": "33,614,477.00",
-      "Shares Held": "568,100.00",
+      "Name": "GE HEALTHCARE TECHNOLOGY",
+      "Ticker": "GEHC",
+      "Identifier": "BL6JPG8",
+      "Weight": "0.39%",
+      "Market Value": "35,783,139.48",
+      "Shares Held": "447,513.00",
       "Asset Category": "Equity",
-      "Price": "59.17"
+      "Price": "79.96"
+    },
+    {
+      "Name": "SNAP INC - A",
+      "Ticker": "SNAP",
+      "Identifier": "BD8DJ71",
+      "Weight": "0.39%",
+      "Market Value": "35,100,091.62",
+      "Shares Held": "6,290,339.00",
+      "Asset Category": "Equity",
+      "Price": "5.579999999999999"
     },
     {
       "Name": "TERADATA CORP",
       "Ticker": "TDC",
       "Identifier": "B247H10",
-      "Weight": "0.34%",
-      "Market Value": "32,801,645.97",
+      "Weight": "0.36%",
+      "Market Value": "32,791,624.08",
       "Shares Held": "1,002,189.00",
       "Asset Category": "Equity",
-      "Price": "32.73"
+      "Price": "32.72"
+    },
+    {
+      "Name": "WIX.COM LTD",
+      "Ticker": "WIX",
+      "Identifier": "BFZCHN7",
+      "Weight": "0.36%",
+      "Market Value": "32,745,284.00",
+      "Shares Held": "568,100.00",
+      "Asset Category": "Equity",
+      "Price": "57.64"
     },
     {
       "Name": "EXPERIAN PLC",
       "Ticker": "EXPN LN",
       "Identifier": "B19NLV4",
-      "Weight": "0.33%",
-      "Market Value": "32,484,705.18",
+      "Weight": "0.36%",
+      "Market Value": "32,586,919.22",
       "Shares Held": "784,602.00",
       "Asset Category": "Equity",
-      "Price": "41.40278151215521"
-    },
-    {
-      "Name": "ERICSSON (LM) TEL-SP ADR",
-      "Ticker": "ERIC",
-      "Identifier": "2031730",
-      "Weight": "0.33%",
-      "Market Value": "32,090,744.34",
-      "Shares Held": "2,979,642.00",
-      "Asset Category": "Equity",
-      "Price": "10.77"
+      "Price": "41.53305653057219"
     },
     {
       "Name": "AMPLIFON SPA",
       "Ticker": "AMP IM",
       "Identifier": "B14NJ71",
-      "Weight": "0.32%",
-      "Market Value": "31,353,825.01",
+      "Weight": "0.35%",
+      "Market Value": "31,932,492.16",
       "Shares Held": "2,230,993.00",
       "Asset Category": "Equity",
-      "Price": "14.05375319868776"
+      "Price": "14.31312969605911"
+    },
+    {
+      "Name": "MINIMAX GROUP INC",
+      "Ticker": "100 HK",
+      "Identifier": "BWJFCD6",
+      "Weight": "0.35%",
+      "Market Value": "31,705,400.56",
+      "Shares Held": "1,092,700.00",
+      "Asset Category": "Equity",
+      "Price": "29.01564982154297"
+    },
+    {
+      "Name": "ERICSSON (LM) TEL-SP ADR",
+      "Ticker": "ERIC",
+      "Identifier": "2031730",
+      "Weight": "0.35%",
+      "Market Value": "31,703,390.88",
+      "Shares Held": "2,979,642.00",
+      "Asset Category": "Equity",
+      "Price": "10.64"
     },
     {
       "Name": "TEMENOS AG - REG",
       "Ticker": "TEMN SW",
       "Identifier": "7147892",
-      "Weight": "0.32%",
-      "Market Value": "30,877,701.34",
+      "Weight": "0.35%",
+      "Market Value": "31,549,324.83",
       "Shares Held": "369,526.00",
       "Asset Category": "Equity",
-      "Price": "83.56029437712095"
+      "Price": "85.37782139822366"
     },
     {
       "Name": "FANUC CORP",
       "Ticker": "6954 JP",
       "Identifier": "6356934",
-      "Weight": "0.31%",
-      "Market Value": "30,511,198.00",
+      "Weight": "0.34%",
+      "Market Value": "30,867,141.93",
       "Shares Held": "793,110.00",
       "Asset Category": "Equity",
-      "Price": "38.4703231582"
+      "Price": "38.91911831902258"
     },
     {
       "Name": "PEGASYSTEMS INC",
       "Ticker": "PEGA",
       "Identifier": "2675860",
-      "Weight": "0.31%",
-      "Market Value": "30,140,307.36",
+      "Weight": "0.33%",
+      "Market Value": "30,289,622.40",
       "Shares Held": "1,066,536.00",
       "Asset Category": "Equity",
-      "Price": "28.26"
+      "Price": "28.4"
     },
     {
       "Name": "EQUIFAX INC",
       "Ticker": "EFX",
       "Identifier": "2319146",
-      "Weight": "0.30%",
-      "Market Value": "28,810,187.64",
+      "Weight": "0.32%",
+      "Market Value": "28,736,980.88",
       "Shares Held": "166,379.00",
       "Asset Category": "Equity",
-      "Price": "173.16"
+      "Price": "172.72"
     },
     {
       "Name": "TIETO OYJ",
       "Ticker": "TIETO FH",
       "Identifier": "5479702",
-      "Weight": "0.29%",
-      "Market Value": "28,074,336.09",
+      "Weight": "0.31%",
+      "Market Value": "28,322,320.44",
       "Shares Held": "1,399,627.00",
       "Asset Category": "Equity",
-      "Price": "20.05844134901656"
+      "Price": "20.23562023310496"
     },
     {
       "Name": "TWILIO INC - A",
       "Ticker": "TWLO",
       "Identifier": "BD6P5Q0",
-      "Weight": "0.27%",
-      "Market Value": "26,413,615.80",
+      "Weight": "0.29%",
+      "Market Value": "26,301,198.30",
       "Shares Held": "149,890.00",
       "Asset Category": "Equity",
-      "Price": "176.22"
+      "Price": "175.47"
     },
     {
       "Name": "UIPATH INC - CLASS A",
       "Ticker": "PATH",
       "Identifier": "BMD02L5",
-      "Weight": "0.26%",
-      "Market Value": "25,238,407.68",
+      "Weight": "0.27%",
+      "Market Value": "24,912,048.96",
       "Shares Held": "2,719,656.00",
       "Asset Category": "Equity",
-      "Price": "9.28"
+      "Price": "9.16"
     },
     {
       "Name": "SUPER MICRO COMPUTER INC",
       "Ticker": "SMCI",
       "Identifier": "BRC3N73",
-      "Weight": "0.25%",
-      "Market Value": "24,610,896.96",
+      "Weight": "0.26%",
+      "Market Value": "23,419,473.48",
       "Shares Held": "889,122.00",
       "Asset Category": "Equity",
-      "Price": "27.68"
-    },
-    {
-      "Name": "RAKUTEN GROUP INC",
-      "Ticker": "4755 JP",
-      "Identifier": "6229597",
-      "Weight": "0.22%",
-      "Market Value": "21,603,539.64",
-      "Shares Held": "5,701,638.00",
-      "Asset Category": "Equity",
-      "Price": "3.789005833060605"
-    },
-    {
-      "Name": "CELESTICA INC",
-      "Ticker": "CLS",
-      "Identifier": "BMDLRD5",
-      "Weight": "0.22%",
-      "Market Value": "21,200,810.16",
-      "Shares Held": "92,584.00",
-      "Asset Category": "Equity",
-      "Price": "228.99"
+      "Price": "26.34"
     },
     {
       "Name": "FUJIKURA LTD",
       "Ticker": "5803 JP",
       "Identifier": "6356707",
-      "Weight": "0.22%",
-      "Market Value": "21,129,292.88",
+      "Weight": "0.24%",
+      "Market Value": "22,225,759.78",
       "Shares Held": "1,433,350.00",
       "Asset Category": "Equity",
-      "Price": "14.74119571632888"
+      "Price": "15.50616372832874"
+    },
+    {
+      "Name": "CELESTICA INC",
+      "Ticker": "CLS",
+      "Identifier": "BMDLRD5",
+      "Weight": "0.23%",
+      "Market Value": "21,168,405.76",
+      "Shares Held": "92,584.00",
+      "Asset Category": "Equity",
+      "Price": "228.64"
+    },
+    {
+      "Name": "RAKUTEN GROUP INC",
+      "Ticker": "4755 JP",
+      "Identifier": "6229597",
+      "Weight": "0.23%",
+      "Market Value": "21,117,567.29",
+      "Shares Held": "5,701,638.00",
+      "Asset Category": "Equity",
+      "Price": "3.703772019549469"
     },
     {
       "Name": "COREWEAVE INC-CL A",
       "Ticker": "CRWV",
       "Identifier": "BTTRKN7",
-      "Weight": "0.21%",
-      "Market Value": "20,558,595.05",
+      "Weight": "0.22%",
+      "Market Value": "20,345,982.06",
       "Shares Held": "360,361.00",
       "Asset Category": "Equity",
-      "Price": "57.05"
+      "Price": "56.45999999999999"
     },
     {
       "Name": "QUANTUM COMPUTING INC",
       "Ticker": "QUBT",
       "Identifier": "BFYDQ34",
-      "Weight": "0.20%",
-      "Market Value": "19,552,460.50",
+      "Weight": "0.21%",
+      "Market Value": "18,776,009.00",
       "Shares Held": "3,529,325.00",
       "Asset Category": "Equity",
-      "Price": "5.54"
+      "Price": "5.32"
+    },
+    {
+      "Name": "C3.AI INC-A",
+      "Ticker": "AI",
+      "Identifier": "BMGNBJ2",
+      "Weight": "0.18%",
+      "Market Value": "16,474,058.04",
+      "Shares Held": "3,403,731.00",
+      "Asset Category": "Equity",
+      "Price": "4.84"
     },
     {
       "Name": "BAIDU INC - SPON ADR",
       "Ticker": "BIDU",
       "Identifier": "B0FXT17",
       "Weight": "0.17%",
-      "Market Value": "16,379,880.97",
+      "Market Value": "15,341,446.63",
       "Shares Held": "258,317.00",
       "Asset Category": "Equity",
-      "Price": "63.41"
-    },
-    {
-      "Name": "C3.AI INC-A",
-      "Ticker": "AI",
-      "Identifier": "BMGNBJ2",
-      "Weight": "0.17%",
-      "Market Value": "16,303,871.49",
-      "Shares Held": "3,403,731.00",
-      "Asset Category": "Equity",
-      "Price": "4.79"
+      "Price": "59.39"
     }
   ]
 }

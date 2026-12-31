@@ -2,7 +2,7 @@
   "ticker": "SNSR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2583,
+  "totalRows": 2586,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2023-01-04",
+      "Close": "29.60",
+      "Adj Close": "28.96",
+      "Volume": "19000"
+    },
+    {
+      "Date": "2023-01-03",
+      "Close": "29.27",
+      "Adj Close": "28.64",
+      "Volume": "21400"
+    },
+    {
+      "Date": "2022-12-30",
+      "Close": "28.91",
+      "Adj Close": "28.29",
+      "Volume": "33900"
+    },
     {
       "Date": "2022-12-29",
       "Close": "28.97",
@@ -5991,24 +6009,6 @@
       "Close": "17.29",
       "Adj Close": "16.47",
       "Volume": "12600"
-    },
-    {
-      "Date": "2019-01-15",
-      "Close": "17.10",
-      "Adj Close": "16.29",
-      "Volume": "11800"
-    },
-    {
-      "Date": "2019-01-14",
-      "Close": "16.94",
-      "Adj Close": "16.14",
-      "Volume": "24800"
-    },
-    {
-      "Date": "2019-01-11",
-      "Close": "17.24",
-      "Adj Close": "16.42",
-      "Volume": "20400"
     }
   ]
 }

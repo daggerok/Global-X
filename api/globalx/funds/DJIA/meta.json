@@ -11,50 +11,50 @@
   "terGross": "0.60%",
   "terGrossValue": 0.6,
   "nav": {
-    "display": "$21.97",
-    "value": 21.97,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.08 (0.37%)",
+    "display": "$21.98",
+    "value": 21.98,
+    "asOfDate": "Dec 29 2026",
+    "dailyChangeText": "$0.03 (0.14%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 21.97,
+  "navValue": 21.98,
   "aum": {
-    "display": "$196.61 M",
-    "value": 196614730.4367,
-    "asOfDate": "Dec 24 2026",
+    "display": "$197.34M",
+    "value": 197340000,
+    "asOfDate": "Dec 29 2026",
     "source": "Global X fund page Fund Details \"Net Assets\""
   },
-  "aumValue": 197330000,
-  "asOfDate": "Dec 24 2026",
+  "aumValue": 197340000,
+  "asOfDate": "Dec 29 2026",
   "inceptionDate": "Feb 23 2022",
   "inceptionDateFundPage": "Feb 23 2022",
   "exchange": "NYSE Arca",
-  "closePrice": "$21.96",
-  "closePriceValue": 21.96,
+  "closePrice": "$21.98",
+  "closePriceValue": 21.98,
   "premiumDiscount": {
-    "display": "-0.07%",
-    "value": -0.067,
-    "derivedValue": -0.05,
+    "display": "0.02%",
+    "value": 0.018,
+    "derivedValue": 0,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
-  "premiumDiscountValue": -0.067,
-  "premiumDiscountDerivedValue": -0.05,
+  "premiumDiscountValue": 0.018,
+  "premiumDiscountDerivedValue": 0,
   "premiumDiscountKind": "official (fund page Daily Premium / Discount, latest day)",
   "bidAskSpread": {
     "display": "0.23%",
     "value": 0.23,
-    "asOfDate": "Dec 24 2026",
+    "asOfDate": "Dec 29 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread\")"
   },
   "bidAskSpreadValue": 0.23,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 197330000,
+  "totalNetAssets": 197340000,
   "sharesOutstanding": {
     "display": "8,980,000",
     "value": 8980000,
-    "asOfDate": "Dec 24 2026"
+    "asOfDate": "Dec 29 2026"
   },
-  "netAssetsAsOf": "Dec 24 2026",
+  "netAssetsAsOf": "Dec 29 2026",
   "secYieldAsOf": "Dec 23 2026",
   "distributions": {
     "frequency": "Monthly",
@@ -600,9 +600,9 @@
     ],
     "pageSize": 250,
     "totalRows": 33,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
-    "source": "https://assets.globalxetfs.com/funds/holdings/djia_full-holdings_20261224.csv",
+    "asOfDate": "Dec 29 2026",
+    "asOf": "2026-12-29",
+    "source": "https://assets.globalxetfs.com/funds/holdings/djia_full-holdings_20261229.csv",
     "sourceKind": "official Global X daily full-holdings CSV (assets.globalxetfs.com)"
   },
   "history": {
@@ -611,9 +611,9 @@
       "./history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1214,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
+    "totalRows": 1217,
+    "asOfDate": "Dec 30 2026",
+    "asOf": "2026-12-30",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/DJIA",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -623,7 +623,7 @@
     "site": "https://www.globalxetfs.com",
     "lineup": "https://www.globalxetfs.com/explore",
     "fundPage": "https://www.globalxetfs.com/funds/djia/",
-    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/djia_full-holdings_20261224.csv",
+    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/djia_full-holdings_20261229.csv",
     "holdingsSource": "official Global X daily full-holdings CSV (assets.globalxetfs.com)",
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/DJIA",
@@ -653,10 +653,10 @@
     "managementFeeValue": 0.6
   },
   "marketPrice": {
-    "display": "$21.96",
-    "value": 21.96,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.09 (0.41%)",
+    "display": "$21.98",
+    "value": 21.98,
+    "asOfDate": "Dec 29 2026",
+    "dailyChangeText": "$-0.02 (-0.09%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },
   "yields": {

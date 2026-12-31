@@ -2,7 +2,7 @@
   "ticker": "HYDR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1370,
+  "totalRows": 1373,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-30",
+      "Close": "29.82",
+      "Adj Close": "29.82",
+      "Volume": "17859"
+    },
+    {
+      "Date": "2026-12-29",
+      "Close": "32.34",
+      "Adj Close": "32.34",
+      "Volume": "13200"
+    },
+    {
+      "Date": "2026-12-28",
+      "Close": "32.47",
+      "Adj Close": "32.47",
+      "Volume": "6200"
+    },
     {
       "Date": "2026-12-24",
       "Close": "32.79",
@@ -5991,24 +6009,6 @@
       "Close": "55.10",
       "Adj Close": "52.29",
       "Volume": "2500"
-    },
-    {
-      "Date": "2023-01-04",
-      "Close": "56.85",
-      "Adj Close": "53.96",
-      "Volume": "5380"
-    },
-    {
-      "Date": "2023-01-03",
-      "Close": "55.75",
-      "Adj Close": "52.91",
-      "Volume": "3000"
-    },
-    {
-      "Date": "2022-12-30",
-      "Close": "54.40",
-      "Adj Close": "51.63",
-      "Volume": "4820"
     }
   ]
 }

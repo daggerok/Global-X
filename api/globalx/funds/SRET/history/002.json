@@ -2,7 +2,7 @@
   "ticker": "SRET",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2963,
+  "totalRows": 2966,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2023-01-04",
+      "Close": "22.24",
+      "Adj Close": "16.05",
+      "Volume": "228600"
+    },
+    {
+      "Date": "2023-01-03",
+      "Close": "21.89",
+      "Adj Close": "15.80",
+      "Volume": "49300"
+    },
+    {
+      "Date": "2022-12-30",
+      "Close": "21.69",
+      "Adj Close": "15.65",
+      "Volume": "42300"
+    },
     {
       "Date": "2022-12-29",
       "Close": "21.93",
@@ -5991,24 +6009,6 @@
       "Close": "43.95",
       "Adj Close": "23.31",
       "Volume": "25600"
-    },
-    {
-      "Date": "2019-01-15",
-      "Close": "43.44",
-      "Adj Close": "23.04",
-      "Volume": "20100"
-    },
-    {
-      "Date": "2019-01-14",
-      "Close": "43.38",
-      "Adj Close": "23.00",
-      "Volume": "17900"
-    },
-    {
-      "Date": "2019-01-11",
-      "Close": "43.50",
-      "Adj Close": "23.07",
-      "Volume": "33100"
     }
   ]
 }

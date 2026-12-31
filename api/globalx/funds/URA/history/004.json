@@ -2,7 +2,7 @@
   "ticker": "URA",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 4058,
+  "totalRows": 4061,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2015-01-26",
+      "Close": "20.40",
+      "Adj Close": "14.37",
+      "Volume": "86200"
+    },
+    {
+      "Date": "2015-01-23",
+      "Close": "20.22",
+      "Adj Close": "14.24",
+      "Volume": "83000"
+    },
+    {
+      "Date": "2015-01-22",
+      "Close": "20.52",
+      "Adj Close": "14.45",
+      "Volume": "54000"
+    },
     {
       "Date": "2015-01-21",
       "Close": "20.74",
@@ -5991,24 +6009,6 @@
       "Close": "132.12",
       "Adj Close": "87.08",
       "Volume": "104717"
-    },
-    {
-      "Date": "2011-02-02",
-      "Close": "133.68",
-      "Adj Close": "88.11",
-      "Volume": "133067"
-    },
-    {
-      "Date": "2011-02-01",
-      "Close": "131.58",
-      "Adj Close": "86.72",
-      "Volume": "94917"
-    },
-    {
-      "Date": "2011-01-31",
-      "Close": "125.22",
-      "Adj Close": "82.53",
-      "Volume": "69533"
     }
   ]
 }
