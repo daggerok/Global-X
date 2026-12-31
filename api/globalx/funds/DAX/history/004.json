@@ -2,7 +2,7 @@
   "ticker": "DAX",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3064,
+  "totalRows": 3065,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2015-01-27",
+      "Close": "26.67",
+      "Adj Close": "20.31",
+      "Volume": "11500"
+    },
     {
       "Date": "2015-01-26",
       "Close": "26.85",

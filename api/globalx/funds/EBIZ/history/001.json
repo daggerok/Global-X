@@ -2,7 +2,7 @@
   "ticker": "EBIZ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 2030,
+  "totalRows": 2031,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-31",
+      "Close": "27.59",
+      "Adj Close": "27.59",
+      "Volume": "1359"
+    },
     {
       "Date": "2026-12-30",
       "Close": "27.78",
@@ -6003,12 +6009,6 @@
       "Close": "17.56",
       "Adj Close": "17.30",
       "Volume": "10400"
-    },
-    {
-      "Date": "2023-01-05",
-      "Close": "17.29",
-      "Adj Close": "17.04",
-      "Volume": "20600"
     }
   ]
 }

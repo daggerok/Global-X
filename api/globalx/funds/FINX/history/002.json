@@ -2,7 +2,7 @@
   "ticker": "FINX",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 2589,
+  "totalRows": 2590,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2023-01-05",
+      "Close": "19.23",
+      "Adj Close": "18.90",
+      "Volume": "65200"
+    },
     {
       "Date": "2023-01-04",
       "Close": "19.70",
@@ -6003,12 +6009,6 @@
       "Close": "24.19",
       "Adj Close": "22.50",
       "Volume": "84900"
-    },
-    {
-      "Date": "2019-01-16",
-      "Close": "23.85",
-      "Adj Close": "22.18",
-      "Volume": "94200"
     }
   ]
 }

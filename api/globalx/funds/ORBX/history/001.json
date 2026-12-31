@@ -2,7 +2,7 @@
   "ticker": "ORBX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 180,
+  "totalRows": 181,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-31",
+      "Close": "34.35",
+      "Adj Close": "34.35",
+      "Volume": "20440"
+    },
     {
       "Date": "2026-12-30",
       "Close": "34.94",

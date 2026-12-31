@@ -2,7 +2,7 @@
   "ticker": "NORW",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4368,
+  "totalRows": 4369,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-31",
+      "Close": "34.42",
+      "Adj Close": "34.42",
+      "Volume": "23026"
+    },
     {
       "Date": "2026-12-30",
       "Close": "34.46",
@@ -6003,12 +6009,6 @@
       "Close": "25.30",
       "Adj Close": "20.46",
       "Volume": "24800"
-    },
-    {
-      "Date": "2023-01-05",
-      "Close": "24.60",
-      "Adj Close": "19.89",
-      "Volume": "20500"
     }
   ]
 }

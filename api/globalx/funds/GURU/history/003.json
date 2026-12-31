@@ -2,7 +2,7 @@
   "ticker": "GURU",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 3664,
+  "totalRows": 3665,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-16",
+      "Close": "29.57",
+      "Adj Close": "28.27",
+      "Volume": "2200"
+    },
     {
       "Date": "2019-01-15",
       "Close": "29.35",
@@ -6003,12 +6009,6 @@
       "Close": "24.88",
       "Adj Close": "23.37",
       "Volume": "452000"
-    },
-    {
-      "Date": "2015-01-27",
-      "Close": "25.36",
-      "Adj Close": "23.82",
-      "Volume": "142300"
     }
   ]
 }

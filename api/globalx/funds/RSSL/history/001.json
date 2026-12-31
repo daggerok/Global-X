@@ -2,7 +2,7 @@
   "ticker": "RSSL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 645,
+  "totalRows": 646,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-31",
+      "Close": "101.82",
+      "Adj Close": "101.82",
+      "Volume": "13127"
+    },
     {
       "Date": "2026-12-30",
       "Close": "102.54",

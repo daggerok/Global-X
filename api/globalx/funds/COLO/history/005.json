@@ -2,7 +2,7 @@
   "ticker": "COLO",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4501,
+  "totalRows": 4502,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2011-02-03",
+      "Close": "81.78",
+      "Adj Close": "45.30",
+      "Volume": "49600"
+    },
     {
       "Date": "2011-02-02",
       "Close": "82.96",

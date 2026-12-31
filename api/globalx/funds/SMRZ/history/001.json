@@ -2,7 +2,7 @@
   "ticker": "SMRZ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 53,
+  "totalRows": 54,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-31",
+      "Close": "15.94",
+      "Adj Close": "15.94",
+      "Volume": "6654"
+    },
     {
       "Date": "2026-12-30",
       "Close": "16.43",

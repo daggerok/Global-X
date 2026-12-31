@@ -2,7 +2,7 @@
   "ticker": "ARGT",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 3981,
+  "totalRows": 3982,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-16",
+      "Close": "26.22",
+      "Adj Close": "23.86",
+      "Volume": "27500"
+    },
     {
       "Date": "2019-01-15",
       "Close": "26.31",
@@ -6003,12 +6009,6 @@
       "Close": "18.36",
       "Adj Close": "16.20",
       "Volume": "35200"
-    },
-    {
-      "Date": "2015-01-27",
-      "Close": "18.85",
-      "Adj Close": "16.63",
-      "Volume": "39600"
     }
   ]
 }

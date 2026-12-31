@@ -2,7 +2,7 @@
   "ticker": "DJIA",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1217,
+  "totalRows": 1218,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2023-01-05",
+      "Close": "21.57",
+      "Adj Close": "14.93",
+      "Volume": "20500"
+    },
     {
       "Date": "2023-01-04",
       "Close": "21.67",

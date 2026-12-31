@@ -2,7 +2,7 @@
   "ticker": "SIL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 4201,
+  "totalRows": 4202,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2023-01-05",
+      "Close": "29.48",
+      "Adj Close": "28.24",
+      "Volume": "615500"
+    },
     {
       "Date": "2023-01-04",
       "Close": "29.81",
@@ -6003,12 +6009,6 @@
       "Close": "25.14",
       "Adj Close": "22.76",
       "Volume": "73100"
-    },
-    {
-      "Date": "2019-01-16",
-      "Close": "25.19",
-      "Adj Close": "22.80",
-      "Volume": "37100"
     }
   ]
 }
