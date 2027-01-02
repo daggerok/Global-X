@@ -2,7 +2,7 @@
   "ticker": "LIT",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 46,
+  "totalRows": 49,
   "headers": [
     "Name",
     "Ticker",
@@ -14,14 +14,54 @@
   ],
   "rows": [
     {
+      "Name": "CANADIAN DOLLAR",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.01%",
+      "Market Value": "51,763.46",
+      "Shares Held": "74,661.03",
+      "Asset Category": "Equity",
+      "Price": "0.6933129639384831"
+    },
+    {
       "Name": "CHINESE YUAN RENMINBI",
       "Ticker": "-",
       "Identifier": "",
       "Weight": "0.00%",
-      "Market Value": "10,517.76",
+      "Market Value": "10,539.21",
       "Shares Held": "70,282.31",
       "Asset Category": "Equity",
-      "Price": "0.1496501751294174"
+      "Price": "0.1499553728384852"
+    },
+    {
+      "Name": "CURRENCY CONTRACT - USD",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.00%",
+      "Market Value": "930.49",
+      "Shares Held": "-50,308,034.00",
+      "Asset Category": "Equity",
+      "Price": "-0.00001849585296853381"
+    },
+    {
+      "Name": "CURRENCY CONTRACT - USD",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.00%",
+      "Market Value": "760.04",
+      "Shares Held": "-41,092,244.00",
+      "Asset Category": "Equity",
+      "Price": "-0.00001849594779978431"
+    },
+    {
+      "Name": "CURRENCY CONTRACT - USD",
+      "Ticker": "-",
+      "Identifier": "",
+      "Weight": "0.00%",
+      "Market Value": "19.34",
+      "Shares Held": "-2,159,197.24",
+      "Asset Category": "Equity",
+      "Price": "-8.957032568270603e-6"
     },
     {
       "Name": "ESG MINERALS LTD",
@@ -48,18 +88,18 @@
       "Ticker": "-",
       "Identifier": "",
       "Weight": "0.00%",
-      "Market Value": "-279.18",
+      "Market Value": "-275.65",
       "Shares Held": "-260.83",
       "Asset Category": "Equity",
-      "Price": "1.070352336771077"
+      "Price": "1.056818617490319"
     },
     {
       "Name": "OTHER PAYABLE & RECEIVABLES",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "-0.00%",
-      "Market Value": "-29,474.51",
-      "Shares Held": "-29,474.51",
+      "Weight": "-0.51%",
+      "Market Value": "-4,958,849.56",
+      "Shares Held": "-4,958,849.56",
       "Asset Category": "Cash",
       "Price": "1.0"
     },
@@ -67,411 +107,401 @@
       "Name": "CASH",
       "Ticker": "-",
       "Identifier": "",
-      "Weight": "-0.07%",
-      "Market Value": "-666,604.66",
-      "Shares Held": "-666,604.66",
+      "Weight": "0.46%",
+      "Market Value": "4,507,573.48",
+      "Shares Held": "4,507,573.48",
       "Asset Category": "Cash",
       "Price": "1.0"
-    },
-    {
-      "Name": "RIO TINTO PLC-SPON ADR",
-      "Ticker": "RIO",
-      "Identifier": "2740434",
-      "Weight": "20.16%",
-      "Market Value": "194,875,553.50",
-      "Shares Held": "2,489,150.00",
-      "Asset Category": "Equity",
-      "Price": "78.29"
-    },
-    {
-      "Name": "ALBEMARLE CORP",
-      "Ticker": "ALB",
-      "Identifier": "2046853",
-      "Weight": "5.22%",
-      "Market Value": "50,485,191.48",
-      "Shares Held": "610,388.00",
-      "Asset Category": "Equity",
-      "Price": "82.71"
-    },
-    {
-      "Name": "TESLA INC",
-      "Ticker": "TSLA",
-      "Identifier": "B616C79",
-      "Weight": "5.15%",
-      "Market Value": "49,807,826.40",
-      "Shares Held": "126,570.00",
-      "Asset Category": "Equity",
-      "Price": "393.52"
-    },
-    {
-      "Name": "TDK CORP",
-      "Ticker": "6762 JP",
-      "Identifier": "6869302",
-      "Weight": "4.10%",
-      "Market Value": "39,633,867.02",
-      "Shares Held": "2,411,451.00",
-      "Asset Category": "Equity",
-      "Price": "16.43569246068031"
-    },
-    {
-      "Name": "NAURA TECHNOLOGY GROUP CO-A",
-      "Ticker": "002371 C2",
-      "Identifier": "BD5LYF1",
-      "Weight": "4.02%",
-      "Market Value": "38,815,957.20",
-      "Shares Held": "505,610.00",
-      "Asset Category": "Equity",
-      "Price": "76.77054884199285"
-    },
-    {
-      "Name": "EVE ENERGY CO LTD-A",
-      "Ticker": "300014 C2",
-      "Identifier": "BD5C7G6",
-      "Weight": "4.00%",
-      "Market Value": "38,687,632.24",
-      "Shares Held": "6,384,797.00",
-      "Asset Category": "Equity",
-      "Price": "6.059336301530026"
-    },
-    {
-      "Name": "ZHEJIANG HUAYOU COBALT CO -A",
-      "Ticker": "603799 C1",
-      "Identifier": "BFF5BV2",
-      "Weight": "3.93%",
-      "Market Value": "38,023,325.61",
-      "Shares Held": "7,725,186.00",
-      "Asset Category": "Equity",
-      "Price": "4.921994837405856"
-    },
-    {
-      "Name": "LG ENERGY SOLUTION",
-      "Ticker": "373220 KS",
-      "Identifier": "BNSP8W5",
-      "Weight": "3.90%",
-      "Market Value": "37,641,696.81",
-      "Shares Held": "148,504.00",
-      "Asset Category": "Equity",
-      "Price": "253.4726122528686"
-    },
-    {
-      "Name": "QUIMICA Y MINERA CHIL-SP ADR",
-      "Ticker": "SQM",
-      "Identifier": "2771122",
-      "Weight": "3.74%",
-      "Market Value": "36,180,523.20",
-      "Shares Held": "739,888.00",
-      "Asset Category": "Equity",
-      "Price": "48.90000000000001"
-    },
-    {
-      "Name": "SAMSUNG SDI CO LTD",
-      "Ticker": "006400 KS",
-      "Identifier": "6771645",
-      "Weight": "3.74%",
-      "Market Value": "36,144,709.65",
-      "Shares Held": "112,911.00",
-      "Asset Category": "Equity",
-      "Price": "320.1168145707681"
-    },
-    {
-      "Name": "BYD CO LTD-H",
-      "Ticker": "1211 HK",
-      "Identifier": "6536651",
-      "Weight": "3.60%",
-      "Market Value": "34,821,868.73",
-      "Shares Held": "4,784,421.00",
-      "Asset Category": "Equity",
-      "Price": "7.278178222610426"
-    },
-    {
-      "Name": "CONTEMPORARY AMPEREX TECHN-A",
-      "Ticker": "300750 C2",
-      "Identifier": "BHQPSY7",
-      "Weight": "3.47%",
-      "Market Value": "33,566,317.13",
-      "Shares Held": "1,086,665.00",
-      "Asset Category": "Equity",
-      "Price": "30.88929626885931"
-    },
-    {
-      "Name": "PANASONIC HOLDINGS CORPORATION",
-      "Ticker": "6752 JP",
-      "Identifier": "6572707",
-      "Weight": "3.37%",
-      "Market Value": "32,527,744.02",
-      "Shares Held": "1,791,985.00",
-      "Asset Category": "Equity",
-      "Price": "18.1517948085503"
-    },
-    {
-      "Name": "PLS GROUP LTD",
-      "Ticker": "PLS AU",
-      "Identifier": "B2368L5",
-      "Weight": "2.92%",
-      "Market Value": "28,168,475.48",
-      "Shares Held": "15,215,936.00",
-      "Asset Category": "Equity",
-      "Price": "1.851248288636335"
-    },
-    {
-      "Name": "GANFENG LITHIUM GROUP CO L-A",
-      "Ticker": "002460 C2",
-      "Identifier": "BD5CB19",
-      "Weight": "2.74%",
-      "Market Value": "26,463,999.57",
-      "Shares Held": "5,337,732.00",
-      "Asset Category": "Equity",
-      "Price": "4.957910882374762"
-    },
-    {
-      "Name": "MINERAL RESOURCES LTD",
-      "Ticker": "MIN AU",
-      "Identifier": "B17ZL56",
-      "Weight": "2.69%",
-      "Market Value": "26,001,932.74",
-      "Shares Held": "897,807.00",
-      "Asset Category": "Equity",
-      "Price": "28.96160615811639"
-    },
-    {
-      "Name": "ENERSYS",
-      "Ticker": "ENS",
-      "Identifier": "B020GQ5",
-      "Weight": "2.53%",
-      "Market Value": "24,493,359.36",
-      "Shares Held": "184,216.00",
-      "Asset Category": "Equity",
-      "Price": "132.96"
-    },
-    {
-      "Name": "WUXI LEAD INTELLIGENT EQUI-A",
-      "Ticker": "300450 C2",
-      "Identifier": "BD6QWJ5",
-      "Weight": "2.52%",
-      "Market Value": "24,402,948.51",
-      "Shares Held": "5,459,210.00",
-      "Asset Category": "Equity",
-      "Price": "4.470051254668716"
-    },
-    {
-      "Name": "TIANQI LITHIUM CORP-A",
-      "Ticker": "002466 C2",
-      "Identifier": "BD5CKH8",
-      "Weight": "2.48%",
-      "Market Value": "23,947,950.60",
-      "Shares Held": "5,014,923.00",
-      "Asset Category": "Equity",
-      "Price": "4.775337647257994"
-    },
-    {
-      "Name": "GUANGZHOU TINCI MATERIALS -A",
-      "Ticker": "002709 C2",
-      "Identifier": "BD5LR63",
-      "Weight": "2.40%",
-      "Market Value": "23,193,626.48",
-      "Shares Held": "6,487,468.00",
-      "Asset Category": "Equity",
-      "Price": "3.575143103596041"
-    },
-    {
-      "Name": "ECOPRO BM CO LTD",
-      "Ticker": "247540 KS",
-      "Identifier": "BJ321P7",
-      "Weight": "2.20%",
-      "Market Value": "21,242,267.48",
-      "Shares Held": "300,827.00",
-      "Asset Category": "Equity",
-      "Price": "70.6129020333946"
-    },
-    {
-      "Name": "YUNNAN ENERGY NEW MATERIAL-A",
-      "Ticker": "002812 C2",
-      "Identifier": "BFCCR30",
-      "Weight": "1.75%",
-      "Market Value": "16,915,783.45",
-      "Shares Held": "2,702,259.00",
-      "Asset Category": "Equity",
-      "Price": "6.259867558957153"
-    },
-    {
-      "Name": "SUNWODA ELECTRONIC CO LTD-A",
-      "Ticker": "300207 C2",
-      "Identifier": "BD5CCV6",
-      "Weight": "1.62%",
-      "Market Value": "15,700,479.87",
-      "Shares Held": "6,821,491.00",
-      "Asset Category": "Equity",
-      "Price": "2.301619964022528"
-    },
-    {
-      "Name": "SINOMINE RESOURCE GROUP CO-A",
-      "Ticker": "002738 C2",
-      "Identifier": "BNR4M32",
-      "Weight": "1.57%",
-      "Market Value": "15,219,750.69",
-      "Shares Held": "3,120,656.00",
-      "Asset Category": "Equity",
-      "Price": "4.877099779661712"
-    },
-    {
-      "Name": "SHANGHAI PUTAILAI NEW ENERGY",
-      "Ticker": "603659 C1",
-      "Identifier": "BF2DZJ5",
-      "Weight": "1.37%",
-      "Market Value": "13,242,728.32",
-      "Shares Held": "4,864,828.00",
-      "Asset Category": "Equity",
-      "Price": "2.722137004638191"
-    },
-    {
-      "Name": "IGO LTD",
-      "Ticker": "IGO AU",
-      "Identifier": "6439567",
-      "Weight": "1.22%",
-      "Market Value": "11,820,378.59",
-      "Shares Held": "3,487,239.00",
-      "Asset Category": "Equity",
-      "Price": "3.3896095421048"
-    },
-    {
-      "Name": "L&F CO LTD",
-      "Ticker": "066970 KS",
-      "Identifier": "6578608",
-      "Weight": "0.81%",
-      "Market Value": "7,822,104.23",
-      "Shares Held": "157,557.00",
-      "Asset Category": "Equity",
-      "Price": "49.64618664991083"
-    },
-    {
-      "Name": "PMET RESOURCES INC",
-      "Ticker": "PMET CN",
-      "Identifier": "BRJJYV5",
-      "Weight": "0.15%",
-      "Market Value": "1,489,193.73",
-      "Shares Held": "941,177.00",
-      "Asset Category": "Equity",
-      "Price": "1.58226744809956"
-    },
-    {
-      "Name": "STANDARD LITHIUM LTD",
-      "Ticker": "SLI CN",
-      "Identifier": "BDSFRL7",
-      "Weight": "0.13%",
-      "Market Value": "1,262,755.45",
-      "Shares Held": "1,168,782.00",
-      "Asset Category": "Equity",
-      "Price": "1.080402889503774"
-    },
-    {
-      "Name": "SIGMA LITHIUM CORP",
-      "Ticker": "SGML",
-      "Identifier": "BNM4ZD8",
-      "Weight": "0.13%",
-      "Market Value": "1,221,722.22",
-      "Shares Held": "303,911.00",
-      "Asset Category": "Equity",
-      "Price": "4.02"
-    },
-    {
-      "Name": "KOREAN WON",
-      "Ticker": "-",
-      "Identifier": "",
-      "Weight": "0.08%",
-      "Market Value": "786,664.42",
-      "Shares Held": "1,050,550,996.00",
-      "Asset Category": "Equity",
-      "Price": "0.0007488112647508261"
-    },
-    {
-      "Name": "IONEER LTD",
-      "Ticker": "INR AU",
-      "Identifier": "BGYBHZ4",
-      "Weight": "0.07%",
-      "Market Value": "648,387.36",
-      "Shares Held": "14,009,733.00",
-      "Asset Category": "Equity",
-      "Price": "0.04628120750052838"
     },
     {
       "Name": "AMG CRITICAL MATERIALS N.V.",
       "Ticker": "AMG NA",
       "Identifier": "B1Z95S1",
-      "Weight": "0.47%",
-      "Market Value": "4,508,666.66",
-      "Shares Held": "179,400.00",
+      "Weight": "0.45%",
+      "Market Value": "4,353,596.89",
+      "Shares Held": "178,029.00",
       "Asset Category": "Equity",
-      "Price": "25.13192118171683"
+      "Price": "24.45442534643232"
     },
     {
       "Name": "LIONTOWN LTD",
       "Ticker": "LTR AU",
       "Identifier": "B1J89V5",
-      "Weight": "0.44%",
-      "Market Value": "4,282,704.66",
-      "Shares Held": "10,596,931.00",
+      "Weight": "0.42%",
+      "Market Value": "4,130,297.01",
+      "Shares Held": "10,515,941.00",
       "Asset Category": "Equity",
-      "Price": "0.4041457531430562"
+      "Price": "0.3927653274205323"
     },
     {
       "Name": "CORE LITHIUM LTD",
       "Ticker": "CXO AU",
       "Identifier": "B4XFS83",
-      "Weight": "0.28%",
-      "Market Value": "2,684,258.74",
-      "Shares Held": "15,838,159.00",
+      "Weight": "0.27%",
+      "Market Value": "2,601,900.40",
+      "Shares Held": "15,717,111.00",
       "Asset Category": "Equity",
-      "Price": "0.1694804768660297"
+      "Price": "0.165545716385155"
     },
     {
       "Name": "LITHIUM ARGENTINA AG",
       "Ticker": "LAR CN",
       "Identifier": "BS891B2",
-      "Weight": "0.24%",
-      "Market Value": "2,372,372.19",
-      "Shares Held": "637,364.00",
+      "Weight": "0.23%",
+      "Market Value": "2,258,355.43",
+      "Shares Held": "632,493.00",
       "Asset Category": "Equity",
-      "Price": "3.722162202446326"
+      "Price": "3.570561935072799"
     },
     {
       "Name": "LITHIUM AMERICAS CORP",
       "Ticker": "LAC CN",
       "Identifier": "BRBS357",
-      "Weight": "0.23%",
-      "Market Value": "2,215,216.10",
-      "Shares Held": "1,795,514.00",
+      "Weight": "0.22%",
+      "Market Value": "2,161,844.21",
+      "Shares Held": "1,781,792.00",
       "Asset Category": "Equity",
-      "Price": "1.233750391252867"
+      "Price": "1.213297741823961"
     },
     {
       "Name": "ELEVRA LITHIUM LTD",
       "Ticker": "ELV AU",
       "Identifier": "BVBM1M0",
       "Weight": "0.21%",
-      "Market Value": "2,066,478.26",
-      "Shares Held": "918,894.00",
+      "Market Value": "2,071,952.01",
+      "Shares Held": "911,872.00",
       "Asset Category": "Equity",
-      "Price": "2.248875561272573"
-    },
-    {
-      "Name": "ERAMET",
-      "Ticker": "ERA FP",
-      "Identifier": "4017017",
-      "Weight": "0.20%",
-      "Market Value": "1,893,376.11",
-      "Shares Held": "100,450.00",
-      "Asset Category": "Equity",
-      "Price": "18.84894086610254"
+      "Price": "2.272196108664374"
     },
     {
       "Name": "VULCAN ENERGY RESOURCES LTD",
       "Ticker": "VUL AU",
       "Identifier": "BKYBH63",
-      "Weight": "0.19%",
-      "Market Value": "1,863,609.57",
-      "Shares Held": "1,880,897.00",
+      "Weight": "0.21%",
+      "Market Value": "2,059,964.81",
+      "Shares Held": "1,866,522.00",
       "Asset Category": "Equity",
-      "Price": "0.9908089438177636"
+      "Price": "1.103638108739142"
+    },
+    {
+      "Name": "ERAMET",
+      "Ticker": "ERA FP",
+      "Identifier": "4017017",
+      "Weight": "0.19%",
+      "Market Value": "1,850,917.10",
+      "Shares Held": "99,683.00",
+      "Asset Category": "Equity",
+      "Price": "18.56803166036335"
+    },
+    {
+      "Name": "PMET RESOURCES INC",
+      "Ticker": "PMET CN",
+      "Identifier": "BRJJYV5",
+      "Weight": "0.15%",
+      "Market Value": "1,444,021.44",
+      "Shares Held": "933,984.00",
+      "Asset Category": "Equity",
+      "Price": "1.546087984376606"
+    },
+    {
+      "Name": "STANDARD LITHIUM LTD",
+      "Ticker": "SLI CN",
+      "Identifier": "BDSFRL7",
+      "Weight": "0.13%",
+      "Market Value": "1,262,498.35",
+      "Shares Held": "1,159,850.00",
+      "Asset Category": "Equity",
+      "Price": "1.088501401043238"
+    },
+    {
+      "Name": "SIGMA LITHIUM CORP",
+      "Ticker": "SGML",
+      "Identifier": "BNM4ZD8",
+      "Weight": "0.12%",
+      "Market Value": "1,209,371.89",
+      "Shares Held": "301,589.00",
+      "Asset Category": "Equity",
+      "Price": "4.01"
+    },
+    {
+      "Name": "IONEER LTD",
+      "Ticker": "INR AU",
+      "Identifier": "BGYBHZ4",
+      "Weight": "0.06%",
+      "Market Value": "620,624.19",
+      "Shares Held": "13,656,924.00",
+      "Asset Category": "Equity",
+      "Price": "0.04544392207205663"
+    },
+    {
+      "Name": "RIO TINTO PLC-SPON ADR",
+      "Ticker": "RIO",
+      "Identifier": "2740434",
+      "Weight": "19.66%",
+      "Market Value": "191,953,491.46",
+      "Shares Held": "2,470,126.00",
+      "Asset Category": "Equity",
+      "Price": "77.71000000000001"
+    },
+    {
+      "Name": "ALBEMARLE CORP",
+      "Ticker": "ALB",
+      "Identifier": "2046853",
+      "Weight": "5.03%",
+      "Market Value": "49,136,249.76",
+      "Shares Held": "605,723.00",
+      "Asset Category": "Equity",
+      "Price": "81.11999999999999"
+    },
+    {
+      "Name": "TESLA INC",
+      "Ticker": "TSLA",
+      "Identifier": "B616C79",
+      "Weight": "5.02%",
+      "Market Value": "48,983,913.97",
+      "Shares Held": "125,603.00",
+      "Asset Category": "Equity",
+      "Price": "389.99"
+    },
+    {
+      "Name": "LG ENERGY SOLUTION",
+      "Ticker": "373220 KS",
+      "Identifier": "BNSP8W5",
+      "Weight": "4.17%",
+      "Market Value": "40,728,031.93",
+      "Shares Held": "147,370.00",
+      "Asset Category": "Equity",
+      "Price": "276.3658270339961"
+    },
+    {
+      "Name": "TDK CORP",
+      "Ticker": "6762 JP",
+      "Identifier": "6869302",
+      "Weight": "4.12%",
+      "Market Value": "40,208,783.58",
+      "Shares Held": "2,393,051.00",
+      "Asset Category": "Equity",
+      "Price": "16.80230951199954"
+    },
+    {
+      "Name": "SAMSUNG SDI CO LTD",
+      "Ticker": "006400 KS",
+      "Identifier": "6771645",
+      "Weight": "4.09%",
+      "Market Value": "39,952,710.19",
+      "Shares Held": "112,049.00",
+      "Asset Category": "Equity",
+      "Price": "356.5646296709475"
+    },
+    {
+      "Name": "EVE ENERGY CO LTD-A",
+      "Ticker": "300014 C2",
+      "Identifier": "BD5C7G6",
+      "Weight": "4.03%",
+      "Market Value": "39,373,465.35",
+      "Shares Held": "6,336,097.00",
+      "Asset Category": "Equity",
+      "Price": "6.214151290613133"
+    },
+    {
+      "Name": "NAURA TECHNOLOGY GROUP CO-A",
+      "Ticker": "002371 C2",
+      "Identifier": "BD5LYF1",
+      "Weight": "4.00%",
+      "Market Value": "39,024,190.20",
+      "Shares Held": "501,810.00",
+      "Asset Category": "Equity",
+      "Price": "77.76686435104921"
+    },
+    {
+      "Name": "ZHEJIANG HUAYOU COBALT CO -A",
+      "Ticker": "603799 C1",
+      "Identifier": "BFF5BV2",
+      "Weight": "3.81%",
+      "Market Value": "37,189,103.81",
+      "Shares Held": "7,666,186.00",
+      "Asset Category": "Equity",
+      "Price": "4.851056811040066"
+    },
+    {
+      "Name": "BYD CO LTD-H",
+      "Ticker": "1211 HK",
+      "Identifier": "6536651",
+      "Weight": "3.71%",
+      "Market Value": "36,264,468.52",
+      "Shares Held": "4,747,921.00",
+      "Asset Category": "Equity",
+      "Price": "7.63796796955973"
+    },
+    {
+      "Name": "QUIMICA Y MINERA CHIL-SP ADR",
+      "Ticker": "SQM",
+      "Identifier": "2771122",
+      "Weight": "3.57%",
+      "Market Value": "34,883,457.34",
+      "Shares Held": "734,234.00",
+      "Asset Category": "Equity",
+      "Price": "47.51000000000001"
+    },
+    {
+      "Name": "CONTEMPORARY AMPEREX TECHN-A",
+      "Ticker": "300750 C2",
+      "Identifier": "BHQPSY7",
+      "Weight": "3.56%",
+      "Market Value": "34,729,735.56",
+      "Shares Held": "1,078,365.00",
+      "Asset Category": "Equity",
+      "Price": "32.20591873808961"
+    },
+    {
+      "Name": "PANASONIC HOLDINGS CORPORATION",
+      "Ticker": "6752 JP",
+      "Identifier": "6572707",
+      "Weight": "3.38%",
+      "Market Value": "33,021,454.22",
+      "Shares Held": "1,778,385.00",
+      "Asset Category": "Equity",
+      "Price": "18.5682257891289"
+    },
+    {
+      "Name": "PLS GROUP LTD",
+      "Ticker": "PLS AU",
+      "Identifier": "B2368L5",
+      "Weight": "2.86%",
+      "Market Value": "27,937,613.64",
+      "Shares Held": "15,099,643.00",
+      "Asset Category": "Equity",
+      "Price": "1.85021683227875"
+    },
+    {
+      "Name": "GANFENG LITHIUM GROUP CO L-A",
+      "Ticker": "002460 C2",
+      "Identifier": "BD5CB19",
+      "Weight": "2.73%",
+      "Market Value": "26,601,726.24",
+      "Shares Held": "5,297,032.00",
+      "Asset Category": "Equity",
+      "Price": "5.022005953522652"
+    },
+    {
+      "Name": "ECOPRO BM CO LTD",
+      "Ticker": "247540 KS",
+      "Identifier": "BJ321P7",
+      "Weight": "2.64%",
+      "Market Value": "25,807,458.41",
+      "Shares Held": "298,528.00",
+      "Asset Category": "Equity",
+      "Price": "86.44903797968699"
+    },
+    {
+      "Name": "MINERAL RESOURCES LTD",
+      "Ticker": "MIN AU",
+      "Identifier": "B17ZL56",
+      "Weight": "2.63%",
+      "Market Value": "25,692,579.22",
+      "Shares Held": "890,946.00",
+      "Asset Category": "Equity",
+      "Price": "28.83741463567938"
+    },
+    {
+      "Name": "WUXI LEAD INTELLIGENT EQUI-A",
+      "Ticker": "300450 C2",
+      "Identifier": "BD6QWJ5",
+      "Weight": "2.52%",
+      "Market Value": "24,615,259.91",
+      "Shares Held": "5,417,510.00",
+      "Asset Category": "Equity",
+      "Price": "4.543648264608649"
+    },
+    {
+      "Name": "GUANGZHOU TINCI MATERIALS -A",
+      "Ticker": "002709 C2",
+      "Identifier": "BD5LR63",
+      "Weight": "2.51%",
+      "Market Value": "24,463,438.50",
+      "Shares Held": "6,437,968.00",
+      "Asset Category": "Equity",
+      "Price": "3.799869539581433"
+    },
+    {
+      "Name": "TIANQI LITHIUM CORP-A",
+      "Ticker": "002466 C2",
+      "Identifier": "BD5CKH8",
+      "Weight": "2.44%",
+      "Market Value": "23,820,984.18",
+      "Shares Held": "4,976,623.00",
+      "Asset Category": "Equity",
+      "Price": "4.78657599339954"
+    },
+    {
+      "Name": "ENERSYS",
+      "Ticker": "ENS",
+      "Identifier": "B020GQ5",
+      "Weight": "2.33%",
+      "Market Value": "22,693,909.26",
+      "Shares Held": "182,809.00",
+      "Asset Category": "Equity",
+      "Price": "124.14"
+    },
+    {
+      "Name": "YUNNAN ENERGY NEW MATERIAL-A",
+      "Ticker": "002812 C2",
+      "Identifier": "BFCCR30",
+      "Weight": "1.79%",
+      "Market Value": "17,444,365.41",
+      "Shares Held": "2,681,659.00",
+      "Asset Category": "Equity",
+      "Price": "6.50506474163941"
+    },
+    {
+      "Name": "SINOMINE RESOURCE GROUP CO-A",
+      "Ticker": "002738 C2",
+      "Identifier": "BNR4M32",
+      "Weight": "1.64%",
+      "Market Value": "16,021,463.41",
+      "Shares Held": "3,096,856.00",
+      "Asset Category": "Equity",
+      "Price": "5.17346089388722"
+    },
+    {
+      "Name": "SUNWODA ELECTRONIC CO LTD-A",
+      "Ticker": "300207 C2",
+      "Identifier": "BD5CCV6",
+      "Weight": "1.62%",
+      "Market Value": "15,795,059.56",
+      "Shares Held": "6,769,391.00",
+      "Asset Category": "Equity",
+      "Price": "2.333305840953788"
+    },
+    {
+      "Name": "SHANGHAI PUTAILAI NEW ENERGY",
+      "Ticker": "603659 C1",
+      "Identifier": "BF2DZJ5",
+      "Weight": "1.39%",
+      "Market Value": "13,610,143.94",
+      "Shares Held": "4,827,728.00",
+      "Asset Category": "Equity",
+      "Price": "2.819161299062416"
+    },
+    {
+      "Name": "IGO LTD",
+      "Ticker": "IGO AU",
+      "Identifier": "6439567",
+      "Weight": "1.20%",
+      "Market Value": "11,749,766.29",
+      "Shares Held": "3,460,587.00",
+      "Asset Category": "Equity",
+      "Price": "3.395310185815296"
+    },
+    {
+      "Name": "L&F CO LTD",
+      "Ticker": "066970 KS",
+      "Identifier": "6578608",
+      "Weight": "0.91%",
+      "Market Value": "8,854,057.46",
+      "Shares Held": "156,353.00",
+      "Asset Category": "Equity",
+      "Price": "56.62863814573434"
     }
   ]
 }

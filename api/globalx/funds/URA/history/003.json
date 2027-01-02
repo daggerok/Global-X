@@ -2,7 +2,7 @@
   "ticker": "URA",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 4058,
+  "totalRows": 4062,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,30 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-16",
+      "Close": "12.43",
+      "Adj Close": "9.83",
+      "Volume": "158800"
+    },
+    {
+      "Date": "2019-01-15",
+      "Close": "12.33",
+      "Adj Close": "9.75",
+      "Volume": "160900"
+    },
+    {
+      "Date": "2019-01-14",
+      "Close": "12.30",
+      "Adj Close": "9.73",
+      "Volume": "103800"
+    },
+    {
+      "Date": "2019-01-11",
+      "Close": "12.28",
+      "Adj Close": "9.71",
+      "Volume": "93600"
+    },
     {
       "Date": "2019-01-10",
       "Close": "12.46",
@@ -5985,30 +6009,6 @@
       "Close": "20.40",
       "Adj Close": "14.37",
       "Volume": "42750"
-    },
-    {
-      "Date": "2015-01-27",
-      "Close": "20.92",
-      "Adj Close": "14.73",
-      "Volume": "105500"
-    },
-    {
-      "Date": "2015-01-26",
-      "Close": "20.40",
-      "Adj Close": "14.37",
-      "Volume": "86200"
-    },
-    {
-      "Date": "2015-01-23",
-      "Close": "20.22",
-      "Adj Close": "14.24",
-      "Volume": "83000"
-    },
-    {
-      "Date": "2015-01-22",
-      "Close": "20.52",
-      "Adj Close": "14.45",
-      "Volume": "54000"
     }
   ]
 }

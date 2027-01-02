@@ -11,50 +11,50 @@
   "terGross": "0.65%",
   "terGrossValue": 0.65,
   "nav": {
-    "display": "$31.69",
-    "value": 31.69,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.24 (0.76%)",
+    "display": "$31.48",
+    "value": 31.48,
+    "asOfDate": "Dec 31 2026",
+    "dailyChangeText": "$-0.19 (-0.60%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 31.69,
+  "navValue": 31.48,
   "aum": {
-    "display": "$22.85 M",
-    "value": 22849639.6111076,
-    "asOfDate": "Dec 24 2026",
+    "display": "$22.87M",
+    "value": 22870000,
+    "asOfDate": "Dec 31 2026",
     "source": "Global X fund page Fund Details \"Net Assets\""
   },
-  "aumValue": 23020000,
-  "asOfDate": "Dec 24 2026",
+  "aumValue": 22870000,
+  "asOfDate": "Dec 31 2026",
   "inceptionDate": "May 27 2015",
   "inceptionDateFundPage": "May 27 2015",
   "exchange": "Nasdaq",
-  "closePrice": "$31.80",
-  "closePriceValue": 31.8,
+  "closePrice": "$31.26",
+  "closePriceValue": 31.26,
   "premiumDiscount": {
-    "display": "0.35%",
-    "value": 0.349,
-    "derivedValue": 0.35,
+    "display": "-0.71%",
+    "value": -0.71,
+    "derivedValue": -0.7,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
-  "premiumDiscountValue": 0.349,
-  "premiumDiscountDerivedValue": 0.35,
+  "premiumDiscountValue": -0.71,
+  "premiumDiscountDerivedValue": -0.7,
   "premiumDiscountKind": "official (fund page Daily Premium / Discount, latest day)",
   "bidAskSpread": {
-    "display": "0.71%",
-    "value": 0.71,
-    "asOfDate": "Dec 24 2026",
+    "display": "0.70%",
+    "value": 0.7,
+    "asOfDate": "Dec 31 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread\")"
   },
-  "bidAskSpreadValue": 0.71,
+  "bidAskSpreadValue": 0.7,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 23020000,
+  "totalNetAssets": 22870000,
   "sharesOutstanding": {
     "display": "726,549",
     "value": 726549,
-    "asOfDate": "Dec 24 2026"
+    "asOfDate": "Dec 31 2026"
   },
-  "netAssetsAsOf": "Dec 24 2026",
+  "netAssetsAsOf": "Dec 31 2026",
   "secYieldAsOf": "Dec 23 2026",
   "distributions": {
     "frequency": "Semi-Annually",
@@ -459,10 +459,10 @@
       "./holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 42,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
-    "source": "https://assets.globalxetfs.com/funds/holdings/rnrg_full-holdings_20261224.csv",
+    "totalRows": 52,
+    "asOfDate": "Dec 31 2026",
+    "asOf": "2026-12-31",
+    "source": "https://assets.globalxetfs.com/funds/holdings/rnrg_full-holdings_20261231.csv",
     "sourceKind": "official Global X daily full-holdings CSV (assets.globalxetfs.com)"
   },
   "history": {
@@ -472,9 +472,9 @@
       "./history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2913,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
+    "totalRows": 2917,
+    "asOfDate": "Dec 31 2026",
+    "asOf": "2026-12-31",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/RNRG",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -484,7 +484,7 @@
     "site": "https://www.globalxetfs.com",
     "lineup": "https://www.globalxetfs.com/explore",
     "fundPage": "https://www.globalxetfs.com/funds/rnrg/",
-    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/rnrg_full-holdings_20261224.csv",
+    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/rnrg_full-holdings_20261231.csv",
     "holdingsSource": "official Global X daily full-holdings CSV (assets.globalxetfs.com)",
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/RNRG",
@@ -514,10 +514,10 @@
     "managementFeeValue": 0.65
   },
   "marketPrice": {
-    "display": "$31.80",
-    "value": 31.8001,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.34 (1.08%)",
+    "display": "$31.26",
+    "value": 31.26,
+    "asOfDate": "Dec 31 2026",
+    "dailyChangeText": "$-0.21 (-0.67%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },
   "yields": {

@@ -11,50 +11,50 @@
   "terGross": "0.75%",
   "terGrossValue": 0.75,
   "nav": {
-    "display": "$67.24",
-    "value": 67.24,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.38 (0.57%)",
+    "display": "$64.84",
+    "value": 64.84,
+    "asOfDate": "Dec 31 2026",
+    "dailyChangeText": "$-0.79 (-1.20%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 67.24,
+  "navValue": 64.84,
   "aum": {
-    "display": "$58.17 M",
-    "value": 58171924.8398067,
-    "asOfDate": "Dec 24 2026",
+    "display": "$56.41M",
+    "value": 56410000,
+    "asOfDate": "Dec 31 2026",
     "source": "Global X fund page Fund Details \"Net Assets\""
   },
-  "aumValue": 58500000,
-  "asOfDate": "Dec 24 2026",
+  "aumValue": 56410000,
+  "asOfDate": "Dec 31 2026",
   "inceptionDate": "Jun 04 2012",
   "inceptionDateFundPage": "Jun 04 2012",
   "exchange": "NYSE Arca",
-  "closePrice": "$67.22",
-  "closePriceValue": 67.23,
+  "closePrice": "$64.81",
+  "closePriceValue": 64.81,
   "premiumDiscount": {
-    "display": "-0.03%",
-    "value": -0.029,
-    "derivedValue": -0.01,
+    "display": "-0.04%",
+    "value": -0.045,
+    "derivedValue": -0.05,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
-  "premiumDiscountValue": -0.029,
-  "premiumDiscountDerivedValue": -0.01,
+  "premiumDiscountValue": -0.045,
+  "premiumDiscountDerivedValue": -0.05,
   "premiumDiscountKind": "official (fund page Daily Premium / Discount, latest day)",
   "bidAskSpread": {
-    "display": "0.36%",
-    "value": 0.36,
-    "asOfDate": "Dec 24 2026",
+    "display": "0.35%",
+    "value": 0.35,
+    "asOfDate": "Dec 31 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread\")"
   },
-  "bidAskSpreadValue": 0.36,
+  "bidAskSpreadValue": 0.35,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 58500000,
+  "totalNetAssets": 56410000,
   "sharesOutstanding": {
     "display": "870,000",
     "value": 870000,
-    "asOfDate": "Dec 24 2026"
+    "asOfDate": "Dec 31 2026"
   },
-  "netAssetsAsOf": "Dec 24 2026",
+  "netAssetsAsOf": "Dec 31 2026",
   "secYieldAsOf": "Dec 23 2026",
   "distributions": {
     "frequency": "Semi-Annually",
@@ -348,9 +348,9 @@
     ],
     "pageSize": 250,
     "totalRows": 81,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
-    "source": "https://assets.globalxetfs.com/funds/holdings/guru_full-holdings_20261224.csv",
+    "asOfDate": "Dec 31 2026",
+    "asOf": "2026-12-31",
+    "source": "https://assets.globalxetfs.com/funds/holdings/guru_full-holdings_20261231.csv",
     "sourceKind": "official Global X daily full-holdings CSV (assets.globalxetfs.com)"
   },
   "history": {
@@ -361,9 +361,9 @@
       "./history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3661,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
+    "totalRows": 3665,
+    "asOfDate": "Dec 31 2026",
+    "asOf": "2026-12-31",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/GURU",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -373,7 +373,7 @@
     "site": "https://www.globalxetfs.com",
     "lineup": "https://www.globalxetfs.com/explore",
     "fundPage": "https://www.globalxetfs.com/funds/guru/",
-    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/guru_full-holdings_20261224.csv",
+    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/guru_full-holdings_20261231.csv",
     "holdingsSource": "official Global X daily full-holdings CSV (assets.globalxetfs.com)",
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/GURU",
@@ -403,10 +403,10 @@
     "managementFeeValue": 0.75
   },
   "marketPrice": {
-    "display": "$67.22",
-    "value": 67.225,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.42 (0.63%)",
+    "display": "$64.81",
+    "value": 64.81,
+    "asOfDate": "Dec 31 2026",
+    "dailyChangeText": "$-0.81 (-1.23%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },
   "yields": {

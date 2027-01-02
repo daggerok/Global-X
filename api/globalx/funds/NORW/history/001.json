@@ -2,7 +2,7 @@
   "ticker": "NORW",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4365,
+  "totalRows": 4369,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,30 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-31",
+      "Close": "34.36",
+      "Adj Close": "34.36",
+      "Volume": "24800"
+    },
+    {
+      "Date": "2026-12-30",
+      "Close": "34.46",
+      "Adj Close": "34.46",
+      "Volume": "25500"
+    },
+    {
+      "Date": "2026-12-29",
+      "Close": "35.80",
+      "Adj Close": "35.80",
+      "Volume": "24300"
+    },
+    {
+      "Date": "2026-12-28",
+      "Close": "35.71",
+      "Adj Close": "35.71",
+      "Volume": "6100"
+    },
     {
       "Date": "2026-12-24",
       "Close": "35.59",
@@ -5985,30 +6009,6 @@
       "Close": "25.30",
       "Adj Close": "20.46",
       "Volume": "24800"
-    },
-    {
-      "Date": "2023-01-05",
-      "Close": "24.60",
-      "Adj Close": "19.89",
-      "Volume": "20500"
-    },
-    {
-      "Date": "2023-01-04",
-      "Close": "24.69",
-      "Adj Close": "19.97",
-      "Volume": "13800"
-    },
-    {
-      "Date": "2023-01-03",
-      "Close": "24.95",
-      "Adj Close": "20.18",
-      "Volume": "109700"
-    },
-    {
-      "Date": "2022-12-30",
-      "Close": "25.65",
-      "Adj Close": "20.74",
-      "Volume": "16600"
     }
   ]
 }

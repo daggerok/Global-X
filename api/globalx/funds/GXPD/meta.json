@@ -11,50 +11,50 @@
   "terGross": "0.25%",
   "terGrossValue": 0.25,
   "nav": {
-    "display": "$27.13",
-    "value": 27.128,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.12 (0.44%)",
+    "display": "$26.59",
+    "value": 26.59,
+    "asOfDate": "Dec 31 2026",
+    "dailyChangeText": "$-0.17 (-0.64%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 27.13,
+  "navValue": 26.59,
   "aum": {
-    "display": "$52.40 M",
-    "value": 52403280,
-    "asOfDate": "Dec 24 2026",
+    "display": "$52.12M",
+    "value": 52120000,
+    "asOfDate": "Dec 31 2026",
     "source": "Global X fund page Fund Details \"Net Assets\""
   },
-  "aumValue": 52630000,
-  "asOfDate": "Dec 24 2026",
+  "aumValue": 52120000,
+  "asOfDate": "Dec 31 2026",
   "inceptionDate": "Jul 22 2025",
   "inceptionDateFundPage": "Jul 22 2025",
   "exchange": "NYSE Arca",
-  "closePrice": "$27.14",
-  "closePriceValue": 27.14,
+  "closePrice": "$26.61",
+  "closePriceValue": 26.61,
   "premiumDiscount": {
     "display": "0.06%",
-    "value": 0.061,
-    "derivedValue": 0.04,
+    "value": 0.063,
+    "derivedValue": 0.08,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
-  "premiumDiscountValue": 0.061,
-  "premiumDiscountDerivedValue": 0.04,
+  "premiumDiscountValue": 0.063,
+  "premiumDiscountDerivedValue": 0.08,
   "premiumDiscountKind": "official (fund page Daily Premium / Discount, latest day)",
   "bidAskSpread": {
     "display": "0.18%",
     "value": 0.18,
-    "asOfDate": "Dec 24 2026",
+    "asOfDate": "Dec 31 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread\")"
   },
   "bidAskSpreadValue": 0.18,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 52630000,
+  "totalNetAssets": 52120000,
   "sharesOutstanding": {
-    "display": "1,940,000",
-    "value": 1940000,
-    "asOfDate": "Dec 24 2026"
+    "display": "1,960,000",
+    "value": 1960000,
+    "asOfDate": "Dec 31 2026"
   },
-  "netAssetsAsOf": "Dec 24 2026",
+  "netAssetsAsOf": "Dec 31 2026",
   "secYieldAsOf": "Dec 23 2026",
   "distributions": {
     "frequency": "Semi-Annually",
@@ -190,9 +190,9 @@
     ],
     "pageSize": 250,
     "totalRows": 45,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
-    "source": "https://assets.globalxetfs.com/funds/holdings/gxpd_full-holdings_20261224.csv",
+    "asOfDate": "Dec 31 2026",
+    "asOf": "2026-12-31",
+    "source": "https://assets.globalxetfs.com/funds/holdings/gxpd_full-holdings_20261231.csv",
     "sourceKind": "official Global X daily full-holdings CSV (assets.globalxetfs.com)"
   },
   "history": {
@@ -200,9 +200,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 360,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
+    "totalRows": 364,
+    "asOfDate": "Dec 31 2026",
+    "asOf": "2026-12-31",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/GXPD",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -212,7 +212,7 @@
     "site": "https://www.globalxetfs.com",
     "lineup": "https://www.globalxetfs.com/explore",
     "fundPage": "https://www.globalxetfs.com/funds/gxpd/",
-    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/gxpd_full-holdings_20261224.csv",
+    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/gxpd_full-holdings_20261231.csv",
     "holdingsSource": "official Global X daily full-holdings CSV (assets.globalxetfs.com)",
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/GXPD",
@@ -242,10 +242,10 @@
     "managementFeeValue": 0.15
   },
   "marketPrice": {
-    "display": "$27.14",
-    "value": 27.1446,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.09 (0.33%)",
+    "display": "$26.61",
+    "value": 26.61,
+    "asOfDate": "Dec 31 2026",
+    "dailyChangeText": "$-0.20 (-0.75%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },
   "yields": {

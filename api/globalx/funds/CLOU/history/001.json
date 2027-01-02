@@ -2,7 +2,7 @@
   "ticker": "CLOU",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1935,
+  "totalRows": 1939,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,30 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-31",
+      "Close": "27.29",
+      "Adj Close": "27.29",
+      "Volume": "104200"
+    },
+    {
+      "Date": "2026-12-30",
+      "Close": "27.67",
+      "Adj Close": "27.67",
+      "Volume": "93000"
+    },
+    {
+      "Date": "2026-12-29",
+      "Close": "27.30",
+      "Adj Close": "27.30",
+      "Volume": "258200"
+    },
+    {
+      "Date": "2026-12-28",
+      "Close": "27.14",
+      "Adj Close": "27.14",
+      "Volume": "75600"
+    },
     {
       "Date": "2026-12-24",
       "Close": "27.33",
@@ -5985,30 +6009,6 @@
       "Close": "16.06",
       "Adj Close": "16.06",
       "Volume": "313200"
-    },
-    {
-      "Date": "2023-01-05",
-      "Close": "15.91",
-      "Adj Close": "15.91",
-      "Volume": "228900"
-    },
-    {
-      "Date": "2023-01-04",
-      "Close": "16.38",
-      "Adj Close": "16.38",
-      "Volume": "295500"
-    },
-    {
-      "Date": "2023-01-03",
-      "Close": "16.18",
-      "Adj Close": "16.18",
-      "Volume": "318200"
-    },
-    {
-      "Date": "2022-12-30",
-      "Close": "16.03",
-      "Adj Close": "16.03",
-      "Volume": "527700"
     }
   ]
 }

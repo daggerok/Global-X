@@ -11,50 +11,50 @@
   "terGross": "0.25%",
   "terGrossValue": 0.25,
   "nav": {
-    "display": "$29.02",
-    "value": 29.0222,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.22 (0.76%)",
+    "display": "$28.25",
+    "value": 28.25,
+    "asOfDate": "Dec 31 2026",
+    "dailyChangeText": "$-0.09 (-0.32%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 29.02,
+  "navValue": 28.25,
   "aum": {
-    "display": "$84.40 M",
-    "value": 84398064,
-    "asOfDate": "Dec 24 2026",
+    "display": "$83.33M",
+    "value": 83330000,
+    "asOfDate": "Dec 31 2026",
     "source": "Global X fund page Fund Details \"Net Assets\""
   },
-  "aumValue": 85030000,
-  "asOfDate": "Dec 24 2026",
+  "aumValue": 83330000,
+  "asOfDate": "Dec 31 2026",
   "inceptionDate": "Jul 22 2025",
   "inceptionDateFundPage": "Jul 22 2025",
   "exchange": "NYSE Arca",
-  "closePrice": "$29.06",
-  "closePriceValue": 29.06,
+  "closePrice": "$28.25",
+  "closePriceValue": 28.25,
   "premiumDiscount": {
-    "display": "0.13%",
-    "value": 0.13,
-    "derivedValue": 0.14,
+    "display": "0.01%",
+    "value": 0.005,
+    "derivedValue": 0,
     "kind": "official (fund page Daily Premium / Discount, latest day)"
   },
-  "premiumDiscountValue": 0.13,
-  "premiumDiscountDerivedValue": 0.14,
+  "premiumDiscountValue": 0.005,
+  "premiumDiscountDerivedValue": 0,
   "premiumDiscountKind": "official (fund page Daily Premium / Discount, latest day)",
   "bidAskSpread": {
     "display": "0.14%",
     "value": 0.14,
-    "asOfDate": "Dec 24 2026",
+    "asOfDate": "Dec 31 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread\")"
   },
   "bidAskSpreadValue": 0.14,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 85030000,
+  "totalNetAssets": 83330000,
   "sharesOutstanding": {
-    "display": "2,930,000",
-    "value": 2930000,
-    "asOfDate": "Dec 24 2026"
+    "display": "2,950,000",
+    "value": 2950000,
+    "asOfDate": "Dec 31 2026"
   },
-  "netAssetsAsOf": "Dec 24 2026",
+  "netAssetsAsOf": "Dec 31 2026",
   "secYieldAsOf": "Dec 23 2026",
   "distributions": {
     "frequency": "Semi-Annually",
@@ -190,9 +190,9 @@
     ],
     "pageSize": 250,
     "totalRows": 31,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
-    "source": "https://assets.globalxetfs.com/funds/holdings/gxps_full-holdings_20261224.csv",
+    "asOfDate": "Dec 31 2026",
+    "asOf": "2026-12-31",
+    "source": "https://assets.globalxetfs.com/funds/holdings/gxps_full-holdings_20261231.csv",
     "sourceKind": "official Global X daily full-holdings CSV (assets.globalxetfs.com)"
   },
   "history": {
@@ -200,9 +200,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 360,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
+    "totalRows": 364,
+    "asOfDate": "Dec 31 2026",
+    "asOf": "2026-12-31",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/GXPS",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -212,7 +212,7 @@
     "site": "https://www.globalxetfs.com",
     "lineup": "https://www.globalxetfs.com/explore",
     "fundPage": "https://www.globalxetfs.com/funds/gxps/",
-    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/gxps_full-holdings_20261224.csv",
+    "holdingsDownload": "https://assets.globalxetfs.com/funds/holdings/gxps_full-holdings_20261231.csv",
     "holdingsSource": "official Global X daily full-holdings CSV (assets.globalxetfs.com)",
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/GXPS",
@@ -242,10 +242,10 @@
     "managementFeeValue": 0.15
   },
   "marketPrice": {
-    "display": "$29.06",
-    "value": 29.06,
-    "asOfDate": "Dec 24 2026",
-    "dailyChangeText": "$0.24 (0.83%)",
+    "display": "$28.25",
+    "value": 28.25,
+    "asOfDate": "Dec 31 2026",
+    "dailyChangeText": "$-0.08 (-0.28%)",
     "source": "Global X fund page Fund Details \"Market Price\""
   },
   "yields": {

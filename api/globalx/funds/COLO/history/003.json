@@ -2,7 +2,7 @@
   "ticker": "COLO",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 4498,
+  "totalRows": 4502,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,30 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2019-01-16",
+      "Close": "34.80",
+      "Adj Close": "23.14",
+      "Volume": "3975"
+    },
+    {
+      "Date": "2019-01-15",
+      "Close": "34.44",
+      "Adj Close": "22.90",
+      "Volume": "3975"
+    },
+    {
+      "Date": "2019-01-14",
+      "Close": "34.32",
+      "Adj Close": "22.82",
+      "Volume": "4725"
+    },
+    {
+      "Date": "2019-01-11",
+      "Close": "34.12",
+      "Adj Close": "22.69",
+      "Volume": "1575"
+    },
     {
       "Date": "2019-01-10",
       "Close": "34.28",
@@ -5985,30 +6009,6 @@
       "Close": "49.52",
       "Adj Close": "30.44",
       "Volume": "15350"
-    },
-    {
-      "Date": "2015-01-27",
-      "Close": "49.64",
-      "Adj Close": "30.51",
-      "Volume": "6400"
-    },
-    {
-      "Date": "2015-01-26",
-      "Close": "49.36",
-      "Adj Close": "30.34",
-      "Volume": "8750"
-    },
-    {
-      "Date": "2015-01-23",
-      "Close": "49.20",
-      "Adj Close": "30.24",
-      "Volume": "19700"
-    },
-    {
-      "Date": "2015-01-22",
-      "Close": "49.24",
-      "Adj Close": "30.27",
-      "Volume": "29425"
     }
   ]
 }

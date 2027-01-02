@@ -2,7 +2,7 @@
   "ticker": "SIL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 4198,
+  "totalRows": 4202,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,30 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-31",
+      "Close": "68.07",
+      "Adj Close": "68.07",
+      "Volume": "2567100"
+    },
+    {
+      "Date": "2026-12-30",
+      "Close": "66.58",
+      "Adj Close": "66.58",
+      "Volume": "969800"
+    },
+    {
+      "Date": "2026-12-29",
+      "Close": "67.99",
+      "Adj Close": "67.99",
+      "Volume": "937000"
+    },
+    {
+      "Date": "2026-12-28",
+      "Close": "69.64",
+      "Adj Close": "69.64",
+      "Volume": "1155000"
+    },
     {
       "Date": "2026-12-24",
       "Close": "70.40",
@@ -5985,30 +6009,6 @@
       "Close": "30.32",
       "Adj Close": "29.05",
       "Volume": "403900"
-    },
-    {
-      "Date": "2023-01-05",
-      "Close": "29.48",
-      "Adj Close": "28.24",
-      "Volume": "615500"
-    },
-    {
-      "Date": "2023-01-04",
-      "Close": "29.81",
-      "Adj Close": "28.56",
-      "Volume": "787800"
-    },
-    {
-      "Date": "2023-01-03",
-      "Close": "28.64",
-      "Adj Close": "27.44",
-      "Volume": "452300"
-    },
-    {
-      "Date": "2022-12-30",
-      "Close": "28.17",
-      "Adj Close": "26.99",
-      "Volume": "339000"
     }
   ]
 }
